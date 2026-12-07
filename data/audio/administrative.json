@@ -1,0 +1,1591 @@
+{
+  "q01": {
+    "description": "Follow one information request from filing to appeal.",
+    "seconds": 40,
+    "turns": [
+      "Suppose the examiner asks for the essentials of the Right to Information Act. Can I build the essay around a student asking for her marked script?",
+      "Yes. Start with a citizen seeking an existing record from a public authority. Identify the public information officer, the ordinary thirty-day response period, and the duty to give reasons for refusal.",
+      "What if one page contains someone else's protected information?",
+      "Test the exemption and whether that part can be separated. Then trace the first appeal and the appeal to the information commission. Finish with proactive disclosure. The Act also makes some information public before anyone asks."
+    ],
+    "fullEssay": {
+      "seconds": 178,
+      "turns": [
+        "What are the essentials of Right to Information Act, 2005?",
+        "Introduction and legal principles. The Right to Information Act 2005 gives citizens access to information held by public authorities. Section 4 promotes proactive disclosure. Sections 6 through 7 regulate requests and decisions. ordinarily information is provided within thirty days, with special time rules for life or liberty. Applicants ordinarily need not give reasons.",
+        "Statutory foundation and related provisions. Article 19. Freedoms and reasonable restrictions. Section 3. Right to information. Section 4. Public authority obligations. Section 6. Request for information. Section 7. Disposal of request. Section 8. Exemptions. Section 19. Appeals. Section 20. Penalties.",
+        "Scope, exceptions and application. Section 8 identifies exemptions, subject to the statutory public-interest and disclosure rules. severability, third-party procedure and appeal provisions are relevant. Section 19 provides appeals and Section 20 provides specified penalties.",
+        "Case laws. State of U.P. versus Raj Narain. 1975. Supreme Court of India. Facts. Election litigation raised a claim of privilege over official security-related documents. Judgment. The Court balanced State secrecy and disclosure in public interest. Ratio. Citizens have a right to know public acts, subject to legitimate secrecy.",
+        "S.P. Gupta versus Union of India. 1981. Supreme Court of India. Facts. Litigation over judicial appointments and transfers raised standing and disclosure of official correspondence. Judgment. The Court liberalised standing and considered disclosure in public interest. appointment holdings later changed. Ratio. Open government and liberal standing support accountability.",
+        "CBSE versus Aditya Bandopadhyay. 2011. Supreme Court of India. Facts. Examinees requested access to evaluated answer books. Judgment. Evaluated answer scripts were held accessible subject to statutory limits. Ratio. Answer scripts are information under the RTI Act.",
+        "Union of India versus Association for Democratic Reforms. 2002. Supreme Court of India. Facts. Voter access to candidates' criminal, financial and educational information was sought. Judgment. The Court directed disclosure of specified candidate information. Ratio. Voters' right to know is part of freedom of speech and expression.",
+        "Conclusion. RTI promotes transparency but is not an unlimited right to every private or confidential record. consult the applicable text for amendments."
+      ]
+    }
+  },
+  "q02": {
+    "description": "Use a licensing decision to connect constitutional limits with administrative procedure.",
+    "seconds": 36,
+    "turns": [
+      "I've got two bodies of law to compare. How do I connect them in one example?",
+      "Take a licensing officer who rejects two identical applications differently. The Constitution supplies the equality guarantee. The licensing Act tells us who decides, on what grounds, and by what procedure.",
+      "So I can follow the same decision into court?",
+      "Exactly. Use Article fourteen to explain arbitrariness, the statute to test the decision, and Article two twenty-six for High Court review. That gives your essay a relationship to demonstrate at every step."
+    ]
+  },
+  "q03": {
+    "description": "Test a claim of public policy against the power that supports it.",
+    "seconds": 31,
+    "turns": [
+      "The minister says a decision serves public policy. Does that settle the question?",
+      "Ask what public interest the decision serves and which law permits the minister to pursue it. A worthwhile objective alone can't give an official a missing power.",
+      "What would make that concrete in four marks?",
+      "Imagine a licensing rule favouring the minister's friends. Calling it industrial policy doesn't connect that preference to the Act. Finish by tying the facts to lawful purpose and equality."
+    ]
+  },
+  "q04": {
+    "description": "Locate the exact point where a rule exceeds its parent Act.",
+    "seconds": 30,
+    "turns": [
+      "A town may license markets. Its rules now tax every sale. Where do I start an ultra vires answer?",
+      "Put the two verbs side by side. Licensing regulates a market. Taxing a sale needs authority of law. Read the parent Act for a grant of taxing power.",
+      "And if the Act does authorise the charge?",
+      "Then test its limits and any mandatory procedure. Your conclusion should say exactly where power ran out, or which required step was missed."
+    ]
+  },
+  "q05": {
+    "description": "Decide whether an earlier judgment closes a later writ petition.",
+    "seconds": 29,
+    "turns": [
+      "Two writ petitions look alike. Is that enough for res judicata?",
+      "Find out what the first court actually decided. Was it competent? Was the same issue finally decided on the merits between the same parties or their privies?",
+      "What detail would change my answer?",
+      "A dismissal for delay alone differs from a decision on the merits. Use Daryao to connect final adjudication with writ proceedings, then say which kind of dismissal the facts establish."
+    ]
+  },
+  "q06": {
+    "description": "Explain what a corruption complaint sets in motion.",
+    "seconds": 32,
+    "turns": [
+      "A complaint reaches the Lokpal. What can I safely say happens next?",
+      "Start with jurisdiction. Identify a covered public functionary and an allegation of corruption under the statutory scheme. Then describe preliminary inquiry or investigation as the Act provides.",
+      "Can I finish by saying the Lokpal convicts the official?",
+      "A criminal conviction is for the competent court. End with the distinction between receiving an allegation, investigating it, and proving the offence."
+    ]
+  },
+  "q07": {
+    "description": "Balance an affected person's hearing against a genuine emergency.",
+    "seconds": 38,
+    "turns": [
+      "My essay asks for natural justice and its exceptions. How do I give both halves some weight?",
+      "Use one closure order. In ordinary circumstances, give the owner notice, disclose the substance of the case, allow a response, and use an impartial decision-maker. Kraipak explains why fairness reaches administrative decisions.",
+      "Now suppose the building might collapse tonight. Must the authority wait?",
+      "Immediate protective action may be justified. Ask what delay would cost and whether a prompt later hearing is meaningful. End by explaining how much procedure the emergency actually displaced."
+    ]
+  },
+  "q08": {
+    "description": "Build the evolution essay around the changing work of government.",
+    "seconds": 37,
+    "turns": [
+      "How do I cover evolution, nature and scope without writing three disconnected definitions?",
+      "Follow a factory. Once the State starts regulating safety, someone must set detailed standards, inspect the factory and decide disputes. That growth in welfare and regulation helps explain the rise of administrative law.",
+      "Where do the controls go in my essay?",
+      "Pair each power with its check. Rules stay within the parent Act, an inspector uses relevant grounds, and a disputed order gets a fair hearing and judicial review. That's scope illustrated through one institution."
+    ]
+  },
+  "q09": {
+    "description": "Distinguish a State monopoly from a private preference.",
+    "seconds": 33,
+    "turns": [
+      "If a statute reserves trading in one commodity to the State, does excluding private traders settle the constitutional challenge?",
+      "Read Article nineteen, clause six, sub-clause two. It permits the State or a State-controlled corporation to carry on a trade to the exclusion of others, wholly or partly.",
+      "What fact would make me look twice?",
+      "Ask who really runs the business. Akadasi Padhan helps distinguish a genuine State monopoly from an independent private trader receiving a preference."
+    ]
+  },
+  "q10": {
+    "description": "Turn Dicey's rule of law into a concrete answer about discretion.",
+    "seconds": 30,
+    "turns": [
+      "Does rule of law mean an officer can never choose between two results?",
+      "An officer can choose where the law gives discretion. The choice must pursue the statutory purpose and rest on relevant grounds. Otherwise the official's own will replaces law.",
+      "How do I connect that example to Dicey?",
+      "Name the supremacy of law and equality before ordinary law. Explain Dicey's historical account of rights, then bring it back to India's written Constitution and Article fourteen."
+    ]
+  },
+  "q11": {
+    "description": "Identify the insurance dispute and the specialised syllabus forum.",
+    "seconds": 39,
+    "turns": [
+      "The question just says E S I courts. Which dispute should I picture?",
+      "An employer contests liability for contributions under the Employees' State Insurance Act of nineteen forty-eight. In that syllabus framework, section seventy-four provides for the Employees' Insurance Court and section seventy-five identifies the matters it decides.",
+      "So would an ordinary dismissal dispute belong there too?",
+      "First identify an insurance question the statute assigns to the court. Use contributions or entitlement to a benefit as your example, and label the framework historical."
+    ]
+  },
+  "q12": {
+    "description": "Separate the ombudsman model from its Indian statutory forms.",
+    "seconds": 29,
+    "turns": [
+      "When the paper says ombudsmen, is one paragraph on Lokpal enough?",
+      "Start wider. An ombudsman gives people an independent channel to complain about public administration. The powers and remedies depend on the particular institution.",
+      "Then where do the Indian examples fit?",
+      "Use the Union Lokpal and State Lokayuktas as examples. Identify their statutory anti-corruption role, and explain why an ordinary service grievance may need a different forum."
+    ]
+  },
+  "q13": {
+    "description": "Ask who actually exercised the delegated judgment.",
+    "seconds": 28,
+    "turns": [
+      "A board lets a clerk prepare a draft order. Is that forbidden sub-delegation?",
+      "Watch who decides. The clerk may organise material while the board weighs it and takes responsibility. The problem starts if the clerk exercises the board's discretion.",
+      "What if the board wants to transfer that decision altogether?",
+      "Look for express authority or necessary implication in the parent law. Use Sahni Silk Mills for that test and close by identifying the true decision-maker."
+    ]
+  },
+  "q14": {
+    "description": "Distinguish a reason from a repetition of the result.",
+    "seconds": 31,
+    "turns": [
+      "My model order says, application rejected because it is unsuitable. Does that speak for itself?",
+      "Try to work backwards. Which licensing criterion failed? What evidence showed that? If the reader can't tell, the order repeats its conclusion.",
+      "What's a better line to use in an answer?",
+      "Say the inspector measured the exit below the width required by the rule. Now the applicant can contest the measurement and a court can review the reasoning. Link that function to the Mukherjee case."
+    ]
+  },
+  "q15": {
+    "description": "Use unequal treatment to illustrate why public power needs legal limits.",
+    "seconds": 32,
+    "turns": [
+      "Two eligible traders apply on the same facts. Only the officer's relative gets a permit. How does that illustrate rule of law?",
+      "The officer must identify a lawful reason for different treatment. A family connection supplies none. Article fourteen brings equality and the objection to arbitrariness into the same example.",
+      "What line would you end on?",
+      "Discretion remains possible, but its boundaries must be legal and its exercise reviewable. That explains the practical value of rule of law in a welfare State."
+    ]
+  },
+  "q16": {
+    "description": "Check the office and allegation before discussing the Lokpal's powers.",
+    "seconds": 34,
+    "turns": [
+      "A citizen complains that a passport arrived late. Is that automatically a Lokpal case?",
+      "Find the allegation. Delay can be maladministration. A demand for a bribe raises a different issue. Then ask whether the official and alleged conduct fall within the Lokpal Act.",
+      "So how should I structure the short note?",
+      "Identify the Union institution, its statutory jurisdiction over corruption complaints, and the inquiry or investigation that may follow. Keep the complainant's allegation separate from a finding of guilt."
+    ]
+  },
+  "q17": {
+    "description": "Test whether a consistent practice created an expectation of fair treatment.",
+    "seconds": 35,
+    "turns": [
+      "For years an authority has renewed licences on published criteria. Can an applicant insist those criteria last forever?",
+      "A settled practice can create a legitimate expectation of fair treatment. Ask how clear it was and whether the authority has a lawful, reasoned basis to change it.",
+      "So what should the disappointed applicant ask for?",
+      "Identify the unfair departure and the process the circumstances required. Navjyoti is a useful example. Avoid promising an automatic renewal when the merits remain open."
+    ]
+  },
+  "q18": {
+    "description": "Trace judicial control from legislative policy through the validity of one rule.",
+    "seconds": 36,
+    "turns": [
+      "The question asks what delegation is and how judges control it. Which instrument do I challenge first?",
+      "Read the enabling Act. The legislature must set the essential policy. Next, read the rule beside the grant. Did it regulate within that policy, follow mandatory procedure and respect the Constitution?",
+      "Can I show the difference with a charge on traders?",
+      "Yes. An Act might validly authorise licensing details while a rule invents a tax the Act never authorised. Use Delhi Laws for essential policy and Indian Express for review of subordinate legislation."
+    ]
+  },
+  "q19": {
+    "description": "Contrast ordinary State negligence with immunity and constitutional compensation.",
+    "seconds": 37,
+    "turns": [
+      "The essay says sovereign and non-sovereign functions. Is listing examples enough?",
+      "Give the distinction a job. Compare the government driver in Vidyawati with the police seizure in Kasturi Lal. Identify the employee's function, the negligence, and how the court treated immunity.",
+      "Should I present immunity as a complete answer whenever the police are involved?",
+      "Bring in the later narrowing of immunity. Then distinguish private tort damages from public-law compensation for a fundamental-rights violation. Those are separate legal routes with different foundations."
+    ]
+  },
+  "q20": {
+    "description": "Match an administrative failure to a remedy that addresses it.",
+    "seconds": 30,
+    "turns": [
+      "A pension file has sat unopened for months. How would you turn that into a short note on maladministration?",
+      "Identify the failure precisely. Unexplained delay in processing a claim is poor administration even if nobody has alleged a bribe.",
+      "What should the claimant seek?",
+      "Start with departmental redress. If the authority owes a public duty to decide, consider mandamus to secure a decision. The delay by itself doesn't establish entitlement to the pension."
+    ]
+  },
+  "q21": {
+    "description": "Explain how a permanent service combines continuity and accountability.",
+    "seconds": 32,
+    "turns": [
+      "What does bureaucracy contribute when elected ministers change?",
+      "Continuity. Officials preserve records, advise ministers and implement lawful policy through a hierarchy. A useful example is a district office continuing benefit payments across a change of government.",
+      "What keeps that hierarchy answerable?",
+      "Trace supervision up the department, ministerial responsibility to the legislature, and external checks such as audit and judicial review. Connect each check to a decision someone can question."
+    ]
+  },
+  "q22": {
+    "description": "Read a laying clause for its precise legislative consequence.",
+    "seconds": 30,
+    "turns": [
+      "A rule is placed before Parliament. Does that mean Parliament has approved it?",
+      "Read the parent Act. Simple laying supplies information. With negative resolution, the rule may operate subject to annulment or modification. With affirmative resolution, approval is required as the Act directs.",
+      "And if the minister forgets to lay it?",
+      "Use Atlas Cycle. Examine the wording, purpose and statutory consequence before deciding whether the omission invalidates the rule."
+    ]
+  },
+  "q23": {
+    "description": "Use the stage of the proceedings to choose between two writs.",
+    "seconds": 37,
+    "turns": [
+      "A tribunal acts outside its jurisdiction. The question asks for both certiorari and prohibition. Which fact should I ask for?",
+      "The stage. If proceedings continue, prohibition can stop the excess. If the tribunal has made an unlawful order, certiorari can quash it. In a mixed case, identify both kinds of relief.",
+      "Where do the authorities go?",
+      "Use Bengal Immunity for restraint of proceedings without jurisdiction and Basappa for the limits of certiorari. Apply both to the same timeline so the reader can see why the remedy changes."
+    ]
+  },
+  "q24": {
+    "description": "Trace one civil-service decision through the hierarchy and its checks.",
+    "seconds": 40,
+    "turns": [
+      "The essay asks for hierarchy, functions and accountability of the central civil services. What's the thread?",
+      "Follow a policy from ministry to field office. Officials advise on options, senior officers supervise implementation, and field officers apply the scheme to individual cases. The minister answers politically for the department.",
+      "What happens if a field officer abuses that power?",
+      "Connect internal supervision and service discipline with external audit or judicial review. Then use Article three eleven to explain why even a disciplinary hierarchy must respect constitutional safeguards."
+    ]
+  },
+  "q25": {
+    "description": "Read the enabling words before deciding which power an officer has.",
+    "seconds": 35,
+    "turns": [
+      "The prompt is just construction. Why is it on an administrative law paper?",
+      "Imagine an Act lets a council inspect markets. The council reads that as a power to close any business indefinitely. Construction asks what legal effect those words have in the context of the whole Act.",
+      "So what should my conclusion actually say?",
+      "Identify the statutory purpose, surrounding provisions and limits. Explain whether closure follows from them. A council's own interpretation can't give it a power the legislature withheld."
+    ]
+  },
+  "q26": {
+    "description": "Show how a judge-made principle can fill a procedural gap.",
+    "seconds": 31,
+    "turns": [
+      "If an Act says nothing about a hearing, where could a duty to hear come from?",
+      "Common law develops principles through judicial decisions. Courts may read fairness into the exercise of a statutory power affecting someone, depending on the scheme and consequences.",
+      "What gives that answer an Indian administrative law focus?",
+      "Use the rule against bias and Kraipak. Then explain how judge-made principles operate alongside the Constitution and legislation, subject to their legal limits."
+    ]
+  },
+  "A-natural": {
+    "description": "Build a short answer around the two basic guarantees of fairness.",
+    "seconds": 30,
+    "turns": [
+      "A college hears a student out, but the accuser chairs the panel. Has the college satisfied natural justice?",
+      "Hearing the student deals with only one requirement. The student must know and be able to answer the case, and the decision-maker must be impartial.",
+      "What authority brings those ideas into administrative decisions?",
+      "Kraipak. A candidate sat on the selection board. Use that conflict to show why a formally administrative label cannot settle the fairness question."
+    ]
+  },
+  "A-bias": {
+    "description": "Explain the risk created by a decision-maker's competing role.",
+    "seconds": 28,
+    "turns": [
+      "The selector leaves the room for her own interview but scores her rivals. Has she solved the bias problem?",
+      "Her own prospects still depend on how her rivals score. Ask whether the circumstances give rise to a reasonable apprehension of bias.",
+      "Do I need to prove she changed a mark deliberately?",
+      "The objection concerns impartial decision-making. Use the selection board in Kraipak and explain why stepping aside for her own interview can leave a material conflict."
+    ]
+  },
+  "A-hearing": {
+    "description": "Work out what makes a chance to answer meaningful.",
+    "seconds": 31,
+    "turns": [
+      "An official gives me a day to reply but keeps the allegation secret. Have I had a hearing?",
+      "You can't answer a case you haven't been told. Fairness generally requires adequate notice, the substance of adverse material and a real opportunity to respond.",
+      "Does a real opportunity always mean a courtroom hearing?",
+      "It depends on the dispute and consequences. Written submissions may work. Explain why the procedure offered on these facts did or didn't allow an effective answer."
+    ]
+  },
+  "A-exceptions": {
+    "description": "Justify a departure from ordinary hearing requirements.",
+    "seconds": 29,
+    "turns": [
+      "A health officer closes an unsafe kitchen immediately. Can I just write, urgency is an exception?",
+      "Explain the risk of waiting, and how far it justifies immediate action. An emergency may adjust the timing of a hearing.",
+      "What should I ask once the immediate danger passes?",
+      "Whether prompt review or a subsequent opportunity to answer can now serve fairness. A later hearing has to be meaningful in the particular circumstances."
+    ]
+  },
+  "A-reasons": {
+    "description": "Show what a speaking order lets an applicant challenge.",
+    "seconds": 30,
+    "turns": [
+      "Which order is easier to challenge, licence refused, or licence refused because the exit is too narrow?",
+      "The second one identifies an issue the applicant can test. A reasoned decision connects the material, the relevant rule and the conclusion.",
+      "How much reasoning goes in a short order?",
+      "Enough to explain the decisive ground. Use Mukherjee for the ordinary duty in quasi-judicial decisions, qualified by the statutory setting."
+    ]
+  },
+  "A-delegation": {
+    "description": "Locate the legislature's policy choice and the delegate's detail.",
+    "seconds": 28,
+    "turns": [
+      "Parliament sets a safety standard and lets a department prescribe inspection forms. Which part is delegated legislation?",
+      "The rules the department makes under the Act. The legislature chooses the policy and gives the delegate authority to supply details within it.",
+      "Why would Parliament do that?",
+      "Technical detail changes and experts can update it. Finish with the limit from Delhi Laws. The legislature must retain the essential policy decision."
+    ]
+  },
+  "A-excessive": {
+    "description": "Identify what legislative choice the enabling Act leaves open.",
+    "seconds": 29,
+    "turns": [
+      "An Act says the minister may prohibit anything considered undesirable. What's the first thing you'd look for?",
+      "Read the rest of the Act. Its purpose, criteria and safeguards may give meaning to broad words. Excessive delegation concerns surrender of the essential legislative policy.",
+      "What if the Act supplies no policy at all?",
+      "Explain what fundamental choice has been left entirely to the minister. That's a challenge to the grant of power itself."
+    ]
+  },
+  "A-ultra": {
+    "description": "Demonstrate substantive and procedural excess with one rule.",
+    "seconds": 31,
+    "turns": [
+      "A licensing rule gets challenged. What does ultra vires actually ask me to find?",
+      "The legal limit the rule crossed. Maybe the Act authorises licences for shops and the rule extends to homes. That's a substantive excess.",
+      "What if homes are covered, but consultation was skipped?",
+      "Read the statutory consultation requirement. Breach of a mandatory step can make an otherwise authorised rule procedurally invalid."
+    ]
+  },
+  "A-control": {
+    "description": "Identify who can check a subordinate rule and how.",
+    "seconds": 28,
+    "turns": [
+      "Once a minister signs a rule, who can still check it?",
+      "The legislature may scrutinise it through laying and committees. The parent Act may require publication or consultation. A court can test legality.",
+      "Give me an example where those checks do different jobs.",
+      "A committee can question whether a fee is wise. A court can ask whether the Act authorises a fee at all. The second question has a legal standard to apply."
+    ]
+  },
+  "A-subdelegation": {
+    "description": "Separate getting help from handing over statutory discretion.",
+    "seconds": 27,
+    "turns": [
+      "A licensing officer asks a clerk to collect applications. Is that sub-delegation?",
+      "Look for the exercise of judgment. Collecting forms is assistance. Having the clerk decide who qualifies transfers the discretion itself.",
+      "When could that transfer be lawful?",
+      "Where the statute permits it expressly or by necessary implication. Name the authorised officer and identify who really made the decision."
+    ]
+  },
+  "A-review": {
+    "description": "Explain judicial review through a tender decision.",
+    "seconds": 29,
+    "turns": [
+      "A bidder says the losing bid was better. Is that enough for judicial review?",
+      "Ask how the tender was decided. Did the authority follow the rules, consider relevant material and act fairly? Tata Cellular illustrates the reviewing court's concern with legality.",
+      "So if the only objection is price preference?",
+      "Show whether that preference breached a legal criterion. A court ordinarily leaves a lawful commercial judgment with the authority."
+    ]
+  },
+  "A-discretion": {
+    "description": "Recognise a public authority that has closed its mind.",
+    "seconds": 27,
+    "turns": [
+      "An officer has discretion to extend a deadline but announces, I never grant extensions. What's the problem?",
+      "A policy can guide decisions. An absolute refusal to consider the individual case may fetter the discretion the statute requires the officer to exercise.",
+      "What order could put that right?",
+      "Ask for genuine consideration of the application using relevant grounds. A lawful reconsideration can still end in refusal."
+    ]
+  },
+  "A-malafide": {
+    "description": "Distinguish a collateral purpose from an unsupported accusation.",
+    "seconds": 31,
+    "turns": [
+      "A town acquires land to punish a critic. The documents call it redevelopment. Which purpose counts?",
+      "Examine what actually drove the exercise of power. If acquisition serves a collateral purpose, using the statutory form cannot cure the misuse.",
+      "Can I just allege personal hostility?",
+      "Give particulars and supporting facts for that allegation. An objective diversion from the authorised purpose can also matter even without proof of personal spite."
+    ]
+  },
+  "A-proportion": {
+    "description": "Test the fit between an administrative measure and its objective.",
+    "seconds": 31,
+    "turns": [
+      "A first minor breach leads to permanent exclusion. What makes that a proportionality question?",
+      "Compare the aim with the severity of the response. Ask whether the measure advances the aim, whether a less restrictive effective option exists, and how burdens and benefits balance.",
+      "Which detail would make my answer stronger?",
+      "Name a realistic alternative and its effect. A warning may suffice for a paperwork lapse but may be inadequate for a serious safety risk."
+    ]
+  },
+  "A-wednesbury-topic": {
+    "description": "Recognise the high threshold for irrationality review.",
+    "seconds": 28,
+    "turns": [
+      "A judge would have picked a different closing time. Does that make the council's choice Wednesbury unreasonable?",
+      "Disagreement alone is insufficient. Ask whether the decision falls outside the range any reasonable authority could reach on the material before it.",
+      "How do I show that in four marks?",
+      "Identify the purpose, relevant facts and the irrational leap from those facts to the result. Then state the demanding threshold in your conclusion."
+    ]
+  },
+  "A-certiorari": {
+    "description": "Choose a quashing order for a completed unlawful decision.",
+    "seconds": 28,
+    "turns": [
+      "The tribunal has issued a final order on a matter outside its powers. What's the remedy to name?",
+      "Certiorari. Identify the jurisdictional defect and the order that the High Court is asked to quash.",
+      "What if my only complaint is that one witness was more believable?",
+      "Ordinary reweighing of evidence belongs to an appeal. Basappa helps explain why certiorari requires a qualifying legal defect."
+    ]
+  },
+  "A-prohibition": {
+    "description": "Identify the stage at which prohibition does its work.",
+    "seconds": 29,
+    "turns": [
+      "A tribunal plans to hear a tax dispute although its Act covers only transport licences. Can a party act now?",
+      "Yes. Prohibition can restrain pending proceedings beyond jurisdiction. Quote the limit on the tribunal's power and identify the pending step.",
+      "Suppose the hearing ended yesterday and a final order exists?",
+      "Then address quashing that order. The difference in timing is the easiest way to distinguish prohibition from certiorari."
+    ]
+  },
+  "A-mandamus": {
+    "description": "Identify the public duty and the precise order sought.",
+    "seconds": 30,
+    "turns": [
+      "An official shelves every pension application. What two things should a mandamus answer identify?",
+      "The legally enforceable public duty and the applicant's basis for seeking its performance. Here the duty may be to consider and decide the applications.",
+      "Can a body outside a government department owe that duty?",
+      "Yes. Andi Mukta focuses attention on the public duty performed. Identify that duty in the facts before asking for a writ."
+    ]
+  },
+  "A-habeas": {
+    "description": "Focus a liberty answer on the authority for present detention.",
+    "seconds": 26,
+    "turns": [
+      "A detained person can't reach a lawyer. Can a relative ask for habeas corpus?",
+      "Yes. A person acting on the detainee's behalf may approach the court. Ask what lawful authority justifies the present restraint.",
+      "Is physically producing the detainee the whole remedy?",
+      "Kanu Sanyal directs attention to the legality of detention. Where custody lacks lawful authority the court can order release."
+    ]
+  },
+  "A-quo": {
+    "description": "Explain what an officeholder must show in quo warranto.",
+    "seconds": 29,
+    "turns": [
+      "A citizen asks who authorised an ineligible person to hold public office. Is personal injury essential?",
+      "Quo warranto tests the legal title to a substantive public office. Identify the law creating or governing it and the mandatory qualification the holder lacks.",
+      "What if the complaint is only that someone else had a better interview?",
+      "Comparative suitability is different. The Mysore University case helps you focus on legal eligibility."
+    ]
+  },
+  "A-tort": {
+    "description": "Identify the function behind a claim for State negligence.",
+    "seconds": 30,
+    "turns": [
+      "A government vehicle hits a pedestrian. What makes this an administrative law question?",
+      "The employer is the State. Identify negligence in the course of employment and ask what function the employee was performing. Vidyawati illustrates liability for ordinary driving.",
+      "What should I avoid assuming from the word government?",
+      "Immunity depends on the legal setting and the function claimed. Separate the private tort claim from any claim for constitutional compensation."
+    ]
+  },
+  "A-contract": {
+    "description": "Recognise a defective government contract and a possible restitution claim.",
+    "seconds": 34,
+    "turns": [
+      "The department uses supplied bricks, but the agreement lacks the required execution. Can the supplier enforce the agreed price?",
+      "Check Article two ninety-nine. A government contract must follow constitutional formalities, including execution by an authorised person on the appropriate constitutional head's behalf.",
+      "So does the department keep the bricks for free?",
+      "Consider section seventy of the Contract Act. A lawful, non-gratuitous benefit actually enjoyed may support reasonable compensation on a separate restitutionary basis."
+    ]
+  },
+  "A-rulelaw": {
+    "description": "Connect a classic definition to one Indian example.",
+    "seconds": 33,
+    "turns": [
+      "A police officer searches a home and says, it's my usual practice. What does rule of law ask next?",
+      "Show the legal authority. Entick illustrates the principle that executive interference needs a lawful basis. In India also ask whether public power is exercised consistently with equality.",
+      "Can officials still have discretion?",
+      "Yes. A statute can confer choices while courts enforce their legal limits. That's how the principle works in everyday administration."
+    ]
+  },
+  "A-separation": {
+    "description": "Explain functional separation in the Indian system.",
+    "seconds": 29,
+    "turns": [
+      "A ministry makes rules under an Act. Doesn't that contradict separation of powers?",
+      "India distributes functions with some overlap. The legislature supplies policy, the executive implements it and may make authorised rules, and courts review legality.",
+      "Where does overlap become a constitutional problem?",
+      "When an institution gives away or takes over an essential function. Use Ram Jawaya to frame the flexible distribution before discussing the limit."
+    ]
+  },
+  "A-nature": {
+    "description": "Define administrative law using the life of a licence.",
+    "seconds": 29,
+    "turns": [
+      "What does administrative law cover if I have just a few lines?",
+      "Follow a licence. Which body may grant it? What procedure must it use? What can the applicant do if it acts unlawfully? Those questions concern administrative power and its control.",
+      "Where does the welfare State fit?",
+      "Expansion of regulatory and service functions increased discretion, delegated rules and disputes. That's why the field grew."
+    ]
+  },
+  "A-constitutional": {
+    "description": "Connect the constitutional framework with one statutory decision.",
+    "seconds": 34,
+    "turns": [
+      "How do I explain the relationship between constitutional and administrative law in four marks?",
+      "The Constitution creates institutions and places limits on public power. Administrative law examines how officials actually use that power. Picture an officer choosing between licence applicants.",
+      "What do the two subjects contribute to that example?",
+      "Article fourteen requires equal, non-arbitrary treatment. The licensing statute identifies the eligible applicants and procedure. Apply both to the officer's reasons."
+    ]
+  },
+  "A-expectation": {
+    "description": "Locate the representation behind a claim of legitimate expectation.",
+    "seconds": 30,
+    "turns": [
+      "An applicant says, I expected approval. What's the question to ask back?",
+      "What did the authority say or consistently do? Look for a clear representation or settled practice that reasonably generated an expectation of fair treatment.",
+      "What if a genuine public need calls for a new policy?",
+      "The authority can justify a lawful change. Examine its reasons and the process owed to affected people before promising any substantive outcome."
+    ]
+  },
+  "A-estoppel": {
+    "description": "Follow a government promise from reliance to its limits.",
+    "seconds": 31,
+    "turns": [
+      "A firm expands after a government promise of tax relief. Where does promissory estoppel enter?",
+      "Identify a clear promise intended to affect dealings and an alteration of position in reliance on it. Ask whether going back on it would be inequitable.",
+      "What check comes before enforcing it?",
+      "The promise must be lawful. Examine statutory limits and any established overriding public interest. Motilal Padampat ties those questions to government assurances."
+    ]
+  },
+  "A-accountability": {
+    "description": "Match a complaint about a public body to a mechanism of accountability.",
+    "seconds": 31,
+    "turns": [
+      "A housing authority repeatedly misses its delivery dates. What does holding it accountable involve?",
+      "Find who owed which duty, require an explanation, and identify the mechanism able to act. An audit may expose a failure while an appropriate adjudicatory forum may grant a remedy.",
+      "Would every delay justify damages?",
+      "Check the legal basis, injury and forum. Use the Lucknow Development Authority case to illustrate accountability for deficient public services."
+    ]
+  },
+  "A-resjudicata": {
+    "description": "Check the earlier decision before invoking finality.",
+    "seconds": 30,
+    "turns": [
+      "An official says a challenge is barred because the petitioner has been to court before. Enough?",
+      "Read the earlier judgment. Identify the parties, issue, jurisdiction and whether the matter was finally decided. Daryao applies finality principles in writ litigation.",
+      "What if the later challenge concerns a fresh order on new facts?",
+      "Examine whether it creates a new cause of action. The earlier visit to court alone doesn't settle that question."
+    ]
+  },
+  "A-pil": {
+    "description": "Explain why a claimant may act for someone else.",
+    "seconds": 28,
+    "turns": [
+      "Why might a court hear a petition filed on behalf of bonded workers?",
+      "The people affected may be unable to seek relief themselves. Public interest litigation can relax standing for a bona fide petitioner seeking to remedy a public wrong.",
+      "What's the safeguard against misuse?",
+      "Examine motive, the rights affected and the requested relief. A private rivalry dressed up as a public cause doesn't justify relaxed standing."
+    ]
+  },
+  "A-alternative": {
+    "description": "Explain why a statutory appeal matters to writ relief.",
+    "seconds": 31,
+    "turns": [
+      "A statute gives a disappointed trader a right of appeal. Is the High Court powerless to hear a writ?",
+      "Article two twenty-six still confers jurisdiction. An effective alternative remedy normally influences how the court exercises its discretion.",
+      "When might the court intervene immediately?",
+      "Use Whirlpool. A genuine jurisdictional defect, denial of natural justice, fundamental-rights claim or challenge to validity may justify intervention. Explain which one fits."
+    ]
+  },
+  "A-tribunal": {
+    "description": "Place a specialist tribunal in the constitutional system.",
+    "seconds": 27,
+    "turns": [
+      "Why send a service dispute to a tribunal?",
+      "A statutory tribunal brings expertise and a tailored procedure. It can decide only the matters the law assigns, and it must act fairly.",
+      "Who checks whether it stayed within those limits?",
+      "Under L. Chandra Kumar, High Court scrutiny under Articles two twenty-six and two twenty-seven remains. Specialisation and constitutional supervision can coexist."
+    ]
+  },
+  "A-quasijudicial": {
+    "description": "Identify a decision that calls for adjudicatory safeguards.",
+    "seconds": 30,
+    "turns": [
+      "A licensing body resolves a disputed allegation and cancels a permit. What makes that function quasi-judicial?",
+      "Look at the statutory task. It must assess competing claims or facts and decide by legal standards. That calls for impartiality and a fair opportunity to answer.",
+      "Can the authority escape fairness by calling its work administrative?",
+      "Kraipak shows the limits of that label. Examine the consequences and what fairness requires in the actual decision."
+    ]
+  },
+  "A-civil": {
+    "description": "Identify the protection that applies to a punitive service order.",
+    "seconds": 30,
+    "turns": [
+      "A civil servant is dismissed by an officer below the appointing authority. Which protection should I lead with?",
+      "Article three eleven, clause one, addresses dismissal or removal by a subordinate authority. Identify the appointing authority and compare ranks.",
+      "And where does the chance to defend oneself come in?",
+      "Clause two ordinarily requires an inquiry for dismissal, removal or reduction in rank. Check any claimed constitutional exception against its specific conditions."
+    ]
+  },
+  "A-rti": {
+    "description": "Trace an ordinary information request through refusal and appeal.",
+    "seconds": 29,
+    "turns": [
+      "Can a citizen ask a public authority to explain why an imaginary policy might fail?",
+      "The Right to Information Act concerns information held by or under the control of a public authority. Request an existing file, record or recorded opinion.",
+      "What if an officer refuses access?",
+      "Ask for the statutory reason, consider any exemption and severability, and use the appeal route. That sequence turns a short note into a working explanation."
+    ]
+  },
+  "A-privilege": {
+    "description": "Identify the public interest behind a State secrecy claim.",
+    "seconds": 29,
+    "turns": [
+      "A departmental note is stamped confidential. Has the government established privilege?",
+      "The stamp alone proves little. Identify the law governing the claim and explain the harm disclosure would cause to public interest.",
+      "What does the court weigh against secrecy?",
+      "The need for fair adjudication and accountable government, using the procedure the applicable law permits. Demonstrate both interests with the particular document."
+    ]
+  },
+  "A-corporations": {
+    "description": "Test a public corporation's legal status and duties.",
+    "seconds": 30,
+    "turns": [
+      "A government company rejects job applicants arbitrarily. Does incorporation settle whether equality applies?",
+      "Examine whether it is an instrumentality of the State under Article twelve. Consider ownership, functions, finance and the extent of governmental control together.",
+      "What if it falls outside Article twelve?",
+      "A High Court may still examine performance of a public duty under Article two twenty-six in an appropriate case. Identify the particular duty."
+    ]
+  },
+  "A-monopoly": {
+    "description": "Apply the constitutional exception for State trading.",
+    "seconds": 34,
+    "turns": [
+      "A statute gives a State corporation exclusive control over a trade. Which provision goes beside freedom of occupation?",
+      "Article nineteen, clause six, sub-clause two. It allows the State or a State-controlled corporation to carry on trade to the partial or complete exclusion of citizens.",
+      "What detail could put an arrangement outside that rationale?",
+      "An independent private trader enjoying the exclusive benefit. Identify who operates the monopoly and under what law."
+    ]
+  },
+  "A-lokpal": {
+    "description": "State the Union body's jurisdiction and its procedural role.",
+    "seconds": 30,
+    "turns": [
+      "A short note on Lokpal needs more than the word watchdog. What would you put next?",
+      "Identify the statutory Union body, the covered public functionaries, and its role in dealing with specified corruption complaints. Jurisdiction depends on the Act.",
+      "How should I distinguish the State level?",
+      "Refer to Lokayuktas under the applicable State arrangements. Their powers can differ, so tie each claimed function to its own law."
+    ]
+  },
+  "A-inquiry": {
+    "description": "Explain the difference between inquiry and adjudication.",
+    "seconds": 32,
+    "turns": [
+      "A commission hears witnesses at length. Does that make its report a binding verdict?",
+      "A commission investigates a definite matter of public importance under its statutory mandate. It can find facts and recommend action. Hearing witnesses helps it do that job.",
+      "What protects someone criticised in the report?",
+      "Where conduct or reputation may be prejudiced, consider the statutory opportunity to be heard. Binding liability ordinarily requires separate competent proceedings."
+    ]
+  },
+  "A-esi": {
+    "description": "Identify a dispute assigned to the historical insurance court.",
+    "seconds": 29,
+    "turns": [
+      "A worker disputes entitlement to an insured benefit. Which court appears in the syllabus framework?",
+      "Under the historical Employees' State Insurance Act, the State constituted Employees' Insurance Courts. Section seventy-five identifies the insurance disputes and claims assigned to them.",
+      "How do I distinguish this from an industrial tribunal?",
+      "Name the underlying contribution or benefit issue. A general workplace dispute needs its own jurisdictional basis."
+    ]
+  },
+  "A-laying": {
+    "description": "Distinguish three ways a legislature can scrutinise rules.",
+    "seconds": 27,
+    "turns": [
+      "A minister lays a rule before the House. What might happen next?",
+      "Read the laying clause. Simple laying informs the House. Negative resolution permits later disapproval or modification. Affirmative resolution requires approval on the statute's terms.",
+      "Can laying rescue a rule beyond the parent Act?",
+      "The rule still needs substantive authority. Treat legislative scrutiny and judicial review as distinct checks."
+    ]
+  },
+  "A-bureaucracy": {
+    "description": "Connect hierarchy to a real administrative decision.",
+    "seconds": 29,
+    "turns": [
+      "What makes bureaucracy more than a long list of posts?",
+      "It is a continuing, organised service. Officials gather information, advise ministers, administer programmes and carry out lawful decisions under supervision.",
+      "How do I explain accountability quickly?",
+      "Follow one refused claim up the hierarchy. Records allow supervision and appeal, while legislative scrutiny and judicial review offer external checks."
+    ]
+  },
+  "A-vigilance": {
+    "description": "Describe where vigilance supervision fits in a corruption case.",
+    "seconds": 31,
+    "turns": [
+      "A complaint reaches the Central Vigilance Commission. Can it sentence the official?",
+      "The Commission performs statutory vigilance functions, including supervision or advice within its defined jurisdiction. Investigation, discipline and trial have their own competent authorities.",
+      "What gives this short note a legal anchor?",
+      "Name the Central Vigilance Commission Act of two thousand three. Identify one covered function, then explain how it contributes to accountability before any final determination."
+    ]
+  },
+  "A-publicpolicy": {
+    "description": "Ask whether a policy pursues an authorised public purpose.",
+    "seconds": 32,
+    "turns": [
+      "An officer defends a restriction by saying public policy demands it. What should an examiner expect me to ask?",
+      "Which statutory power supports it, what public purpose is being pursued, and what evidence connects this restriction to that purpose?",
+      "Can public policy also appear in a contract question?",
+      "Yes. A grossly unfair term imposed through unequal bargaining power may attract public-policy scrutiny. Explain which use of the term your facts engage."
+    ]
+  },
+  "A-waiver": {
+    "description": "Identify which kind of right a person purported to give up.",
+    "seconds": 30,
+    "turns": [
+      "A party knows a panel member has a connection and raises it only after losing. Might waiver matter?",
+      "Ask whether the party knew the material facts and had a real opportunity to object. Waiver is the informed relinquishment of a right capable of being waived.",
+      "Is a signed waiver of Article fourteen equally effective?",
+      "Basheshar Nath gives the limit. The State cannot use that agreement to validate arbitrary treatment contrary to constitutional equality."
+    ]
+  },
+  "A-laches": {
+    "description": "Evaluate delay by its explanation and effects.",
+    "seconds": 29,
+    "turns": [
+      "A writ petition arrives three years late. Can I decide laches from the calendar alone?",
+      "Ask when the petitioner knew of the wrong, why the delay occurred and who relied on the existing position. Laches concerns unreasonable delay in seeking discretionary relief.",
+      "What fact could weigh the other way?",
+      "A continuing wrong or a convincing explanation may matter. End by weighing those circumstances against prejudice to others."
+    ]
+  },
+  "A-french": {
+    "description": "Explain the French administrative court through a service dispute.",
+    "seconds": 31,
+    "turns": [
+      "A person seeks redress for injury caused by a French public service. What is distinctive about the French model?",
+      "A specialised order of administrative courts deals with public-law disputes, with the Council of State at its apex. The applicable principles can reflect the nature of the service.",
+      "What's the point of mentioning Blanco?",
+      "It illustrates a distinct approach to State liability and jurisdiction. Use it to explain specialisation in controlling administration."
+    ]
+  },
+  "A-directions": {
+    "description": "Find the boundary between filling a gap and changing a rule.",
+    "seconds": 31,
+    "turns": [
+      "Service rules say nothing about the format of an application. Can a departmental circular prescribe a form?",
+      "An executive instruction can fill a genuine administrative gap if it is consistent with the governing law. Sant Ram Sharma illustrates that principle.",
+      "What if the circular adds a disqualification the rules exclude?",
+      "A circular cannot supersede statutory rules. Compare the texts and identify the precise inconsistency."
+    ]
+  },
+  "A-pleasure": {
+    "description": "Read civil-service tenure alongside its constitutional protections.",
+    "seconds": 28,
+    "turns": [
+      "If a public servant holds office during pleasure, could a minister dismiss them on a whim?",
+      "Read Article three ten with Article three eleven. Tenure at constitutional pleasure is qualified by constitutional safeguards and judicial review.",
+      "What should I check in a dismissal?",
+      "The authority's rank, whether the action is punitive, the inquiry and opportunity to defend, and the exact basis for any claimed exception."
+    ]
+  },
+  "A-maladministration": {
+    "description": "Use a delayed public service to identify the wrong and remedy.",
+    "seconds": 32,
+    "turns": [
+      "A widow's benefit file circulates for months and nobody takes responsibility. Which idea does that illustrate?",
+      "Maladministration can take the form of delay, unfair handling or poor execution of a public duty. Identify who was supposed to act.",
+      "Which remedy would fit that example?",
+      "Departmental grievance procedures may secure action. If there is an enforceable duty to decide, mandamus may help. Prove any alleged corruption or compensable injury separately."
+    ]
+  },
+  "A-comparative": {
+    "description": "Compare institutions by the work they do for a complainant.",
+    "seconds": 31,
+    "turns": [
+      "How do I fit three countries into a short comparative note?",
+      "Choose one question. Where does a complainant take an administrative grievance? Use a British parliamentary ombudsman, an American agency process and the French administrative courts to illustrate different arrangements.",
+      "What's the payoff for an Indian exam answer?",
+      "Compare function and legal effect. Investigation, specialist adjudication and judicial review give a complainant different kinds of relief."
+    ]
+  },
+  "A-remedies": {
+    "description": "Choose a remedy by naming the result the claimant needs.",
+    "seconds": 28,
+    "turns": [
+      "An unlawful administrative order costs a trader money. Should every answer end with a writ?",
+      "Ask what the trader wants. A statutory appeal may correct the merits, a declaration may clarify rights, and an appropriate damages claim needs its own legal basis.",
+      "How do I keep the answer precise?",
+      "Name the forum and what it can award. Removing an order and compensating a proven loss are distinct objectives."
+    ]
+  },
+  "B-natural": {
+    "description": "Plan an essay that follows a decision from accusation to remedy.",
+    "seconds": 38,
+    "turns": [
+      "If I open a natural justice essay with the two Latin maxims, what keeps the rest from sounding like a list?",
+      "Give them work to do. A college alleges cheating. Ask who investigates, what the student sees, who hears the reply, and who decides. Use Kraipak for an interested selector and fair hearing principles for disclosure.",
+      "Where do I put exceptions and the remedy?",
+      "Change one fact. A witness genuinely needs protection. Consider a summary that allows an effective answer. Then explain when an unfair decision may be quashed and sent back for a fresh hearing."
+    ],
+    "fullEssay": {
+      "seconds": 177,
+      "turns": [
+        "Explain Principles of Natural Justice.",
+        "Introduction and legal principles. Natural justice requires impartiality and meaningful opportunity to be heard where administrative action affects rights or interests. The two principal rules are nemo judex in causa sua and audi alteram partem. reasoned decisions help make fairness effective. The scope of procedure depends on the statute, nature of the decision and civil consequences.",
+        "Statutory foundation and related provisions. Article 14. Equality before law. Article 21. Life and personal liberty.",
+        "Scope, exceptions and application. Notice, disclosure, opportunity to respond, unbiased adjudication and reasons ordinarily secure fairness. Urgency, confidentiality, necessity and valid statutory exclusion may modify the procedure, but cannot be assumed merely for convenience.",
+        "Case laws. A.K. Kraipak versus Union of India. 1969. Supreme Court of India. Facts. A candidate for selection to the Indian Forest Service sat on the selection board and participated in assessing rivals. Judgment. The selection was set aside because the procedure was affected by bias. Ratio. Natural justice applies to administrative decisions. the dividing line between administrative and quasi-judicial acts is thin.",
+        "Maneka Gandhi versus Union of India. 1978. Supreme Court of India. Facts. The government impounded the petitioner's passport in public interest without initially supplying reasons or a hearing. Judgment. The Court construed the power with procedural fairness, taking account of the government's assurance of a hearing. Ratio. Procedure affecting personal liberty must be fair, just and reasonable. the fundamental rights are interconnected.",
+        "State of Orissa versus Dr. (Miss) Binapani Dei. 1967. Supreme Court of India. Facts. The State changed a government doctor's recorded birth date and retired her without a fair opportunity to contest the material. Judgment. The adverse administrative decision was invalidated. Ratio. Even administrative orders involving civil consequences must comply with fair procedure.",
+        "Ridge versus Baldwin. 1964. House of Lords, UK. Facts. A chief constable was dismissed by a watch committee without an adequate opportunity to defend himself. Judgment. The dismissal was held void. Ratio. A statutory dismissal power affecting office may require a fair hearing.",
+        "Conclusion. A breach may justify quashing or reconsideration. prejudice and the applicable law determine relief."
+      ]
+    }
+  },
+  "B-bias": {
+    "description": "Build a bias essay around different interests and the test for impartiality.",
+    "seconds": 34,
+    "turns": [
+      "Can I use just one selection panel to organise an essay on bias?",
+      "Change the panel member's connection between paragraphs. Give her a financial interest, then a family connection, then a role as the original complainant. Explain why each link can undermine impartial judgment.",
+      "Where should I put the cases and qualifications?",
+      "Use Dimes for financial interest and Kraipak for competitive selection. Finish with disclosure, recusal, informed waiver where available, and necessity only if lawful decision-making would otherwise be impossible."
+    ]
+  },
+  "B-hearing": {
+    "description": "Use the disclosure of adverse evidence to organise a fair-hearing essay.",
+    "seconds": 39,
+    "turns": [
+      "An inspector's secret report costs a shop its licence. How would you build fifteen marks around that fact?",
+      "Start with the civil consequence. Reconstruct a fair process in order. Give notice of the allegation, disclose the substance of the report and offer a meaningful response before an impartial decision-maker.",
+      "Should the shopkeeper always get to cross-examine the inspector?",
+      "Explain when disputed credibility or serious consequences make oral testing important. Use Cooper for fairness despite statutory silence. Then consider real urgency and the appropriate remedy for a material denial."
+    ]
+  },
+  "B-exceptions": {
+    "description": "Match each proposed exception with the reason and limit that support it.",
+    "seconds": 38,
+    "turns": [
+      "How do I stop an essay on exceptions to natural justice becoming a list of excuses?",
+      "Give each exception a factual test. Imminent danger can justify immediate action. Witness protection may justify adapting disclosure. Necessity may justify participation only if a lawful decision would otherwise be impossible.",
+      "Where does Tulsiram Patel go?",
+      "Use it for the specific constitutional exceptions to a service inquiry and identify their conditions. End by asking what fairness can still be provided, at what point, and why that procedure is adequate."
+    ]
+  },
+  "B-reasons": {
+    "description": "Explain how reasons connect evidence, public power and review.",
+    "seconds": 34,
+    "turns": [
+      "Why would an examiner want a whole essay on reasons for a decision?",
+      "Use the people who need them. An applicant needs to know why she lost. The authority has to test its own thinking. A reviewing court needs the path from evidence to conclusion.",
+      "How would you show what inadequate reasons look like?",
+      "Compare a bare refusal with one identifying a missing statutory qualification. Use Mukherjee for the duty in context. Then use Mohinder Singh Gill to discuss an attempt to rescue an order with fresh reasons later."
+    ]
+  },
+  "B-delegation": {
+    "description": "Trace a subordinate rule from its enabling Act through review.",
+    "seconds": 38,
+    "turns": [
+      "I can explain why modern government needs technical rules. How do I turn that into a legal essay?",
+      "Follow one safety regulation. Identify the parent Act's policy, the designated rule-maker, the details left open, and the required procedure. Explain the advantages of expertise and adaptability at the point where they matter.",
+      "What gives the second half an argument?",
+      "Test the regulation three ways. Did the legislature retain its essential policy, did the delegate stay within the Act, and were mandatory safeguards observed? Connect Delhi Laws and Indian Express to those different questions."
+    ]
+  },
+  "B-excessive": {
+    "description": "Test the validity of a delegation separately from misuse of a valid power.",
+    "seconds": 35,
+    "turns": [
+      "Two ministries both make bad rules. Does that prove excessive delegation in both Acts?",
+      "No. In one Act, look for a policy and criteria. A ministry may have ignored perfectly adequate guidance. In the other, the legislature may have left the underlying policy for the ministry to invent.",
+      "How do I compare the authorities?",
+      "Use Delhi Laws to explain essential legislative function and Hamdard Dawakhana to examine an unguided power. Read the whole scheme before deciding whether the defect lies in the grant or the exercise."
+    ]
+  },
+  "B-ultra": {
+    "description": "Work through competence, statutory limits and mandatory procedure.",
+    "seconds": 35,
+    "turns": [
+      "Suppose an exam gives me a licensing rule. How do I cover ultra vires systematically?",
+      "Begin with the Constitution and the competence of the lawmaker. Read the Act for the purpose, subject matter and delegate it authorises. Put the challenged rule against those limits.",
+      "And if the rule falls within those words?",
+      "Look for mandatory consultation, publication or other procedure. Explain the legal consequence of the particular defect. Use Indian Express for review of subordinate legislation, and finish by identifying the part the court can set aside."
+    ]
+  },
+  "B-control": {
+    "description": "Explain the different questions a committee, the public and a court can ask.",
+    "seconds": 38,
+    "turns": [
+      "How would you structure an essay on control of delegated legislation around a real rule?",
+      "Imagine a pollution standard. Before adoption, consultation may expose an impractical threshold. After adoption, laying and a legislative committee can test how the delegated power was used.",
+      "Where does judicial control add something different?",
+      "A court tests the rule against the Constitution, the Act and mandatory procedure. Use Atlas Cycle for the effect of a laying clause. Show how a rule could be politically unpopular yet legally valid, or technically attractive yet unauthorised."
+    ]
+  },
+  "B-subdelegation": {
+    "description": "Locate a second delegation in a chain of administrative decisions.",
+    "seconds": 42,
+    "turns": [
+      "Parliament empowers a board, the board appoints a director, and a clerk sends a letter. Who actually decided?",
+      "That's your essay structure. Identify each authorised function, then ask whether the director exercised a judgment entrusted to the board. The clerk may simply have communicated a decision already made.",
+      "If the arrangement makes the office run better, does that settle validity?",
+      "Look for express permission or necessary implication in the statute. Sahni Silk Mills anchors the issue. Conclude by distinguishing lawful assistance, an authorised further delegation, and an abdication of responsibility."
+    ]
+  },
+  "B-review": {
+    "description": "Turn the grounds of judicial review into questions about a public tender.",
+    "seconds": 40,
+    "turns": [
+      "Three bidders challenge a public tender. How can they help me explain judicial review?",
+      "Give each a distinct complaint. One says the officer lacked power. One points to an irrational scoring decision. One shows it was excluded without the process the rules promised. Those illustrate legality, rationality and procedural fairness.",
+      "How do I end without turning the judge into a tender committee?",
+      "Use Tata Cellular to explain restraint on commercial merits. Address standing, alternative remedies and relief. A court may quash and require lawful reconsideration while leaving the commercial choice to the authority."
+    ]
+  },
+  "B-discretion": {
+    "description": "Compare four ways an administrator can misuse the same discretion.",
+    "seconds": 37,
+    "turns": [
+      "How do I organise an essay when discretion can go wrong in so many ways?",
+      "Take a power to grant street permits. A minister dictates one outcome, an officer rejects every exception, a rival's complaint is treated as decisive, and a permit is denied for revenge. Each shows a different defect.",
+      "Where is the unifying principle?",
+      "The officer must exercise the judgment Parliament entrusted, for the authorised purpose and on relevant facts. Use Jaisinghani on arbitrary power. Conclude with review and lawful reconsideration of the individual case."
+    ]
+  },
+  "B-malafide": {
+    "description": "Show how evidence can distinguish personal hostility from diversion of power.",
+    "seconds": 40,
+    "turns": [
+      "An officer transfers a critic the morning after a public disagreement. Would that prove bad faith?",
+      "Timing may support an inference. Develop both sides. Identify the authorised service purpose, the alleged collateral aim, the records, and any consistent explanation the authority can give.",
+      "How do I work the two kinds of malice into the essay?",
+      "Use Pratap Singh for personal motive and Gurdial Singh for diversion of power. Give particulars for a personal allegation. Explain why pursuit of an unauthorised purpose can invalidate action even without personal hostility."
+    ]
+  },
+  "B-proportion": {
+    "description": "Apply each part of proportionality to one restrictive order.",
+    "seconds": 37,
+    "turns": [
+      "A city bans every street stall to keep one junction clear. What's the first question in a proportionality essay?",
+      "Identify the legitimate objective and whether the ban advances it. Then compare a narrower measure, such as clearing the junction itself. Would it protect traffic equally well with less harm to livelihoods?",
+      "Is there another step after considering alternatives?",
+      "Weigh the gain against the burden. Relate the intensity of review to the rights and statutory context. Om Kumar helps distinguish this inquiry from the more deferential irrationality standard."
+    ]
+  },
+  "B-wednesbury-topic": {
+    "description": "Contrast irrationality with illegality and proportionality using licensing facts.",
+    "seconds": 37,
+    "turns": [
+      "I know the phrase no reasonable authority. What analysis belongs around it?",
+      "Start with the licensing decision and its statutory purpose. Identify the material considered. Ask why the result falls beyond the range of rational choices, even allowing room for different judgments.",
+      "What would a comparison paragraph add?",
+      "An unauthorised purpose can be illegal independently of irrationality. A proportionality inquiry can examine necessity and balance more closely. Use Wednesbury and Tata Cellular to explain the reviewing court's role and its limits."
+    ]
+  },
+  "B-certiorari": {
+    "description": "Build a quashing-writ essay around the legal defect and its consequence.",
+    "seconds": 33,
+    "turns": [
+      "How do I develop certiorari beyond the sentence that a court can quash an order?",
+      "Begin with an identifiable completed decision. Test jurisdiction, compliance with natural justice and qualifying errors of law. For each, tell the reader how the error affects the order.",
+      "Where does the boundary with appeal fit?",
+      "Use Basappa and explain why reweighing two credible witnesses ordinarily belongs elsewhere. Finish with the result of quashing and the possibility of fresh proceedings before the competent body."
+    ]
+  },
+  "B-prohibition": {
+    "description": "Use a jurisdictional timeline to distinguish preventive and corrective relief.",
+    "seconds": 37,
+    "turns": [
+      "A tribunal opens an enquiry, hears evidence and issues a ruling. At which stage should an essay introduce prohibition?",
+      "As soon as an ongoing exercise of jurisdiction threatens to cross the statutory boundary. Give the reader that boundary and show which further step should be restrained.",
+      "Can the essay still discuss a hearing that's partly finished?",
+      "Yes. Separate what remains pending from any completed unlawful order. Use Bengal Immunity for preventive relief, then explain when certiorari might also be needed to remove the effect of an order already made."
+    ]
+  },
+  "B-mandamus": {
+    "description": "Build a mandamus answer around duty, default and the scope of the order.",
+    "seconds": 39,
+    "turns": [
+      "A trust running a public institution refuses to do something its staff say is legally due. Can mandamus reach it?",
+      "Start with the legal source and public character of the duty, the applicant's position, and the refusal or failure. Andi Mukta shows why the body's private form does not settle the inquiry.",
+      "What would the court actually direct?",
+      "Specify the performance owed. An authority may have to make a decision while retaining discretion over its outcome. Contrast a fixed mandatory obligation with a purely private bargain, then address any effective alternative remedy."
+    ]
+  },
+  "B-habeas": {
+    "description": "Follow a detention from its original basis to the relief available today.",
+    "seconds": 37,
+    "turns": [
+      "If the arrest was valid on Monday, what question remains in a habeas corpus essay on Friday?",
+      "What authorises custody today? Trace the order, its duration and any intervening authority. Explain who may petition and how Article two twenty-six or Article thirty-two may protect liberty in the relevant circumstances.",
+      "Where do the cases help?",
+      "Kanu Sanyal focuses the inquiry on legality. Rudul Sah shows why release may leave a separate question of public-law compensation for established unlawful detention. Keep the factual basis of each remedy clear."
+    ]
+  },
+  "B-quo": {
+    "description": "Distinguish legal eligibility for a public office from selection on merit.",
+    "seconds": 40,
+    "turns": [
+      "One candidate has better publications. The appointed candidate lacks a qualification required by law. Which complaint drives quo warranto?",
+      "The missing mandatory qualification. Identify the substantive public office, the binding eligibility rule, and how the holder's appointment violated it. Explain why the challenger needn't claim the post personally.",
+      "How would I use the University of Mysore case?",
+      "Use it to mark the line between legal authority to hold office and reassessing expert judgments of suitability. Conclude with the effect of a successful challenge on continued occupation."
+    ]
+  },
+  "B-tort": {
+    "description": "Trace the movement from sovereign immunity to narrower, fact-specific claims.",
+    "seconds": 35,
+    "turns": [
+      "The question asks about the State's tortious liability. What's a better opening than a list of case names?",
+      "Ask who caused the injury, in what function, and under which legal route damages are claimed. Use the ordinary driving in Vidyawati and the police custody of seized property in Kasturi Lal to show the historical distinction.",
+      "What brings the essay forward?",
+      "Use Nagendra Rao to discuss the narrowing of immunity. Then give a separate paragraph to constitutional compensation for an established rights violation. Tie the remedy back to the function and injury you began with."
+    ]
+  },
+  "B-contract": {
+    "description": "Compare enforcement of a government bargain with compensation for a retained benefit.",
+    "seconds": 38,
+    "turns": [
+      "The State receives building supplies under an informal agreement. How does that give me a whole contract essay?",
+      "Examine Article two ninety-nine. Was the contract expressed in the name of the President or Governor, executed on that person's behalf, and signed by an authorised person? Use Mulamchand to explain the importance of those formalities.",
+      "Then what about the supplies already used?",
+      "Consider restitution under section seventy and the B K Mondal case. Was the supply lawful, meant to be paid for, and enjoyed by the State? Distinguish compensation for the benefit from enforcing the defective agreement."
+    ]
+  },
+  "B-rulelaw": {
+    "description": "Reconcile Dicey's principles with discretion in a modern welfare State.",
+    "seconds": 39,
+    "turns": [
+      "If rule of law excludes arbitrary power, how can the modern State give officials so much choice?",
+      "Distinguish legal discretion from personal will. Start with Dicey's account of supremacy of law, equality, and rights protected through ordinary law. Then explain India's written guarantees and constitutional remedies.",
+      "Which example connects the historical and Indian parts?",
+      "Use an arbitrary distinction between applicants. Article fourteen supplies the equality standard and a writ provides review. Finish by showing how statutory guidance, reasons and independent courts discipline discretion."
+    ]
+  },
+  "B-separation": {
+    "description": "Test constitutional overlap against the essential functions of each branch.",
+    "seconds": 37,
+    "turns": [
+      "A legislature sets policy, a ministry issues a rule, and a tribunal decides a dispute under it. Has separation of powers failed?",
+      "Use that sequence to explain functional separation and permitted overlap in India. Ram Jawaya rejects a rigid division. Look at the legal basis and limits of each body's work.",
+      "Where would you draw a real boundary?",
+      "Identify an essential function, such as the legislature's policy choice or a court's adjudication. Explain the difference between changing the underlying law and simply dictating the result of a case."
+    ]
+  },
+  "B-nature": {
+    "description": "Explain the growth of administrative law through the risks created by new functions.",
+    "seconds": 37,
+    "turns": [
+      "My essay starts with the welfare State. How do I move from history to legal analysis?",
+      "Show the change in work. Delivering services and regulating industry requires rule-making, inspections and specialist decisions. Each new function creates a question about authority, procedure or remedy.",
+      "Which example could carry the conclusion?",
+      "A regulator makes safety rules and withdraws a factory licence. Test delegation under the Act, fairness to the factory, and review of the order. You have shown both the need for administration and the need to control it."
+    ]
+  },
+  "B-constitutional": {
+    "description": "Show how constitutional structure and statutory controls operate on the same facts.",
+    "seconds": 33,
+    "turns": [
+      "Where exactly do constitutional and administrative law meet in a recruitment essay?",
+      "Start with Articles fourteen and sixteen and the constitutional distribution of executive power. Then examine who conducts the selection, which rules apply, and whether the board acted impartially.",
+      "Which authority illustrates that overlap?",
+      "Kraipak. An interested board member's role raises a concrete fairness problem within public recruitment. End with judicial review under Article two twenty-six, connecting constitutional remedy to the specific administrative defect."
+    ]
+  },
+  "B-expectation": {
+    "description": "Build both sides of an essay on departure from settled policy.",
+    "seconds": 35,
+    "turns": [
+      "A housing authority changes its allocation practice. How can I argue both sides of legitimate expectation?",
+      "For the applicants, prove a consistent practice or clear assurance and the unfairness of an abrupt departure. Use Navjyoti to show how changes in priority can matter in practice.",
+      "And for the authority?",
+      "Identify its power to revise policy, the public interest and the procedure it followed. Separate a possible entitlement to fair consideration from a claim to the old substantive benefit. Conclude on the particular justification offered."
+    ]
+  },
+  "B-estoppel": {
+    "description": "Test a reliance claim against legality and the public interest.",
+    "seconds": 38,
+    "turns": [
+      "What would make an essay about a withdrawn government incentive analytical?",
+      "Ask four linked questions. What exactly was promised? Was the promise lawful? What did the investor do in reliance? Why would withdrawal be inequitable? Use Anglo Afghan Agencies or Motilal Padampat to connect promise and reliance.",
+      "How does government answer that case?",
+      "A court cannot compel a statutory breach or freeze legislative power. Assess evidence of an overriding public interest and the consequences of withdrawal. A change of mind alone doesn't answer a proven reliance claim."
+    ]
+  },
+  "B-accountability": {
+    "description": "Trace one service failure through political, administrative and judicial controls.",
+    "seconds": 33,
+    "turns": [
+      "Suppose public housing is delayed. How many different kinds of accountability can I show with that example?",
+      "Several, if you give each a function. A department examines performance, an audit traces expenditure, the legislature questions policy, and a competent court or forum can address an enforceable wrong.",
+      "How should the cases fit?",
+      "Use Lucknow Development Authority for deficient service and Vineet Narain for independent oversight. Compare the remedies each mechanism can produce and explain which would actually address the claimant's injury."
+    ]
+  },
+  "B-resjudicata": {
+    "description": "Separate a merits decision, a technical disposal and a fresh cause of action.",
+    "seconds": 36,
+    "turns": [
+      "How do I build an essay on finality without just quoting a rule?",
+      "Tell the story of two petitions. Compare parties, issues, competence and the basis of the first disposal. Daryao shows why a final merits decision matters even where constitutional remedies are sought.",
+      "What would change the result in the second petition?",
+      "A materially new cause or a technical first dismissal changes the inquiry. Also explain constructive res judicata where a ground ought to have been raised before. End by balancing finality with the facts of the particular claim."
+    ]
+  },
+  "B-pil": {
+    "description": "Explain liberal standing alongside the safeguards against private misuse.",
+    "seconds": 35,
+    "turns": [
+      "If an organisation petitions for workers, how should a public interest litigation essay begin?",
+      "Explain the access problem. Show the rights affected, why the workers cannot practically litigate, and the petitioner's good faith. Use Bandhua Mukti Morcha to illustrate flexible procedure in a rights case.",
+      "What's the counterargument worth addressing?",
+      "Relaxed standing can be abused. Test motive, evidence and the public character of the remedy. Distinguish opening the court's doors from proving a violation or taking over policy choices entrusted elsewhere."
+    ]
+  },
+  "B-alternative": {
+    "description": "Analyse the effectiveness of a statutory remedy and the case for immediate review.",
+    "seconds": 39,
+    "turns": [
+      "A trader could appeal a cancelled licence but petitions the High Court. What will the judge want to know?",
+      "Whether the appeal is effective and what kind of defect is alleged. Explain why courts ordinarily respect statutory schemes and why Article two twenty-six remains available in appropriate cases.",
+      "How do I avoid listing Whirlpool exceptions mechanically?",
+      "Change the facts. A disagreement about valuation can go to appeal. A licensing body acting outside jurisdiction or denying any hearing raises a different concern. Explain why that difference matters to the exercise of discretion."
+    ]
+  },
+  "B-tribunal": {
+    "description": "Balance specialist adjudication with independence and High Court supervision.",
+    "seconds": 36,
+    "turns": [
+      "How should I structure an essay on administrative tribunals if the question asks for evaluation?",
+      "Start with the need for expertise and timely decisions. Use a service dispute to test statutory jurisdiction, independence of members, fair procedure and a reasoned decision.",
+      "What constitutional limit should the conclusion address?",
+      "Trace the issue from Sampath Kumar to L. Chandra Kumar. Tribunal adjudication can remain the first forum in its assigned field while High Court review under Articles two twenty-six and two twenty-seven remains constitutionally protected."
+    ]
+  },
+  "B-quasijudicial": {
+    "description": "Compare policy formulation, individual adjudication and the demands of fairness.",
+    "seconds": 38,
+    "turns": [
+      "A department sets an admissions policy and later cancels one student's admission. Why analyse those acts separately?",
+      "One sets a general policy. The other applies standards to disputed facts with individual consequences. Examine the statutory scheme, the nature of the decision, and any duty to act judicially.",
+      "Are administrative decisions automatically free of hearing requirements?",
+      "Kraipak explains why the old dividing line is thin. Discuss the actual fairness needed in each setting, including impartiality, a chance to answer and reasons where appropriate."
+    ]
+  },
+  "B-civil": {
+    "description": "Connect service recruitment and discipline with constitutional safeguards.",
+    "seconds": 37,
+    "turns": [
+      "How can a service-law essay move from recruitment to discipline without losing its thread?",
+      "Follow one official. Articles fourteen and sixteen govern equality in public employment. Service rules govern entry and duties. If discipline follows, examine the character of the order and the authority imposing it.",
+      "When should I discuss Article three eleven?",
+      "When dismissal, removal or reduction in rank is at issue. Use Dhingra for punitive action and Tulsiram Patel for the specified exceptions to inquiry. Tie each protection to the facts that trigger it."
+    ]
+  },
+  "B-rti": {
+    "description": "Build an access-to-information essay around a request that is partly exempt.",
+    "seconds": 36,
+    "turns": [
+      "A citizen asks for a public works file that includes some protected material. How would you build the essay?",
+      "Explain the right to seek an existing record, proactive disclosure by public authorities and the officer's response obligations. Then read the relevant exemption and consider the applicable public-interest provisions.",
+      "What if only two pages qualify for protection?",
+      "Discuss severability and the reasons for withholding those pages. Trace the appeal under section nineteen and when penalties under section twenty may arise. End with the practical outcome for the requester."
+    ],
+    "fullEssaySource": "q01"
+  },
+  "B-privilege": {
+    "description": "Weigh competing public interests in a claim to withhold a government record.",
+    "seconds": 33,
+    "turns": [
+      "A confidential report might prove a claimant's case. What makes this a privilege essay rather than a simple call for transparency?",
+      "Set out both public interests. Disclosure may affect a protected State function. Withholding the report may impair justice. Identify the applicable evidence law and who must justify the claim.",
+      "How should I use Raj Narain here?",
+      "Use it to explain the public interest in open government and the need to examine a secrecy claim. Consider the record's contents and lawful options for limited disclosure before reaching your conclusion."
+    ]
+  },
+  "B-corporations": {
+    "description": "Analyse the status, powers and controls of a public undertaking.",
+    "seconds": 40,
+    "turns": [
+      "A corporation runs a public utility and also makes commercial contracts. How can I cover its legal position?",
+      "Separate the questions. What instrument created it? What powers and liabilities follow? Is it an instrumentality of the State under Article twelve? Use ownership, control, funding and functions as evidence.",
+      "Does every dispute then have the same remedy?",
+      "Examine the duty and the relief sought. An arbitrary public selection can raise equality issues. An ordinary bargain may call for contract remedies. Add audit and legislative oversight to complete the accountability picture."
+    ]
+  },
+  "B-monopoly": {
+    "description": "Distinguish a genuine State trading scheme from an exclusive private benefit.",
+    "seconds": 33,
+    "turns": [
+      "A State statute excludes private traders but uses agents to buy the commodity. Is that enough to invalidate the monopoly?",
+      "Start with Article nineteen, clause one, sub-clause g, and the State trading provision in clause six. Identify the statutory scheme and who controls and benefits from the trade.",
+      "What can the agents' role tell us?",
+      "Akadasi Padhan helps distinguish an agent acting for the State from an independent trader enjoying a private monopoly. Explain where the facts fall and check other applicable constitutional limits."
+    ]
+  },
+  "B-lokpal": {
+    "description": "Compare an ombudsman's purpose with the Lokpal's statutory jurisdiction.",
+    "seconds": 39,
+    "turns": [
+      "How can I organise an essay that asks about ombudsman, Lokpal and Lokayukta together?",
+      "Begin with the grievance being addressed. Explain independent scrutiny of public administration as the broader model. Then examine the Union Lokpal's specified jurisdiction over corruption allegations and the statutory route from complaint to action.",
+      "And the comparison at State level?",
+      "Explain that State arrangements vary. Compare jurisdiction, investigation and possible outcomes. Finish by distinguishing these mechanisms from departmental discipline, ordinary grievances and criminal adjudication."
+    ]
+  },
+  "B-inquiry": {
+    "description": "Follow a commission from appointment to the legal effect of its report.",
+    "seconds": 37,
+    "turns": [
+      "A public disaster leads to a commission of inquiry. What legal questions give the essay a structure?",
+      "Ask who appointed it, what definite matter of public importance it may investigate, and which fact-finding powers the Act gives it. Then follow the impact on a witness whose conduct may be criticised.",
+      "What happens when the commission reports?",
+      "Discuss the opportunity to answer adverse material and the report's ordinary recommendatory effect. Use Ram Krishna Dalmia for the institution's role. Any binding civil or criminal consequence requires the appropriate legal process."
+    ]
+  },
+  "B-esi": {
+    "description": "Trace an insurance dispute through the historical statutory forum.",
+    "seconds": 39,
+    "turns": [
+      "How do I develop an essay on E S I courts when there's no case I need to memorise?",
+      "Use the historical statute in the syllabus. Section seventy-four concerns constitution of the Employees' Insurance Court. Section seventy-five defines disputes and claims, such as contribution liability or benefit entitlement.",
+      "What would I add after jurisdiction?",
+      "Trace an employer's contribution dispute to the specialised forum and explain the limits on ordinary civil jurisdiction for assigned matters. Section eighty-two provides a High Court appeal involving a substantial question of law. Label the statutory period clearly."
+    ]
+  },
+  "B-laying": {
+    "description": "Evaluate three kinds of laying clause and the effect of non-compliance.",
+    "seconds": 37,
+    "turns": [
+      "Two Acts both say rules must be laid before the legislature. Could failure have different consequences?",
+      "Yes. Compare the actual clauses. One might require information only. Another permits disapproval. A third makes affirmative approval necessary. Identify when each rule takes effect and what the House can do.",
+      "Where does Atlas Cycle help?",
+      "Use it on legislative intention and whether the particular requirement is mandatory or directory. Finish by explaining why legislative scrutiny does not cure a rule that exceeded the enabling power from the outset."
+    ]
+  },
+  "B-bureaucracy": {
+    "description": "Pair the benefits of administrative hierarchy with checks on delay and arbitrariness.",
+    "seconds": 36,
+    "turns": [
+      "How do I give an essay on bureaucracy some tension?",
+      "Follow a benefits file. Specialisation can improve accuracy, hierarchy can make supervision possible, and records give continuity. The same file may stall if every officer passes responsibility upwards.",
+      "Which checks answer those risks?",
+      "Link delay to complaint and review, expenditure to audit, and policy to ministerial responsibility before the legislature. Explain how service rules and lawful discipline maintain professional accountability while protecting impartial administration."
+    ]
+  },
+  "B-vigilance": {
+    "description": "Trace a corruption allegation through vigilance, investigation and discipline.",
+    "seconds": 40,
+    "turns": [
+      "A department refers a complaint to the Central Vigilance Commission. What should my essay follow?",
+      "Begin with the statutory institution and the categories it covers. Identify the vigilance or supervisory function involved. Then distinguish the roles of the investigating agency, disciplinary authority and prosecuting forum.",
+      "How do I evaluate the arrangement?",
+      "Ask how independence and oversight improve the credibility of investigation, using Vineet Narain as background. End with the limits of advisory or supervisory power and the procedural protections before guilt or punishment."
+    ]
+  },
+  "B-publicpolicy": {
+    "description": "Distinguish review of a policy choice from public policy in contract law.",
+    "seconds": 39,
+    "turns": [
+      "The phrase public policy appears in both administrative decisions and contracts. How could I cover both without mixing them up?",
+      "Use two examples. A minister revises permits for a stated public objective. Test authority, relevance and equality. A public employer imposes an oppressive standard term. Examine bargaining power and the legal effect of the term.",
+      "Which case helps with the second example?",
+      "Central Inland Water Transport. Explain how the contract issue differs from judicial restraint over a lawful policy choice. Conclude by identifying the legal standard in each setting."
+    ]
+  },
+  "B-waiver": {
+    "description": "Compare an informed procedural waiver with a purported surrender of equality.",
+    "seconds": 37,
+    "turns": [
+      "Can I open a waiver essay with two signatures on identical forms?",
+      "Yes, if the underlying rights differ. One person knowingly declines a personal procedural opportunity. Another signs away Article fourteen protection. Examine knowledge, voluntariness, opportunity, and whether the law permits that right to be waived.",
+      "What ties the cases together?",
+      "Use Manak Lal to discuss timely objections to bias and Basheshar Nath for constitutional equality. The decisive issue is the nature and public purpose of the protection, as well as what the person actually understood."
+    ]
+  },
+  "B-laches": {
+    "description": "Assess delay as an equitable objection to discretionary relief.",
+    "seconds": 35,
+    "turns": [
+      "A promotion is challenged years later. What belongs in a laches essay besides the length of delay?",
+      "Construct the timeline. When did the employee know, what steps did she take, and which appointments or expectations have since arisen? Explain the discretionary character of writ relief and the prejudice of reopening settled events.",
+      "What should I say for the employee?",
+      "Test any genuine explanation or continuing wrong. Use Bhailal Bhai for unreasonable delay. Reach a fact-sensitive conclusion about relief instead of treating every delayed petition as automatically barred."
+    ]
+  },
+  "B-french": {
+    "description": "Explain the French model by tracing the forum, rule and remedy.",
+    "seconds": 39,
+    "turns": [
+      "I can name the Conseil d'État. What should the examiner learn from the next paragraph?",
+      "Show a dispute involving public administration moving through a specialised administrative jurisdiction. Explain the Council of State's adjudicatory and advisory roles, and the development of rules responsive to public services.",
+      "How could Blanco and a comparison help?",
+      "Blanco illustrates distinctive principles of State liability. Compare the French forum with the historical English emphasis on ordinary courts and India's writ jurisdiction. Ask how each model makes an administrator answerable in practice."
+    ]
+  },
+  "B-directions": {
+    "description": "Test executive instructions against statutes and statutory service rules.",
+    "seconds": 41,
+    "turns": [
+      "A department issues three circulars. One sets office hours, one clarifies a form, one changes eligibility for promotion. How would you analyse them?",
+      "Identify the source and legal effect of each. Instructions may organise administration or supplement a genuine gap. A change that contradicts a statutory service rule requires lawful authority to amend that rule.",
+      "What's the role of Sant Ram Sharma?",
+      "Use it for the distinction between supplementation and supersession. Examine the text, any affected rights, and whether the circular merely guides officials or purports to impose a new binding condition."
+    ]
+  },
+  "B-pleasure": {
+    "description": "Trace the doctrine of pleasure through a dismissal and its exceptions.",
+    "seconds": 36,
+    "turns": [
+      "How do I explain pleasure tenure without making civil servants sound entirely unprotected?",
+      "Start with Article three ten, then put a dismissal through the safeguards of Article three eleven. Identify rank, punitive effect, the ordinary inquiry, and an effective chance to defend.",
+      "What if the government invokes security or impracticability?",
+      "Keep the exceptions separate. Ask who must be satisfied and what the Constitution requires for that ground. Use Tulsiram Patel to explain limited departures and review of whether the claimed conditions existed."
+    ]
+  },
+  "B-maladministration": {
+    "description": "Distinguish a poor service, an unlawful order and alleged corruption.",
+    "seconds": 39,
+    "turns": [
+      "A hospital loses an application, refuses to explain, and demands an unofficial payment. Could these facts organise an essay on maladministration?",
+      "Yes. Separate delay and poor records, possible denial of a public duty, and a specific corruption allegation. Each requires different evidence and a different institution to respond.",
+      "How do I tie remedies to those facts?",
+      "Administrative redress can locate the file, review can secure a lawful decision, and the relevant vigilance authority can examine the payment demand. Discuss compensation only if the forum and legal basis support it."
+    ]
+  },
+  "B-comparative": {
+    "description": "Compare administrative institutions by access, independence and legal effect.",
+    "seconds": 37,
+    "turns": [
+      "A comparative essay often turns into three travel guides. What's a better organising question?",
+      "Ask how a citizen challenges an administrative wrong. Compare a British parliamentary ombudsman investigating a grievance, an American agency deciding a statutory matter, and a French administrative court reviewing public action.",
+      "What makes that a comparison rather than three descriptions?",
+      "Use the same criteria each time. Who can approach it, how independent is it, and what legal effect does its decision have? Then locate Indian tribunals, writ courts and ombudsmen against those criteria."
+    ]
+  },
+  "B-remedies": {
+    "description": "Choose among appeal, judicial review, restitution and compensation.",
+    "seconds": 38,
+    "turns": [
+      "A public body makes a bad decision and keeps a benefit it received. Can one remedy answer every part?",
+      "Start with the claimant's objective. A statutory appeal may revisit the merits, a writ may correct a legal defect, and a restitution claim can address a qualifying retained benefit. Identify the legal basis for each.",
+      "Where does compensation enter?",
+      "Distinguish private damages from exceptional public-law compensation for an established fundamental-rights violation. Use Rudul Sah for liberty or Mondal for restitution. End by matching the proposed relief to the actual injury."
+    ]
+  },
+  "problem-tax": {
+    "description": "Compare a tax on sales with the council's actual rule-making power.",
+    "seconds": 37,
+    "turns": [
+      "Traders face a new tax. The only authority cited is a general power to make rules. What's the first issue?",
+      "Article two sixty-five requires authority of law for a tax. Read the charging provisions and the delegation. Has the legislature authorised this levy and supplied its essential basis?",
+      "If the Act only talks about regulating trade, where does that leave the rule?",
+      "On those facts, the rule goes beyond its parent Act. Explain the missing taxing authority before concluding that the levy can be challenged as substantively ultra vires."
+    ]
+  },
+  "problem-unguided": {
+    "description": "Look for legislative guidance before evaluating the prohibition.",
+    "seconds": 39,
+    "turns": [
+      "Parliament says the government can make any law necessary in the public interest. The government imposes a prohibition. Which instrument is on trial?",
+      "Potentially both. First read the whole Act for a policy, safeguards and limits. Delhi Laws reserves the essential legislative choice to the legislature.",
+      "Suppose those are the only guiding words anywhere in the Act?",
+      "Then the challenge to excessive delegation is strong. If the wider Act supplies a policy, test the particular prohibition against it instead. Make your conclusion turn on that search for guidance."
+    ]
+  },
+  "problem-professor": {
+    "description": "Spot the conflict even though the committee only recommends expulsion.",
+    "seconds": 37,
+    "turns": [
+      "The professor reported the cheating and then sat on the committee recommending expulsion. Must the student prove the professor was secretly hostile?",
+      "Ask whether the dual role gives rise to a reasonable apprehension of bias. Someone who made the accusation is now assessing it. Kraipak shows how participation can affect a collective decision.",
+      "Even though this committee only recommends the outcome?",
+      "Trace the recommendation's influence. On these facts, seek fresh consideration by an impartial body. A fresh hearing still leaves the cheating allegation to be decided on evidence."
+    ]
+  },
+  "problem-tribunal-hearing": {
+    "description": "Choose a remedy for a completed decision reached without hearing evidence.",
+    "seconds": 33,
+    "turns": [
+      "The tribunal has already decided. Neither side got to present evidence. Which word in that question changes the writ?",
+      "Already. Ask whether the denied opportunity was material to a fair hearing. If it was, certiorari can quash the completed order under Article two twenty-six.",
+      "Would the High Court then hear all the evidence itself?",
+      "Ordinarily it sends the dispute back for lawful reconsideration. Close with the hearing each party should receive and leave the merits to the tribunal."
+    ]
+  },
+  "problem-promise": {
+    "description": "Weigh a relied-on exemption promise against statutory and public-interest limits.",
+    "seconds": 34,
+    "turns": [
+      "A business invested because government promised an exemption. Government withdraws it. Does reliance finish the analysis?",
+      "It's the starting point. Identify a clear promise, authority to make it and the change of position it induced. Motilal Padampat supplies the promissory estoppel principle.",
+      "What could still defeat the claim?",
+      "The promise may conflict with statute, or an overriding public interest may justify withdrawal. Ask for evidence of that interest and reach a conditional conclusion based on the promised exemption's legality."
+    ]
+  },
+  "problem-punish": {
+    "description": "Test the reason offered for dispensing with a disciplinary inquiry.",
+    "seconds": 34,
+    "turns": [
+      "A civil servant was dismissed without inquiry. Government simply says an inquiry was impracticable. Is that enough?",
+      "Look at Article three eleven, clause two. For this exception the empowered authority must record reasons in writing showing why holding an inquiry was not reasonably practicable.",
+      "Which fact would you want to see in the file?",
+      "A concrete obstacle, such as substantiated threats to witnesses, with reasons connecting it to this inquiry. Tulsiram Patel frames the exception. A bare assertion leaves the dismissal open to challenge."
+    ]
+  },
+  "problem-damage": {
+    "description": "Identify the driver's function before analysing State liability.",
+    "seconds": 36,
+    "turns": [
+      "A government driver on ordinary duty negligently injures a pedestrian. Does the word government decide liability?",
+      "Identify the ordinary operational task, the negligence and the connection to employment. Vidyawati supports State liability for negligence in that setting.",
+      "Should the pedestrian automatically claim constitutional compensation?",
+      "The facts support a tort claim if breach, causation and damage are proved. Public-law compensation has a separate foundation. Conclude on the ordinary driving duty the question actually gives you."
+    ]
+  },
+  "problem-duty": {
+    "description": "Distinguish a duty to consider an application from a duty to grant it.",
+    "seconds": 31,
+    "turns": [
+      "An authority refuses even to look at a statutory application. Can the applicant ask the court for the licence itself?",
+      "First identify the public duty to consider it. Mandamus can require the authority to take it up, use relevant criteria and exercise its own judgment.",
+      "So what's the precise last line of my answer?",
+      "Ask for lawful consideration and a decision. If the statute leaves several lawful outcomes, the court ordinarily leaves the choice to the authority."
+    ]
+  },
+  "problem-policy": {
+    "description": "Test an unannounced departure from settled allocation criteria.",
+    "seconds": 35,
+    "turns": [
+      "Applicants used the same published allocation criteria for years. Without warning, the authority changes them. What expectation can they claim?",
+      "Show a settled practice or clear representation and explain why fairness called for notice or an opportunity to respond. Navjyoti gives the principle a concrete setting.",
+      "Do the applicants automatically get their old rankings back?",
+      "Examine the reason for the change and any overriding public interest. The remedy may be fair reconsideration. An expectation of consistent treatment alone doesn't guarantee an allotment."
+    ]
+  },
+  "problem-penalty": {
+    "description": "Work out what makes a punishment vulnerable to judicial review.",
+    "seconds": 37,
+    "turns": [
+      "An employee commits a minor breach and receives a severe punishment. Is the word shocking enough for review?",
+      "Show the mismatch. Identify what the breach involved, its consequences, the statutory objective, and how severe the penalty is. Ranjit Thakur helps explain a punishment strikingly out of proportion.",
+      "Should I name the punishment the judge would prefer?",
+      "Explain the applicable standard and the limited reviewing role. If the disparity meets that standard, the court can intervene and ordinarily leave a fresh penalty decision to the competent authority."
+    ]
+  },
+  "problem-office": {
+    "description": "Test the officeholder's legal eligibility and identify the writ.",
+    "seconds": 32,
+    "turns": [
+      "An appointee lacks a qualification written into the statute. The challenger never applied for the post. Is that fatal?",
+      "For quo warranto, the question is the holder's legal authority to occupy a substantive public office. The challenger needn't establish a better personal claim to it.",
+      "What do I have to prove?",
+      "Identify the public office, the mandatory qualification and the actual deficiency. If those facts hold, continued occupation is vulnerable. Comparative merit would be a different issue."
+    ]
+  },
+  "problem-ongoing": {
+    "description": "Use a pending proceeding to explain preventive relief.",
+    "seconds": 30,
+    "turns": [
+      "A tribunal is still hearing a matter outside its assigned field. Do I wait for the final decision?",
+      "Look at prohibition. Point to the jurisdictional boundary in the statute and explain why the pending matter crosses it. A High Court can restrain further proceedings.",
+      "What if an order has already been made on one part?",
+      "Identify that part separately. Consider certiorari to quash the completed order and prohibition for the continuing excess. Name the stage and the matching relief."
+    ]
+  },
+  "problem-illegal-detention": {
+    "description": "Ask what lawful authority supports custody today.",
+    "seconds": 32,
+    "turns": [
+      "The detention period expired yesterday. A relative moves the High Court today. What must the State explain?",
+      "Its present authority to keep the person in custody. Habeas corpus tests the legality of restraint, and a relative can approach the court for someone who cannot act personally.",
+      "What if the initial arrest was lawful?",
+      "That doesn't supply authority after expiry. Check for a valid fresh order. In its absence seek release, and address any separate compensation claim on its own facts."
+    ]
+  },
+  "problem-repeat-writ": {
+    "description": "Find the facts that make a second writ vulnerable to res judicata.",
+    "seconds": 33,
+    "turns": [
+      "The same petitioner brings the same issue again after a competent High Court decided it on the merits. What's missing from the second petition?",
+      "A genuinely new cause or material fact. The first final merits decision between the parties supports res judicata. Use Daryao to explain why writ jurisdiction also respects finality.",
+      "Could an applicant ever come back after a dismissal?",
+      "Read the earlier order. A technical dismissal or a new cause can change the analysis. Here the stipulated merits ruling and identical issue strongly support the bar."
+    ]
+  },
+  "problem-public-interest": {
+    "description": "Explain standing through the workers' difficulty in reaching court.",
+    "seconds": 36,
+    "turns": [
+      "An organisation approaches the court for vulnerable workers. It hasn't itself lost wages. How does it get standing?",
+      "Show a public wrong, the workers' practical difficulty in seeking relief, and the organisation's genuine connection and good faith. Bandhua Mukti Morcha illustrates access to justice for vulnerable workers.",
+      "Do relaxed standing rules prove the claim?",
+      "They open the door. The court still needs evidence of the violation and a remedy connected to it. Separate who can bring the case from whether it succeeds."
+    ]
+  },
+  "problem-rti-scripts": {
+    "description": "Distinguish access to an evaluated script from a demand for fresh evaluation.",
+    "seconds": 35,
+    "turns": [
+      "A student asks a public examination body for her evaluated script. It replies, answer scripts are always secret. What's the flaw?",
+      "An evaluated script is an existing record. The Supreme Court recognised access under the Right to Information Act in the Aditya Bandopadhyay case. The body must justify any specific exemption.",
+      "What exactly should the student request?",
+      "Access to the script, subject to lawful redactions. Revaluation is a different request. Use the statutory appeal against an unsupported blanket refusal."
+    ]
+  },
+  "problem-privilege-record": {
+    "description": "Separate a record's official origin from a valid privilege claim.",
+    "seconds": 31,
+    "turns": [
+      "In litigation the government says every official record is secret. Does the label decide disclosure?",
+      "Identify the governing evidence law and the injury to public interest that disclosure would cause. The court examines the claim under the applicable procedure.",
+      "What public interest points the other way?",
+      "Fair adjudication may depend on the record. Weigh that against the specified harm, consider whether limited disclosure is possible, and reject a blanket claim based only on official provenance."
+    ]
+  },
+  "problem-monopoly-licence": {
+    "description": "Test whether excluding a trader is enough to invalidate a statutory monopoly.",
+    "seconds": 35,
+    "turns": [
+      "A statute reserves a trade to a State corporation. A private trader says exclusion alone violates freedom of trade. What's the missing constitutional step?",
+      "Read Article nineteen, clause six, sub-clause two. It expressly permits State trading monopolies, including exclusion of citizens, wholly or partly.",
+      "So how should I decide this challenge?",
+      "Check that the undertaking and reservation fit the provision. On the stated ground alone the challenge is weak. Other defects, such as an arbitrary private preference, would need supporting facts."
+    ]
+  },
+  "problem-lokpal-complaint": {
+    "description": "Locate the gap between receiving a complaint and proving corruption.",
+    "seconds": 36,
+    "turns": [
+      "The Lokpal receives a complaint within its jurisdiction. An authority treats the official as guilty that day. Which step was skipped?",
+      "Several. Jurisdiction permits the complaint to be examined. The statutory inquiry or investigation must test the allegation and allow the applicable procedural safeguards.",
+      "How do I finish without prejudging the official?",
+      "Say the conclusion of guilt is premature. Any prosecution and finding of criminal guilt must follow the competent legal process, whatever the ultimate evidence shows."
+    ]
+  },
+  "problem-inquiry-report": {
+    "description": "Explain the legal effect of a commission's fact-finding report.",
+    "seconds": 33,
+    "turns": [
+      "A commission reports that officials caused a loss. An authority treats that as a binding judgment for damages. What is the commission's function?",
+      "Fact-finding on a matter of public importance. Its findings can inform further action. A commission ordinarily doesn't adjudicate civil liability like a court.",
+      "What still has to happen?",
+      "Identify the legally competent forum, evidence and opportunity to contest liability. The report can prompt proceedings, but the authority cannot simply convert its conclusion into a judgment."
+    ]
+  },
+  "problem-waiver-equality": {
+    "description": "Decide whether a signed waiver can validate arbitrary State action.",
+    "seconds": 35,
+    "turns": [
+      "An applicant signs a form surrendering equality protection. The authority then treats the applicant arbitrarily. Does the signature cure it?",
+      "Basheshar Nath explains why Article fourteen cannot be waived to validate unconstitutional State conduct. The guarantee imposes a public obligation on the State.",
+      "Would the same answer apply to every procedural objection?",
+      "A knowing waiver can matter to some personal procedural safeguards. Identify the particular right. Here the purported waiver cannot answer the Article fourteen challenge."
+    ]
+  },
+  "problem-delayed-writ": {
+    "description": "Weigh delay, explanation and the interests of people who relied on an appointment.",
+    "seconds": 34,
+    "turns": [
+      "Someone challenges an appointment years after learning of it. Other people have since acted on the appointment. Is there a fixed writ deadline to count?",
+      "Laches turns on unreasonable delay and its effects. Establish when the challenger knew, whether there is an explanation, and how disturbing the appointment would affect others.",
+      "What conclusion do these facts support?",
+      "Unexplained delay and intervening rights weigh against discretionary relief. Check for a continuing wrong or a compelling justification before concluding that the court may decline the writ."
+    ]
+  }
+}

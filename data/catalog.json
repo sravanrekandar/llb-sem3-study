@@ -8,7 +8,8 @@
       "title": "Property Law",
       "description": "Transfer of Property Act and Easements Act",
       "file": "data/subjects/property.json",
-      "answersFile": "data/answers/property.json"
+      "answersFile": "data/answers/property.json",
+      "fullAudioFile": "data/audio/property-full.json"
     },
     {
       "id": "labour",
@@ -16,7 +17,8 @@
       "title": "Labour & Industrial Law-I",
       "description": "Trade unions, industrial relations and disputes",
       "file": "data/subjects/labour.json",
-      "answersFile": "data/answers/labour.json"
+      "answersFile": "data/answers/labour.json",
+      "fullAudioFile": "data/audio/labour-full.json"
     },
     {
       "id": "company",
@@ -24,7 +26,8 @@
       "title": "Company Law",
       "description": "Incorporation, corporate authority and governance",
       "file": "data/subjects/company.json",
-      "answersFile": "data/answers/company.json"
+      "answersFile": "data/answers/company.json",
+      "fullAudioFile": "data/audio/company-full.json"
     },
     {
       "id": "administrative",
@@ -32,7 +35,13 @@
       "title": "Administrative Law",
       "description": "Scoring-oriented doctrines, case law and problem patterns",
       "file": "data/subjects/administrative.json",
-      "answersFile": "data/answers/administrative.json"
+      "answersFile": "data/answers/administrative.json",
+      "audioFile": "data/audio/administrative.json",
+      "fullAudioFile": "data/audio/administrative-full.json",
+      "expandedEssay": {
+        "key": "B-natural",
+        "file": "data/audio/administrative-natural-expanded.json"
+      }
     },
     {
       "id": "interpretation",
@@ -40,7 +49,8 @@
       "title": "Interpretation of Statutes & Principles of Legislation",
       "description": "Rules of interpretation, aids and presumptions",
       "file": "data/subjects/interpretation.json",
-      "answersFile": "data/answers/interpretation.json"
+      "answersFile": "data/answers/interpretation.json",
+      "fullAudioFile": "data/audio/interpretation-full.json"
     }
   ],
   "menus": [
@@ -51,6 +61,10 @@
     {
       "label": "Answer bank",
       "route": "#/answers/source"
+    },
+    {
+      "label": "Question audio",
+      "route": "#/audio"
     },
     {
       "label": "All cases",

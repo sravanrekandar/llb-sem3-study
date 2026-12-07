@@ -2,6 +2,68 @@
 
 A mobile-first, dark-mode static study app for Andhra University, 3-year LL.B., Semester III. It uses standard HTML, CSS, JavaScript and JSON, with no package manager, framework, backend, account, external font or CDN. The site is designed for GitHub Pages, including project sites served from a repository subpath.
 
+## Build the offline Android app
+
+From the project folder, run:
+
+```sh
+python3 scripts/build_apk.py
+```
+
+The signed installer is `build/android/Sem3-Study.apk`. Transfer it to an Android 8.0 or newer phone with an up-to-date Android System WebView, open it in Files and allow that app to install it if Android asks. Open **Sem3 Study → Question audio** to play the bundled recordings. The written library and audio work on the first launch in airplane mode.
+
+Run the same command after generating more audio, then open the new APK on the phone and choose **Update**. Each build reads the current audio manifests, includes each referenced MP3 once, and prints the number of recordings per paper. Papers awaiting audio still appear in the written library. A missing file referenced by a published manifest stops the build and leaves the previous APK in place. The build does not start audio generation.
+
+The build requires Python 3.9+, JDK 17, Android SDK Platform 35, and Android SDK Build Tools 35.0.0 on macOS or Linux. For an Android Studio installation, install the platform and build tools in SDK Manager, set `ANDROID_HOME` to the SDK directory and set `JAVA_HOME` to the JDK. The builder also recognizes the toolchain under `~/.local/share/sem3-android/` on the development Mac.
+
+Keep a private backup of `~/.local/share/sem3-android/signing/sem3-study.p12`. Personal builds use this key and the same app ID so Android can install updates over the existing app and preserve study progress. The APK and the website keep separate progress. Use **Study guide → Export progress JSON** in one and **Import progress** in the other to transfer it.
+
+## Listen to the full model answers
+
+Open **Question audio**, choose a paper, then choose internal questions, short answers, essays or problems. The five papers have 594 question entries. Recordings appear as their audio manifests are generated. Each recorded answer has a transcript and downloadable MP3s. Longer answers play in numbered parts and continue automatically. The speed control starts at 1× and remembers the listener’s choice.
+
+The student asks the exam question and prompts for provisions, cases or application. The tutor works through the printed model answer in order. For a problem, the recording includes the full fact pattern and the application to those facts. Administrative Law also offers a separate short discussion for each of its 156 questions.
+
+The Principles of Natural Justice topic essay also has a 524-word expanded model answer recorded in two parts by Fola and Holt in Google Vids. Together they run 3 minutes 54 seconds at 1×. Open the expanded player for its written answer, sources, transcript and voiceover scripts. The compact answer is on the same page for comparison.
+
+Property Law uses Google Vids voices throughout. The other papers include local Kokoro voices (Heart for the student and George for the tutor) for scenes that Vids could not generate. The paper manifests record these scene numbers in `localTurns` for each affected part. Both sets of voices speak at their original pace.
+
+Google describes NotebookLM Audio Overviews as two hosts discussing the supplied sources and making connections. These scripts adapt that idea to an exam rehearsal. The student brings up a concrete difficulty, the tutor works it through, and a follow-up changes a fact or tests the limit. Short answers rehearse a distinction, essays develop an argument, and problems connect the facts to the rule and remedy. The written answer on the same page supplies the fuller case and provision references. [Google’s Audio Overview introduction](https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews/)
+
+To try the same question in NotebookLM, supply its prompt, model answer and linked case extracts. Choose a two-host Audio Overview and customise the focus with the instruction below. The short Administrative Law discussions use authored dialogue and Google Vids voices. [Google’s Audio Overview customisation guide](https://blog.google/innovation-and-ai/products/notebooklm-update-october-2024/)
+
+> Rehearse this one Andhra University exam question with a student and a tutor. Open with the student's difficulty about a specific fact. Let the tutor use one rule or authority from the supplied material to work through it. Have the student change one fact or ask the obvious follow-up. Pause briefly and finish with the conclusion the student could write. Aim for about forty seconds, use short turns, and begin directly with the question.
+
+### Listen offline on your phone
+
+1. On Wi-Fi, open the published HTTPS site in the browser you use for study. Go to **Question audio**, choose a paper and tap **Save paper offline**. Keep the tab open until it says **Ready offline**. You can pause or resume a download. Completed recordings stay on the device.
+2. If you already have MP3s from that paper in Downloads or Files, tap **Choose MP3s** instead. Select the files with their original filenames. The site copies matching recordings into its browser storage and shows how many are saved.
+3. Bookmark the study site. Switch on airplane mode, reopen the bookmark in the same browser, open a saved question and press Play. The question player uses the saved copy automatically. Repeat setup for each paper you want to hear offline.
+
+**Remove saved audio** frees space for that paper. Clearing the site's browser data also clears offline recordings and study progress. Use a regular browser tab for exam preparation.
+
+### Reuse the narration in Google Vids
+
+Each paper’s audio library links to a full-answer script ZIP. Open the question’s folder and follow the numbered parts. Each part contains a Google Vids script with one scene per turn and a corresponding SSML file for each scene. Select Fola for student turns and Holt for tutor turns. The student scenes include the workshop’s `[natural pace]` cue. Completed MP3s and transcripts are under `assets/audio/<paper>/full/` and `data/audio/<paper>-full.json`. [Google Vids voiceover controls](https://support.google.com/docs/answer/15070345?hl=en)
+
+To rebuild the narration plan after editing the written bank, run `python3 scripts/build_full_audio.py plan.json`. Use the Google Vids workshop to generate the corresponding scenes. With the exported scene WAVs in a directory, `python3 scripts/pack_full_audio.py plan.json SCENES` joins each part, records its duration and builds the five script ZIPs. The packer’s help describes the WAV format and naming. Add `--scripts-only` to export scripts independently of audio generation.
+
+#### Control generation pace
+
+The queue groups turns by voice and records each submitted batch and verified scene in a local SQLite ledger. Use the same work directory for every run against the same Google account. Start with a dry run to see the number, voice and size of the proposed batches.
+
+```sh
+python3 scripts/vids_queue.py plan.json --dry-run
+python3 scripts/vids_queue.py plan.json --output ./voices --max-scenes 3 --max-words 260 --interval-seconds 60 --max-requests-per-hour 24
+python3 scripts/vids_queue.py --status
+```
+
+The defaults use one signed-in browser at a time. `--once` runs one batch, and `--max-requests 5` limits an invocation to five. To slow an active queue without opening Chrome, run `python3 scripts/vids_queue.py --set-rate --interval-seconds 90 --max-requests-per-hour 12` in the same work directory. A partial rejection starts a 120-second cooldown, and a full rejection starts at 240 seconds. Repeated rejections increase the wait. By default, a scene gets at most two submitted attempts. Rerunning the same command resumes its ledger and checks an outstanding project before sending another request. These settings control the local queue. Google can still reject a request.
+
+The queue uses the Chrome profile authenticated for the Google Vids workshop, its installed Playwright dependencies, Python, Node, FFmpeg and FFprobe. Set `--workshop` and `--profile` when those locations differ from the defaults. `--work-dir` controls where the ledger and private project receipts are kept. To generate only the longer Natural Justice essay, use `data/audio/administrative-natural-expanded.json` as the plan. Pass the same manifest and the resulting WAV directory to `scripts/pack_full_audio.py` to refresh its two MP3s, playback metadata and script pack.
+
+The short Administrative Law discussions have their own script download. Their source is `data/audio/administrative.json`. Run `python3 scripts/build_audio_scripts.py` to rebuild that ZIP.
+
 ## Version 3: exam answer bank
 
 Every existing topic has an authored compact Part A short answer and Part B essay draft, not just a case list. Start from a subject's topic card, tap **Part A · Short**, **Part B · Essay** or **Part C · Problems**. The topic overview also lists relevant questions from the uploaded assignments and mid-semester papers. The global **Answer bank** menu offers four tabs: internal questions, short answers, essay answers and problems. Filter by keyword, priority, Part A/B and internal source. The global search additionally indexes answer text and internal-question prompts, with a result-type selector.
@@ -20,7 +82,7 @@ Back up progress via **Study guide → Export progress JSON**. Extract the v3 ZI
 ## Quick start
 
 1. Extract the ZIP. Open the extracted `sem3-study` directory.
-2. Create a GitHub repository (for example, `sem3-study`). Upload the **contents** of this directory into the repository root, not the ZIP itself. Keep `index.html`, `assets/`, `data/`, and `.nojekyll` at that root.
+2. Create a GitHub repository (for example, `sem3-study`). Upload the **contents** of this directory into the repository root, not the ZIP itself. Keep `index.html`, `sw.js`, `assets/`, `data/`, and `.nojekyll` at that root.
 3. In GitHub, go to **Settings → Pages → Build and deployment**. Choose **Deploy from a branch**, branch `main`, folder `/ (root)`, and Save.
 4. Open the published site URL shown in Settings → Pages. Bookmark it on your phone or add it to your home screen using your browser. The site uses hash URLs, so refreshing a detail page or bookmarking one works without a special rewrite rule.
 
@@ -34,7 +96,7 @@ Run from the extracted directory:
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000/`. Do not rely on double-clicking `index.html`: browsers usually block fetching local JSON through `file://`. A connection is required to load the published site; there is no offline service worker in this version.
+Then visit `http://localhost:8000/`. Do not rely on double-clicking `index.html`: browsers usually block fetching local JSON through `file://`. Offline setup works on localhost or the published HTTPS site. Open the site online once to prepare your paper.
 
 ## What is included
 
