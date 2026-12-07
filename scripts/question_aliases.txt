@@ -1,0 +1,133 @@
+# Format: source|part|primary topic|related topics (comma-separated)|question
+[property]
+Assignment I|B|mortgage||Define Mortgage and explain the different kinds of Mortgages.
+Assignment I|B|part-performance||Explain the Doctrine of Part Performance with examples.
+Assignment I|A|actionable||Actionable Claim
+Assignment I|A|exchange||Exchange
+Assignment I|A|mortgage||Mortgage
+Assignment I|A|subrogation||Subrogation
+Assignment II|B|nontransfer||What properties cannot be transferred under the TP Act?
+Assignment II|B|determination|lease|Define Lease and explain how the lease can be determined.
+Assignment II|A|easement||Kinds of Easement
+Assignment II|A|perpetuity||Rule Against Perpetuity
+Assignment II|A|feeding||Estoppel (property transfer)
+Assignment II|A|tenancies||Tenancy at Will
+Mid-sem I|A|redemption||Right of Redemption
+Mid-sem I|A|licence|easement|Difference between Easement and Licence
+Mid-sem I|A|vested||Contingent Interest
+Mid-sem I|A|transfer||Oral Transfer
+Mid-sem I|A|conditions||Condition subsequent
+Mid-sem I|B|election||Explain the Doctrine of Election.
+Mid-sem I|B|extinction||Explain the circumstances which lead to termination of Easement.
+Mid-sem II|A|easement||Dominant Heritage
+Mid-sem II|A|charge||Charge
+Mid-sem II|A|property-types||Kinds of Properties
+Mid-sem II|A|ostensible||Ostensible Owner
+Mid-sem II|B|buyer-seller|sale|Define sale and explain the rights and liabilities of seller and buyer.
+Mid-sem II|B|lessor-lessee||Explain the liabilities of Lessor and Lessee.
+[labour]
+Assignment I|B|bargaining||What is Collective Bargaining? What are its advantages?
+Assignment I|B|strike||Explain the provisions relating to strike under the Industrial Disputes Act.
+Assignment I|A|dispute||Industrial Dispute
+Assignment I|A|bargaining||Collective Bargaining
+Assignment I|A|layoff||Lay Off
+Assignment I|A|unorganised||Unorganized Labor
+Assignment II|B|rights|registration,amalgamation,recognition|Explain the Legal Control and Protection of Trade Union.
+Assignment II|B|machinery|dispute,strike,retrenchment,award|Explain the salient features of Industrial Disputes Act.
+Assignment II|A|union||Trade Union
+Assignment II|A|enquiry||Domestic Inquiry
+Assignment II|A|standing||Standing Orders
+Assignment II|A|retrenchment||Retrenchment
+Mid-sem I|A|recognition||Recognition of Trade Union
+Mid-sem I|A|closure||Closure
+Mid-sem I|A|misconduct||Disciplinary action
+Mid-sem I|A|welfare||Slave Labor
+Mid-sem I|A|negotiation||Negotiation
+Mid-sem I|B|welfare|ilo|Explain the evolution of Labor Law and evolution of International Labor Standards.
+Mid-sem I|B|rights|registration,amalgamation,recognition|Discuss the Legal Control and protection of Trade Unions.
+Mid-sem II|A|industry||Industry
+Mid-sem II|A|ilo||International Labor Standard
+Mid-sem II|A|workman||Workmen
+Mid-sem II|A|goslow||Go-slow strike
+Mid-sem II|A|protected||Protected Workmen
+Mid-sem II|B|registration|union|Define trade union. Explain the procedure for registration of trade union.
+Mid-sem II|B|industry||Define Industry. How does the Judiciary interpret the term Industry as per the Industrial Disputes Act?
+[company]
+Assignment I|B|ultra||Explain the Doctrine of Ultra-vires with relevant case laws.
+Assignment I|B|notice||Explain the Doctrine of Constructive Notice with relevant cases.
+Assignment I|A|debentures||Debentures
+Assignment I|A|merger||Reconstruction and Amalgamation
+Assignment I|A|meetings||Quorum
+Assignment I|A|dividend||Dividends
+Assignment II|B|prospectus||What is prospectus? Which precautions should be taken in drafting prospectus?
+Assignment II|B|winding|liquidator|Explain the different kinds of winding up of the companies.
+Assignment II|A|personality||Corporate Personality
+Assignment II|A|shares||Share Certificate
+Assignment II|A|promoters||Promoters
+Assignment II|A|notice||Constructive Notice
+Mid-sem I|A|forms||Government Company
+Mid-sem I|A|transfer||Restriction of Transfer of shares
+Mid-sem I|A|capital||Share Capital
+Mid-sem I|A|foreign||Foreign Companies
+Mid-sem I|A|dividend||Dividends
+Mid-sem I|B|indoor||Explain the Doctrine of indoor management.
+Mid-sem I|B|company||Explain the meaning and characteristics of the company.
+Mid-sem II|A|audit||Auditors
+Mid-sem II|A|calls||Lien on Shares (paper wording: Lie on Share)
+Mid-sem II|A|meetings||Proxy
+Mid-sem II|A|company||Perpetual Succession
+Mid-sem II|A|borrow||Charge
+Mid-sem II|B|compare||Differences between Memorandum of association and Article of Association.
+Mid-sem II|B|directors||Discuss the Duties and Liabilities of Directors.
+[administrative]
+Assignment I|B|rti||What are the essentials of Right to Information Act, 2005?
+Assignment I|B|constitutional||What is the relationship between the Constitutional Law and Administrative Law?
+Assignment I|A|publicpolicy||Public policy
+Assignment I|A|ultra||Doctrine of Ultra vires
+Assignment I|A|resjudicata||Res judicata
+Assignment I|A|lokpal||Lokpal
+Assignment II|B|natural|exceptions|Explain the Principles of Natural Justice and exceptions to it.
+Assignment II|B|nature||Explain the evolution, nature and scope of Administrative Law.
+Assignment II|A|monopoly||State Monopoly
+Assignment II|A|rulelaw||Rule of Law
+Assignment II|A|esi||ESI Courts
+Assignment II|A|lokpal||Ombudsmen
+Mid-sem I|A|subdelegation||Sub Delegation
+Mid-sem I|A|reasons||Reasoned Decision
+Mid-sem I|A|rulelaw||Rule of Law
+Mid-sem I|A|lokpal||Lokpal
+Mid-sem I|A|expectation||Legitimate expectations
+Mid-sem I|B|delegation|control,ultra|What is delegated legislation? Explain Judicial Control on delegated Legislation.
+Mid-sem I|B|tort||Discuss tortious Liability of sovereign and non-sovereign functions.
+Mid-sem II|A|maladministration||Maladministration
+Mid-sem II|A|bureaucracy||Bureaucracy
+Mid-sem II|A|laying||Laying Procedures
+Mid-sem II|B|certiorari|prohibition|What is meant by Certiorari and prohibition with relevant case laws?
+Mid-sem II|B|civil|bureaucracy|Discuss the hierarchical character, accountability and functions of central civil services.
+[interpretation]
+Assignment I|B|mischief|golden|Discuss the Mischief Rule and Golden Rule of Interpretation.
+Assignment I|B|internal|external|Explain the different internal and external aids to construction of statutes.
+Assignment I|A|mischief||Mischief Rule
+Assignment I|A|literal||Literal Construction
+Assignment I|A|activism||Judicial Activism
+Assignment I|A|stare||Stare decisis
+Assignment II|B|activism||Explain the concept of Judicial Activism with reference cases.
+Assignment II|B|beneficial||Beneficial construction is a tendency rather than rule — Discuss.
+Assignment II|A|restraint||Judicial Restraint
+Assignment II|A|activism||Judicial activism
+Assignment II|A|retrospective||Retrospective operation of Statutes
+Assignment II|A|mensrea||Mens rea in Statutory Offences
+Mid-sem I|A|commonlaw||Common Law
+Mid-sem I|A|amendment||Basic structure
+Mid-sem I|A|mensrea||Mens Rea
+Mid-sem I|A|literal||Literal Construction
+Mid-sem I|A|repugnancy||Repugnancy
+Mid-sem I|B|penal||Strict Construction of Penal Statutes.
+Mid-sem I|B|mensrea||How can Mens rea be presumed in Statutory offences? Give illustrations.
+Mid-sem II|A|intro||Construction
+Mid-sem II|A|restraint||Judicial Restraint
+Mid-sem II|A|intro||Statute
+Mid-sem II|A|ejusdem||Ejusdem generis
+Mid-sem II|A|literal||Primary Rule
+Mid-sem II|B|jurisdiction|commonlaw,international,retrospective,mandatory|Examine the scope and various kinds of presumptions adopted by the Judiciary.
+Mid-sem II|B|intro||What are the differences between Construction and Interpretation?

@@ -1,0 +1,4957 @@
+{
+  "schemaVersion": 1,
+  "subject": "property",
+  "note": "Compact model answers supplement the AU questions and existing revision data. Not official answer keys or individually verified legal opinions. Word counts are approximate; linked provisions may be contextual. Historical labour-law and company-law procedures are identified in the subject notes. Source questions are lightly edited for readability.",
+  "topicAnswers": {
+    "transfer": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Transfer of property and competence.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A transfer is an act by which a living person conveys property, in present or future, to another living person or to himself and others. The transferor must be competent to contract and entitled or authorised to dispose of the property. Unless a contrary intention appears, the transfer carries the interest and legal incidents that the transferor can pass."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s5",
+              "s7",
+              "s8"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Check capacity, title, subject matter and the legally required mode of transfer. Oral transfer is possible where writing is not expressly required, but sale, mortgage, lease and gift may have special formalities."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "suraj",
+              "anand"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "An agreement to sell does not itself transfer ownership."
+          }
+        ],
+        "wordCount": 183,
+        "source": "Generated revision question",
+        "topicIds": [
+          "transfer"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Transfer of property and competence.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A transfer is an act by which a living person conveys property, in present or future, to another living person or to himself and others. The transferor must be competent to contract and entitled or authorised to dispose of the property. Unless a contrary intention appears, the transfer carries the interest and legal incidents that the transferor can pass."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s5",
+              "s7",
+              "s8",
+              "s9"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Check capacity, title, subject matter and the legally required mode of transfer. Oral transfer is possible where writing is not expressly required, but sale, mortgage, lease and gift may have special formalities."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "suraj",
+              "anand"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "An agreement to sell does not itself transfer ownership."
+          }
+        ],
+        "wordCount": 242,
+        "source": "Generated revision question",
+        "topicIds": [
+          "transfer"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "property-types": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Kinds of property and notice.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Property may be movable or immovable, tangible or intangible, public or private. Immovable property includes benefits arising out of land; standing timber, growing crops and grass are excluded from the TPA definition. Notice may be actual or imputed through wilful abstention from inquiry, gross negligence or legally prescribed registration and possession rules."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Classification controls the mode of conveyance and registration."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "anand",
+              "shantabai"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A purchaser should examine title documents and inquire into possession; merely relying on the seller's assertion may not constitute reasonable care."
+          }
+        ],
+        "wordCount": 150,
+        "source": "Generated revision question",
+        "topicIds": [
+          "property-types"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Kinds of property and notice.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Property may be movable or immovable, tangible or intangible, public or private. Immovable property includes benefits arising out of land; standing timber, growing crops and grass are excluded from the TPA definition. Notice may be actual or imputed through wilful abstention from inquiry, gross negligence or legally prescribed registration and possession rules."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Classification controls the mode of conveyance and registration."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "anand",
+              "shantabai"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A purchaser should examine title documents and inquire into possession; merely relying on the seller's assertion may not constitute reasonable care."
+          }
+        ],
+        "wordCount": 206,
+        "source": "Generated revision question",
+        "topicIds": [
+          "property-types"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "nontransfer": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Property which cannot be transferred.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 6 begins with a general rule of transferability but excludes specified interests. These include a mere chance of succession, a mere right of re-entry apart from the affected property, an easement apart from the dominant heritage, an interest restricted to personal enjoyment, a right to future maintenance and a mere right to sue. Public office and its salary, specified pensions and transfers opposed to law are also restricted."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s6"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Distinguish an existing transferable interest from a mere expectation. A prospective heir cannot sell the mere chance of inheriting, but a separate representation of present title may raise Section 43 if its conditions are satisfied."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "jumma",
+              "tagore"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The exceptions protect public duties, personal rights and legal policy."
+          }
+        ],
+        "wordCount": 188,
+        "source": "Generated revision question",
+        "topicIds": [
+          "nontransfer"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Property which cannot be transferred.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 6 begins with a general rule of transferability but excludes specified interests. These include a mere chance of succession, a mere right of re-entry apart from the affected property, an easement apart from the dominant heritage, an interest restricted to personal enjoyment, a right to future maintenance and a mere right to sue. Public office and its salary, specified pensions and transfers opposed to law are also restricted."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s6"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Distinguish an existing transferable interest from a mere expectation. A prospective heir cannot sell the mere chance of inheriting, but a separate representation of present title may raise Section 43 if its conditions are satisfied."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "jumma",
+              "tagore"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The exceptions protect public duties, personal rights and legal policy."
+          }
+        ],
+        "wordCount": 233,
+        "source": "Generated revision question",
+        "topicIds": [
+          "nontransfer"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "restraint": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Restraint on alienation and enjoyment.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "An absolute condition prohibiting the transferee from disposing of the interest is generally void under Section 10; the transfer itself remains effective. Section 11 generally permits the holder of an absolute interest to enjoy it despite a repugnant direction about enjoyment."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s10",
+              "s11"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The statutory exception for a lease condition benefiting the lessor and the limited statutory exceptions must be considered."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "tagore"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish an absolute prohibition from a valid limited restraint, and a condition protecting beneficial enjoyment of another property from a mere repugnant direction."
+          }
+        ],
+        "wordCount": 131,
+        "source": "Generated revision question",
+        "topicIds": [
+          "restraint"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Restraint on alienation and enjoyment.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "An absolute condition prohibiting the transferee from disposing of the interest is generally void under Section 10; the transfer itself remains effective. Section 11 generally permits the holder of an absolute interest to enjoy it despite a repugnant direction about enjoyment."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s10",
+              "s11"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The statutory exception for a lease condition benefiting the lessor and the limited statutory exceptions must be considered."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "tagore"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish an absolute prohibition from a valid limited restraint, and a condition protecting beneficial enjoyment of another property from a mere repugnant direction."
+          }
+        ],
+        "wordCount": 150,
+        "source": "Generated revision question",
+        "topicIds": [
+          "restraint"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "unborn": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Transfer to unborn person.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A direct transfer to a person not in existence cannot operate as an ordinary transfer between living persons. Section 13 permits an interest for an unborn beneficiary after a prior interest created by the same transfer, provided the unborn beneficiary receives the whole remaining interest of the transferor."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s13",
+              "s14"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "For example, a transfer to B for life and then to B's unborn child absolutely can satisfy Section 13 if the other requirements are met. Giving the unborn child only a life estate fails the whole-remaining-interest requirement."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "tagore",
+              "sopher"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Section 14 separately limits remote vesting."
+          }
+        ],
+        "wordCount": 164,
+        "source": "Generated revision question",
+        "topicIds": [
+          "unborn"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Transfer to unborn person.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A direct transfer to a person not in existence cannot operate as an ordinary transfer between living persons. Section 13 permits an interest for an unborn beneficiary after a prior interest created by the same transfer, provided the unborn beneficiary receives the whole remaining interest of the transferor."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s13",
+              "s14"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "For example, a transfer to B for life and then to B's unborn child absolutely can satisfy Section 13 if the other requirements are met. Giving the unborn child only a life estate fails the whole-remaining-interest requirement."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "tagore",
+              "sopher"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Section 14 separately limits remote vesting."
+          }
+        ],
+        "wordCount": 204,
+        "source": "Generated revision question",
+        "topicIds": [
+          "unborn"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "perpetuity": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Rule against perpetuity.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 14 prevents property from being tied up through remote future interests. Vesting cannot be postponed beyond the lifetime of one or more persons living at the date of transfer and the minority of the ultimate beneficiary who is in existence at the end of that period."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s14"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The rule concerns the remoteness of vesting, not merely the duration of enjoyment. A vested interest with postponed possession may be valid."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "sopher",
+              "tagore"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Examine the date of transfer, the measuring lives, the event of vesting and the public-benefit exception in Section 18."
+          }
+        ],
+        "wordCount": 157,
+        "source": "Generated revision question",
+        "topicIds": [
+          "perpetuity"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Rule against perpetuity.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 14 prevents property from being tied up through remote future interests. Vesting cannot be postponed beyond the lifetime of one or more persons living at the date of transfer and the minority of the ultimate beneficiary who is in existence at the end of that period."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s14"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The rule concerns the remoteness of vesting, not merely the duration of enjoyment. A vested interest with postponed possession may be valid."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "sopher",
+              "tagore"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Examine the date of transfer, the measuring lives, the event of vesting and the public-benefit exception in Section 18."
+          }
+        ],
+        "wordCount": 197,
+        "source": "Generated revision question",
+        "topicIds": [
+          "perpetuity"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "vested": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Vested and contingent interests.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A vested interest is created in favour of a person without a condition precedent other than an event certain to happen. Postponement of enjoyment or death before possession does not necessarily defeat it. A contingent interest depends upon an uncertain event happening or not happening."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s19",
+              "s21"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "When the relevant uncertain condition is fulfilled, a contingent interest may become vested. For example, a gift to B after A's death normally postpones enjoyment; a gift to B if B qualifies as a doctor depends on an uncertain event."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "rajes"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Read the intention of the instrument as a whole."
+          }
+        ],
+        "wordCount": 143,
+        "source": "Generated revision question",
+        "topicIds": [
+          "vested"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Vested and contingent interests.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A vested interest is created in favour of a person without a condition precedent other than an event certain to happen. Postponement of enjoyment or death before possession does not necessarily defeat it. A contingent interest depends upon an uncertain event happening or not happening."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s19",
+              "s21"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "When the relevant uncertain condition is fulfilled, a contingent interest may become vested. For example, a gift to B after A's death normally postpones enjoyment; a gift to B if B qualifies as a doctor depends on an uncertain event."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "rajes"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Read the intention of the instrument as a whole."
+          }
+        ],
+        "wordCount": 164,
+        "source": "Generated revision question",
+        "topicIds": [
+          "vested"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "conditions": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Condition precedent and subsequent.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A condition precedent must be satisfied before an interest arises; a condition subsequent divests an already created interest. A condition that is impossible, unlawful, fraudulent, injurious, immoral or opposed to public policy is subject to statutory invalidity rules."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s25",
+              "s19",
+              "s21"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Distinguish invalidity of the conditional transfer from invalidity of a later divesting condition; their consequences need not be identical."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "rajes"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Identify the event, whether it is certain or uncertain, and whether the instrument requires substantial or strict fulfilment under the relevant provision."
+          }
+        ],
+        "wordCount": 132,
+        "source": "Generated revision question",
+        "topicIds": [
+          "conditions"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Condition precedent and subsequent.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A condition precedent must be satisfied before an interest arises; a condition subsequent divests an already created interest. A condition that is impossible, unlawful, fraudulent, injurious, immoral or opposed to public policy is subject to statutory invalidity rules."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s25",
+              "s19",
+              "s21"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Distinguish invalidity of the conditional transfer from invalidity of a later divesting condition; their consequences need not be identical."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "rajes"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Identify the event, whether it is certain or uncertain, and whether the instrument requires substantial or strict fulfilment under the relevant provision."
+          }
+        ],
+        "wordCount": 153,
+        "source": "Generated revision question",
+        "topicIds": [
+          "conditions"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "election": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Doctrine of election.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 35 applies when a person professes to transfer property he has no right to transfer and, in the same transaction, confers a benefit on the true owner. The owner must elect to confirm the disposition or dissent from it and relinquish the inconsistent benefit."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s35"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Acceptance with knowledge of the duty to elect may amount to confirmation; statutory rules govern presumed knowledge, disability and compensation in specified cases. The doctrine prevents approbation and reprobation of the same instrument."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "cbeep",
+              "codrington"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Establish the same transaction, the inconsistent dispositions and informed election."
+          }
+        ],
+        "wordCount": 166,
+        "source": "Generated revision question",
+        "topicIds": [
+          "election"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Doctrine of election.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 35 applies when a person professes to transfer property he has no right to transfer and, in the same transaction, confers a benefit on the true owner. The owner must elect to confirm the disposition or dissent from it and relinquish the inconsistent benefit."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s35"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Acceptance with knowledge of the duty to elect may amount to confirmation; statutory rules govern presumed knowledge, disability and compensation in specified cases. The doctrine prevents approbation and reprobation of the same instrument."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "cbeep",
+              "codrington"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Establish the same transaction, the inconsistent dispositions and informed election."
+          }
+        ],
+        "wordCount": 203,
+        "source": "Generated revision question",
+        "topicIds": [
+          "election"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "covenants": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Covenants and acquiescence.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 40 recognises certain obligations annexed to ownership that do not amount to an interest or easement in the property. Such obligations may be enforced against a gratuitous transferee or a transferee with notice, but not against a transferee for value without notice."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s40",
+              "s41"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Acquiescence depends on conduct, knowledge and the surrounding equitable circumstances. It is not a substitute for title or statutory formalities."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ramcoomar"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A purchaser should inquire into restrictions on use and other obligations attached to the land."
+          }
+        ],
+        "wordCount": 132,
+        "source": "Generated revision question",
+        "topicIds": [
+          "covenants"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Covenants and acquiescence.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 40 recognises certain obligations annexed to ownership that do not amount to an interest or easement in the property. Such obligations may be enforced against a gratuitous transferee or a transferee with notice, but not against a transferee for value without notice."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s40",
+              "s41"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Acquiescence depends on conduct, knowledge and the surrounding equitable circumstances. It is not a substitute for title or statutory formalities."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ramcoomar"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A purchaser should inquire into restrictions on use and other obligations attached to the land."
+          }
+        ],
+        "wordCount": 158,
+        "source": "Generated revision question",
+        "topicIds": [
+          "covenants"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "ostensible": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Transfer by ostensible owner.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 41 protects a transferee who purchases for consideration from an ostensible owner with the express or implied consent of the persons interested in the property. The transferee must take reasonable care to ascertain the transferor's authority and act in good faith."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s41"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "All four elements are cumulative: appearance of ownership, real owner's consent, consideration, and reasonable inquiry with good faith. A mere fraudulent impersonator without the owner's consent cannot ordinarily rely on Section 41."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ramcoomar",
+              "hardev"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The purchaser must establish the statutory protection."
+          }
+        ],
+        "wordCount": 156,
+        "source": "Generated revision question",
+        "topicIds": [
+          "ostensible"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Transfer by ostensible owner.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 41 protects a transferee who purchases for consideration from an ostensible owner with the express or implied consent of the persons interested in the property. The transferee must take reasonable care to ascertain the transferor's authority and act in good faith."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s41"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "All four elements are cumulative: appearance of ownership, real owner's consent, consideration, and reasonable inquiry with good faith. A mere fraudulent impersonator without the owner's consent cannot ordinarily rely on Section 41."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ramcoomar",
+              "hardev"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The purchaser must establish the statutory protection."
+          }
+        ],
+        "wordCount": 205,
+        "source": "Generated revision question",
+        "topicIds": [
+          "ostensible"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "feeding": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Feeding grant by estoppel.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Under Section 43, a person fraudulently or erroneously representing that he is authorised to transfer certain immovable property transfers it for consideration. If he later acquires an interest while the contract subsists, the transferee may elect to have the later interest operate on the transfer."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s43",
+              "s6"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The option belongs to the transferee; it is not an automatic validation of every defective transaction. The rights of a subsequent transferee in good faith for consideration without notice are protected."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "jumma",
+              "hardev"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish transfer of a mere expectancy under Section 6 from a representation of present authority."
+          }
+        ],
+        "wordCount": 175,
+        "source": "Generated revision question",
+        "topicIds": [
+          "feeding"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Feeding grant by estoppel.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Under Section 43, a person fraudulently or erroneously representing that he is authorised to transfer certain immovable property transfers it for consideration. If he later acquires an interest while the contract subsists, the transferee may elect to have the later interest operate on the transfer."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s43",
+              "s6"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The option belongs to the transferee; it is not an automatic validation of every defective transaction. The rights of a subsequent transferee in good faith for consideration without notice are protected."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "jumma",
+              "hardev"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish transfer of a mere expectancy under Section 6 from a representation of present authority."
+          }
+        ],
+        "wordCount": 225,
+        "source": "Generated revision question",
+        "topicIds": [
+          "feeding"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "lis": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Lis pendens.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 52 applies during a non-collusive suit or proceeding before a competent court in which a right to immovable property is directly and specifically in question. A party cannot deal with the property so as to affect another party's rights under the eventual decree except under court authority."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s52"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The transfer is not necessarily void; the purchaser takes subject to the outcome of litigation. Lack of actual notice ordinarily does not avoid the doctrine."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "jayaram",
+              "thomson"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The rule preserves the court's ability to grant effective relief and prevents litigation from being defeated by alienation."
+          }
+        ],
+        "wordCount": 170,
+        "source": "Generated revision question",
+        "topicIds": [
+          "lis"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Lis pendens.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 52 applies during a non-collusive suit or proceeding before a competent court in which a right to immovable property is directly and specifically in question. A party cannot deal with the property so as to affect another party's rights under the eventual decree except under court authority."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s52"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The transfer is not necessarily void; the purchaser takes subject to the outcome of litigation. Lack of actual notice ordinarily does not avoid the doctrine."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "jayaram",
+              "thomson",
+              "bellamy"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The rule preserves the court's ability to grant effective relief and prevents litigation from being defeated by alienation."
+          }
+        ],
+        "wordCount": 256,
+        "source": "Generated revision question",
+        "topicIds": [
+          "lis"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "fraud": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Fraudulent transfer.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 53 makes a transfer of immovable property intended to defeat or delay creditors voidable at the option of affected creditors. A creditor's suit should be for the benefit of creditors generally. A transferee in good faith for consideration is protected."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s53"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A transfer is not fraudulent merely because the debtor owes money. Intention may be inferred from inadequate consideration, concealment or other circumstances."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "craig"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A separate rule protects subsequent transferees against gratuitous transfers made with intent to defraud them."
+          }
+        ],
+        "wordCount": 124,
+        "source": "Generated revision question",
+        "topicIds": [
+          "fraud"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Fraudulent transfer.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 53 makes a transfer of immovable property intended to defeat or delay creditors voidable at the option of affected creditors. A creditor's suit should be for the benefit of creditors generally. A transferee in good faith for consideration is protected."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s53"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A transfer is not fraudulent merely because the debtor owes money. Intention may be inferred from inadequate consideration, concealment or other circumstances."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "craig"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A separate rule protects subsequent transferees against gratuitous transfers made with intent to defraud them."
+          }
+        ],
+        "wordCount": 145,
+        "source": "Generated revision question",
+        "topicIds": [
+          "fraud"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "part-performance": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Doctrine of part performance.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 53A protects a transferee who has a written contract for consideration, signed by or on behalf of the transferor, with ascertainable terms, takes or continues in possession in part performance and performs or is willing to perform his obligations. It operates as a defence against the transferor and persons claiming under him, subject to the statutory exception."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s53a",
+              "r17"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The doctrine does not convey title or dispense with registration. For contracts executed after the 2001 amendment, registration is necessary to invoke Section 53A. A transferee for consideration without notice of the contract or part performance has statutory protection."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "nathulal",
+              "rambhau"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish a defence of possession from a suit for specific performance."
+          }
+        ],
+        "wordCount": 186,
+        "source": "Generated revision question",
+        "topicIds": [
+          "part-performance"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Doctrine of part performance.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 53A protects a transferee who has a written contract for consideration, signed by or on behalf of the transferor, with ascertainable terms, takes or continues in possession in part performance and performs or is willing to perform his obligations. It operates as a defence against the transferor and persons claiming under him, subject to the statutory exception."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s53a",
+              "r17"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The doctrine does not convey title or dispense with registration. For contracts executed after the 2001 amendment, registration is necessary to invoke Section 53A. A transferee for consideration without notice of the contract or part performance has statutory protection."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "nathulal",
+              "rambhau",
+              "suraj"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish a defence of possession from a suit for specific performance."
+          }
+        ],
+        "wordCount": 289,
+        "source": "Generated revision question",
+        "topicIds": [
+          "part-performance"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "sale": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Sale and agreement to sell.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 54 defines sale as transfer of ownership in exchange for a price paid, promised or partly paid and partly promised. A contract for sale is merely an agreement that a sale shall take place on agreed terms; it creates no interest or charge by itself."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s54"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Apply the registration and delivery requirements under the Act and registration law. Payment alone or a general power of attorney does not convey ownership. The buyer may have contractual remedies without becoming the legal owner."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "suraj",
+              "narandas"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish sale from exchange, mortgage and gift."
+          }
+        ],
+        "wordCount": 164,
+        "source": "Generated revision question",
+        "topicIds": [
+          "sale"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Sale and agreement to sell.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 54 defines sale as transfer of ownership in exchange for a price paid, promised or partly paid and partly promised. A contract for sale is merely an agreement that a sale shall take place on agreed terms; it creates no interest or charge by itself."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s54"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Apply the registration and delivery requirements under the Act and registration law. Payment alone or a general power of attorney does not convey ownership. The buyer may have contractual remedies without becoming the legal owner."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "suraj",
+              "narandas",
+              "kaliaperumal"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish sale from exchange, mortgage and gift."
+          }
+        ],
+        "wordCount": 266,
+        "source": "Generated revision question",
+        "topicIds": [
+          "sale"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "buyer-seller": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Rights and duties of buyer and seller.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 55 sets out reciprocal obligations in the absence of a contract to the contrary. The seller must disclose material defects in property or title known to him but not discoverable by ordinary care, produce title documents, answer relevant questions, execute a proper conveyance and deliver possession. The buyer must pay or tender price and disclose facts materially increasing the value of the seller's interest that are not known to the seller."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s55",
+              "s54"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "After ownership passes, the buyer ordinarily bears loss not caused by the seller and pays public charges; the seller is entitled to rents and profits until ownership passes. Section 55 creates specified charges for unpaid purchase money or purchase money properly paid in advance."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kaliaperumal",
+              "narandas"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish passage of ownership from mere possession."
+          }
+        ],
+        "wordCount": 201,
+        "source": "Generated revision question",
+        "topicIds": [
+          "buyer-seller"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Rights and duties of buyer and seller.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 55 sets out reciprocal obligations in the absence of a contract to the contrary. The seller must disclose material defects in property or title known to him but not discoverable by ordinary care, produce title documents, answer relevant questions, execute a proper conveyance and deliver possession. The buyer must pay or tender price and disclose facts materially increasing the value of the seller's interest that are not known to the seller."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s55",
+              "s54"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "After ownership passes, the buyer ordinarily bears loss not caused by the seller and pays public charges; the seller is entitled to rents and profits until ownership passes. Section 55 creates specified charges for unpaid purchase money or purchase money properly paid in advance."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kaliaperumal",
+              "narandas"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish passage of ownership from mere possession."
+          }
+        ],
+        "wordCount": 250,
+        "source": "Generated revision question",
+        "topicIds": [
+          "buyer-seller"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "mortgage": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Mortgage: definition and six kinds.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A mortgage under Section 58 is transfer of an interest in specific immovable property to secure a loan, existing or future debt, or performance of an engagement giving rise to pecuniary liability. Simple mortgage: personal covenant and right to sale without possession; conditional sale: ostensible sale subject to a qualifying condition; usufructuary: possession and rents or profits appropriated; English: absolute transfer subject to retransfer on repayment; title-deed deposit: delivery of documents with security intention; anomalous: other or mixed forms."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s58",
+              "s59"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Section 59 governs formalities, including registration and attestation where required; mortgage by deposit of title deeds has special rules. Distinguish security from outright sale."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "chunchun",
+              "narandas"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The mortgagor normally retains redemption rights, while the mortgagee's remedies depend on the kind of mortgage."
+          }
+        ],
+        "wordCount": 200,
+        "source": "Generated revision question",
+        "topicIds": [
+          "mortgage"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Mortgage: definition and six kinds.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A mortgage under Section 58 is transfer of an interest in specific immovable property to secure a loan, existing or future debt, or performance of an engagement giving rise to pecuniary liability. Simple mortgage: personal covenant and right to sale without possession; conditional sale: ostensible sale subject to a qualifying condition; usufructuary: possession and rents or profits appropriated; English: absolute transfer subject to retransfer on repayment; title-deed deposit: delivery of documents with security intention; anomalous: other or mixed forms."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s58",
+              "s59"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Section 59 governs formalities, including registration and attestation where required; mortgage by deposit of title deeds has special rules. Distinguish security from outright sale."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "chunchun",
+              "narandas"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The mortgagor normally retains redemption rights, while the mortgagee's remedies depend on the kind of mortgage."
+          }
+        ],
+        "wordCount": 251,
+        "source": "Generated revision question",
+        "topicIds": [
+          "mortgage"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "conditional-sale": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Mortgage by conditional sale.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 58(c) covers an ostensible sale subject to a condition that on default the sale becomes absolute, on payment it becomes void, or the buyer retransfers. The condition must be embodied in the same document for the transaction to qualify as a mortgage by conditional sale."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s58"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The same-document requirement is necessary but not sufficient; determine the parties' intention from the instrument and circumstances permitted by law. A debt and continuing security relationship indicate mortgage; outright sale with separate repurchase right is different."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "chunchun"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A true mortgage carries the right of redemption."
+          }
+        ],
+        "wordCount": 141,
+        "source": "Generated revision question",
+        "topicIds": [
+          "conditional-sale"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Mortgage by conditional sale.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 58(c) covers an ostensible sale subject to a condition that on default the sale becomes absolute, on payment it becomes void, or the buyer retransfers. The condition must be embodied in the same document for the transaction to qualify as a mortgage by conditional sale."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s58"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The same-document requirement is necessary but not sufficient; determine the parties' intention from the instrument and circumstances permitted by law. A debt and continuing security relationship indicate mortgage; outright sale with separate repurchase right is different."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "chunchun"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A true mortgage carries the right of redemption."
+          }
+        ],
+        "wordCount": 166,
+        "source": "Generated revision question",
+        "topicIds": [
+          "conditional-sale"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "redemption": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Right of redemption and clog.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Under Section 60, after the principal money becomes due, the mortgagor may redeem by paying or tendering the mortgage money and obtain documents, possession where appropriate, and retransfer or acknowledgment. The right continues until extinguished by act of parties or decree."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s60"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A term that prevents or unfairly obstructs redemption is a clog: once a mortgage, always a mortgage. Not every long mortgage term is invalid; examine whether the condition effectively destroys the right."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ganga",
+              "narandas"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Redemption is distinct from a subsequent contractual repurchase of an outright sale."
+          }
+        ],
+        "wordCount": 156,
+        "source": "Generated revision question",
+        "topicIds": [
+          "redemption"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Right of redemption and clog.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Under Section 60, after the principal money becomes due, the mortgagor may redeem by paying or tendering the mortgage money and obtain documents, possession where appropriate, and retransfer or acknowledgment. The right continues until extinguished by act of parties or decree."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s60"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A term that prevents or unfairly obstructs redemption is a clog: once a mortgage, always a mortgage. Not every long mortgage term is invalid; examine whether the condition effectively destroys the right."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ganga",
+              "narandas",
+              "noakes",
+              "knight"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Redemption is distinct from a subsequent contractual repurchase of an outright sale."
+          }
+        ],
+        "wordCount": 295,
+        "source": "Generated revision question",
+        "topicIds": [
+          "redemption"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "mortgagee": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Mortgagee rights and liabilities.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 67 recognises foreclosure or sale remedies according to the mortgage type. Section 68 permits a suit for mortgage money in specified situations; Section 76 imposes duties on a mortgagee in possession, including prudent management, collection of rents, payment of relevant charges and proper accounting."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s67",
+              "s68",
+              "s76"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A usufructuary mortgagee as such generally cannot sue for foreclosure or sale. Remedies are not interchangeable; identify the mortgage form and statutory preconditions."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "narandas",
+              "ganga"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Account for receipts and legitimate expenses before determining outstanding liability."
+          }
+        ],
+        "wordCount": 162,
+        "source": "Generated revision question",
+        "topicIds": [
+          "mortgagee"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Mortgagee rights and liabilities.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 67 recognises foreclosure or sale remedies according to the mortgage type. Section 68 permits a suit for mortgage money in specified situations; Section 76 imposes duties on a mortgagee in possession, including prudent management, collection of rents, payment of relevant charges and proper accounting."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s67",
+              "s68",
+              "s76"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A usufructuary mortgagee as such generally cannot sue for foreclosure or sale. Remedies are not interchangeable; identify the mortgage form and statutory preconditions."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "narandas",
+              "ganga"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Account for receipts and legitimate expenses before determining outstanding liability."
+          }
+        ],
+        "wordCount": 206,
+        "source": "Generated revision question",
+        "topicIds": [
+          "mortgagee"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "marshalling": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Marshalling and contribution.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Marshalling under Section 81 protects a subsequent mortgagee where the prior mortgage covers two or more properties and the later mortgage covers only some. The later mortgagee may require the prior debt to be satisfied from other properties as far as possible without prejudicing protected rights."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s81",
+              "s82"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Contribution under Section 82 distributes the mortgage burden among separately owned properties in proportion to their values, subject to the statute and any contrary contract. Marshalling rearranges resort to security; contribution apportions liability."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ganeshi"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Neither defeats a prior mortgagee's lawful security."
+          }
+        ],
+        "wordCount": 135,
+        "source": "Generated revision question",
+        "topicIds": [
+          "marshalling"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Marshalling and contribution.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Marshalling under Section 81 protects a subsequent mortgagee where the prior mortgage covers two or more properties and the later mortgage covers only some. The later mortgagee may require the prior debt to be satisfied from other properties as far as possible without prejudicing protected rights."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s81",
+              "s82"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Contribution under Section 82 distributes the mortgage burden among separately owned properties in proportion to their values, subject to the statute and any contrary contract. Marshalling rearranges resort to security; contribution apportions liability."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ganeshi"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Neither defeats a prior mortgagee's lawful security."
+          }
+        ],
+        "wordCount": 178,
+        "source": "Generated revision question",
+        "topicIds": [
+          "marshalling"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "subrogation": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Legal and conventional subrogation.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 92 enables certain persons redeeming a mortgage to step into the redeemed mortgagee's rights for redemption, foreclosure or sale. Legal subrogation arises for qualifying interested persons; conventional subrogation arises where money is advanced for redemption and the mortgagor agrees by registered instrument."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s92"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Subrogation requires redemption of the mortgage in full. The mortgagor cannot claim subrogation merely by paying his own debt."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ganeshi"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Its object is to preserve the security priority for the person who discharges the prior mortgage, not to confer a windfall."
+          }
+        ],
+        "wordCount": 129,
+        "source": "Generated revision question",
+        "topicIds": [
+          "subrogation"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Legal and conventional subrogation.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 92 enables certain persons redeeming a mortgage to step into the redeemed mortgagee's rights for redemption, foreclosure or sale. Legal subrogation arises for qualifying interested persons; conventional subrogation arises where money is advanced for redemption and the mortgagor agrees by registered instrument."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s92"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Subrogation requires redemption of the mortgage in full. The mortgagor cannot claim subrogation merely by paying his own debt."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ganeshi"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Its object is to preserve the security priority for the person who discharges the prior mortgage, not to confer a windfall."
+          }
+        ],
+        "wordCount": 172,
+        "source": "Generated revision question",
+        "topicIds": [
+          "subrogation"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "charge": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Charge versus mortgage.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 100 recognises a charge when immovable property is made security for payment of money by act of parties or operation of law without the transaction amounting to a mortgage. A mortgage transfers an interest in property; a charge creates a right to resort to the property as security."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s100",
+              "s58"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A charge ordinarily cannot be enforced against a transferee for consideration without notice unless a law expressly provides otherwise. Apply the relevant statutory or contractual source of the charge."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "chunchun"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish personal debt from a security enforceable against the property."
+          }
+        ],
+        "wordCount": 142,
+        "source": "Generated revision question",
+        "topicIds": [
+          "charge"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Charge versus mortgage.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 100 recognises a charge when immovable property is made security for payment of money by act of parties or operation of law without the transaction amounting to a mortgage. A mortgage transfers an interest in property; a charge creates a right to resort to the property as security."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s100",
+              "s58"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A charge ordinarily cannot be enforced against a transferee for consideration without notice unless a law expressly provides otherwise. Apply the relevant statutory or contractual source of the charge."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "chunchun"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish personal debt from a security enforceable against the property."
+          }
+        ],
+        "wordCount": 167,
+        "source": "Generated revision question",
+        "topicIds": [
+          "charge"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "lease": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Lease, formalities and licence.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 105 defines lease as transfer of a right to enjoy immovable property for a certain time, express or implied, or in perpetuity, in consideration of premium, rent, service or other value. A lease creates an interest; a licence merely authorises an act otherwise unlawful."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s105",
+              "s106",
+              "s107"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Section 107 prescribes registered instruments for specified leases, including year-to-year or terms exceeding one year. Section 106 supplies default duration and notice rules subject to contract, local law or usage."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "associated",
+              "delta"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Exclusive possession is relevant but not decisive; ascertain the parties' intention."
+          }
+        ],
+        "wordCount": 174,
+        "source": "Generated revision question",
+        "topicIds": [
+          "lease"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Lease, formalities and licence.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 105 defines lease as transfer of a right to enjoy immovable property for a certain time, express or implied, or in perpetuity, in consideration of premium, rent, service or other value. A lease creates an interest; a licence merely authorises an act otherwise unlawful."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s105",
+              "s106",
+              "s107",
+              "e52"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Section 107 prescribes registered instruments for specified leases, including year-to-year or terms exceeding one year. Section 106 supplies default duration and notice rules subject to contract, local law or usage."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "associated",
+              "delta",
+              "antony"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Exclusive possession is relevant but not decisive; ascertain the parties' intention."
+          }
+        ],
+        "wordCount": 278,
+        "source": "Generated revision question",
+        "topicIds": [
+          "lease"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "lessor-lessee": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Rights and liabilities of lessor and lessee.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Under Section 108, the lessor must disclose relevant latent defects, deliver possession on request and secure quiet enjoyment if the lessee performs his obligations. The lessee may enjoy the property, make permitted transfers, remove qualifying fixtures and exercise specified remedies where the lessor fails in duties."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s108"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The lessee must pay rent or premium, use reasonable care, disclose facts materially affecting the lessor's interest, avoid unauthorised permanent structures and restore possession on termination."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "associated",
+              "antony"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The rules apply in the absence of contrary contract or local usage; identify which party breached a particular duty."
+          }
+        ],
+        "wordCount": 173,
+        "source": "Generated revision question",
+        "topicIds": [
+          "lessor-lessee"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Rights and liabilities of lessor and lessee.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Under Section 108, the lessor must disclose relevant latent defects, deliver possession on request and secure quiet enjoyment if the lessee performs his obligations. The lessee may enjoy the property, make permitted transfers, remove qualifying fixtures and exercise specified remedies where the lessor fails in duties."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s108"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The lessee must pay rent or premium, use reasonable care, disclose facts materially affecting the lessor's interest, avoid unauthorised permanent structures and restore possession on termination."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "associated",
+              "antony"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The rules apply in the absence of contrary contract or local usage; identify which party breached a particular duty."
+          }
+        ],
+        "wordCount": 225,
+        "source": "Generated revision question",
+        "topicIds": [
+          "lessor-lessee"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "determination": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Determination of lease.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 111 lists determination by efflux of time, specified event, termination of lessor's interest, merger, express surrender, implied surrender, forfeiture and expiry of notice to quit. Merger requires complete union of the lessor's and lessee's interests in the same person in the same right."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s111"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Forfeiture requires statutory conditions, including written notice where applicable; relief against forfeiture may be available. Holding over with the lessor's assent may create a fresh tenancy under Section 116."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "pramod",
+              "bhawanji"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish expiry, surrender and termination for breach."
+          }
+        ],
+        "wordCount": 154,
+        "source": "Generated revision question",
+        "topicIds": [
+          "determination"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Determination of lease.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 111 lists determination by efflux of time, specified event, termination of lessor's interest, merger, express surrender, implied surrender, forfeiture and expiry of notice to quit. Merger requires complete union of the lessor's and lessee's interests in the same person in the same right."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s111"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Forfeiture requires statutory conditions, including written notice where applicable; relief against forfeiture may be available. Holding over with the lessor's assent may create a fresh tenancy under Section 116."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "pramod",
+              "bhawanji"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish expiry, surrender and termination for breach."
+          }
+        ],
+        "wordCount": 189,
+        "source": "Generated revision question",
+        "topicIds": [
+          "determination"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "tenancies": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Tenancy at will, sufferance and holding over.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Tenancy at will continues with mutual consent and may be terminated according to law. A tenant at sufferance remains after lawful possession ends without the landlord's assent. Holding over under Section 116 involves continued possession after determination and acceptance of rent or other assent by the lessor."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s105",
+              "s116"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Mere continued occupation is not a renewed lease. Examine consent, conduct, acceptance of rent in the relevant context and applicable statutory protections."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "bhawanji",
+              "shanti"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A tenant at sufferance is not the same as a trespasser who never had lawful possession."
+          }
+        ],
+        "wordCount": 156,
+        "source": "Generated revision question",
+        "topicIds": [
+          "tenancies"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Tenancy at will, sufferance and holding over.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Tenancy at will continues with mutual consent and may be terminated according to law. A tenant at sufferance remains after lawful possession ends without the landlord's assent. Holding over under Section 116 involves continued possession after determination and acceptance of rent or other assent by the lessor."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s105",
+              "s116"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Mere continued occupation is not a renewed lease. Examine consent, conduct, acceptance of rent in the relevant context and applicable statutory protections."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "bhawanji",
+              "shanti",
+              "antony"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A tenant at sufferance is not the same as a trespasser who never had lawful possession."
+          }
+        ],
+        "wordCount": 254,
+        "source": "Generated revision question",
+        "topicIds": [
+          "tenancies"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "gift": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Gift: essentials and acceptance.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Under Section 122, a gift is a voluntary transfer of existing movable or immovable property without consideration, accepted by or on behalf of the donee during the donor's lifetime and while the donor is capable of giving. Section 123 requires a registered instrument signed by the donor and attested by two witnesses for immovable property; movable gifts may be effected by delivery or prescribed instrument."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s122",
+              "s123"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A gift of future property is void as to that property. Acceptance may be inferred from conduct, and retention of life enjoyment does not necessarily negate a completed gift."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "renikuntla",
+              "kbal"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Special savings for Muslim law must be kept distinct from the ordinary TPA formalities."
+          }
+        ],
+        "wordCount": 189,
+        "source": "Generated revision question",
+        "topicIds": [
+          "gift"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Gift: essentials and acceptance.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Under Section 122, a gift is a voluntary transfer of existing movable or immovable property without consideration, accepted by or on behalf of the donee during the donor's lifetime and while the donor is capable of giving. Section 123 requires a registered instrument signed by the donor and attested by two witnesses for immovable property; movable gifts may be effected by delivery or prescribed instrument."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s122",
+              "s123"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A gift of future property is void as to that property. Acceptance may be inferred from conduct, and retention of life enjoyment does not necessarily negate a completed gift."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "renikuntla",
+              "kbal",
+              "vasudev"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Special savings for Muslim law must be kept distinct from the ordinary TPA formalities."
+          }
+        ],
+        "wordCount": 285,
+        "source": "Generated revision question",
+        "topicIds": [
+          "gift"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "revocation": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Conditional and revocable gifts.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 126 permits suspension or revocation on an agreed specified event not depending solely on the donor's will, or on grounds on which a contract might be rescinded, except want or failure of consideration. A gift cannot ordinarily be revoked merely because the donor changes his mind."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s126",
+              "s122"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Test whether the gift was complete and accepted, whether the condition is lawful and independent of the donor's mere will, and whether any protected third-party rights intervene."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kbal",
+              "renikuntla"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Retaining enjoyment for life is not by itself a power to revoke."
+          }
+        ],
+        "wordCount": 168,
+        "source": "Generated revision question",
+        "topicIds": [
+          "revocation"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Conditional and revocable gifts.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 126 permits suspension or revocation on an agreed specified event not depending solely on the donor's will, or on grounds on which a contract might be rescinded, except want or failure of consideration. A gift cannot ordinarily be revoked merely because the donor changes his mind."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s126",
+              "s122"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Test whether the gift was complete and accepted, whether the condition is lawful and independent of the donor's mere will, and whether any protected third-party rights intervene."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kbal",
+              "renikuntla"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Retaining enjoyment for life is not by itself a power to revoke."
+          }
+        ],
+        "wordCount": 209,
+        "source": "Generated revision question",
+        "topicIds": [
+          "revocation"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "onerous": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Onerous gift and universal donee.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 127 addresses a gift comprising both beneficial and burdensome property: where a single transfer is made, the donee ordinarily cannot accept only the beneficial part. Separate independent transfers may be accepted or rejected separately. A minor accepting an onerous gift is subject to special protection."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s127",
+              "s128"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Under Section 128 a universal donee who receives the donor's whole property is liable for debts and liabilities existing at the time of gift only to the extent of property comprised in the gift."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kbal"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish acceptance of a burden from unlimited personal liability."
+          }
+        ],
+        "wordCount": 140,
+        "source": "Generated revision question",
+        "topicIds": [
+          "onerous"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Onerous gift and universal donee.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 127 addresses a gift comprising both beneficial and burdensome property: where a single transfer is made, the donee ordinarily cannot accept only the beneficial part. Separate independent transfers may be accepted or rejected separately. A minor accepting an onerous gift is subject to special protection."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s127",
+              "s128"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Under Section 128 a universal donee who receives the donor's whole property is liable for debts and liabilities existing at the time of gift only to the extent of property comprised in the gift."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kbal"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish acceptance of a burden from unlimited personal liability."
+          }
+        ],
+        "wordCount": 161,
+        "source": "Generated revision question",
+        "topicIds": [
+          "onerous"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "mortis": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Donatio mortis causa and Muslim gift.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A gift in contemplation of death is a special form of gift of movable property governed by its applicable succession-law requirements, including delivery and contemplation of death. It differs from an ordinary completed inter vivos gift and a testamentary bequest."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s129"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Section 129 preserves rules relating to gifts of movable property in contemplation of death and rules of Muslim law. A Muslim hiba ordinarily requires declaration, acceptance and delivery of possession, subject to applicable exceptions."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "hafeeza"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Do not assume that every gift is governed by identical registration rules."
+          }
+        ],
+        "wordCount": 137,
+        "source": "Generated revision question",
+        "topicIds": [
+          "mortis"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Donatio mortis causa and Muslim gift.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A gift in contemplation of death is a special form of gift of movable property governed by its applicable succession-law requirements, including delivery and contemplation of death. It differs from an ordinary completed inter vivos gift and a testamentary bequest."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s129"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Section 129 preserves rules relating to gifts of movable property in contemplation of death and rules of Muslim law. A Muslim hiba ordinarily requires declaration, acceptance and delivery of possession, subject to applicable exceptions."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "hafeeza"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Do not assume that every gift is governed by identical registration rules."
+          }
+        ],
+        "wordCount": 156,
+        "source": "Generated revision question",
+        "topicIds": [
+          "mortis"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "exchange": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Exchange.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 118 defines exchange as mutual transfer of ownership of one thing for ownership of another, neither thing or both things being money only. An exchange of land for other land differs from a sale for money."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s118",
+              "s54"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Completion must follow the manner prescribed for sale of the relevant property. The parties are subject to rights and liabilities comparable to sellers and buyers under Section 120."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish transfer of ownership from a mere agreement to exchange."
+          }
+        ],
+        "wordCount": 94,
+        "source": "Generated revision question",
+        "topicIds": [
+          "exchange"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Exchange.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 118 defines exchange as mutual transfer of ownership of one thing for ownership of another, neither thing or both things being money only. An exchange of land for other land differs from a sale for money."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s118",
+              "s54"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Completion must follow the manner prescribed for sale of the relevant property. The parties are subject to rights and liabilities comparable to sellers and buyers under Section 120."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish transfer of ownership from a mere agreement to exchange."
+          }
+        ],
+        "wordCount": 95,
+        "source": "Generated revision question",
+        "topicIds": [
+          "exchange"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "actionable": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Actionable claims and assignment.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "An actionable claim includes a claim to an unsecured debt or a beneficial interest in movable property not in the claimant's possession, recognised by civil courts as affording grounds for relief, whether existing, accruing, conditional or contingent. Section 130 requires a written instrument signed by the transferor or authorised agent."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s130",
+              "s3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The transfer becomes effective on execution, and the transferee may sue in his own name subject to statutory protections and equities. Secured debts such as those secured by mortgage, pledge or hypothecation are excluded from the definition."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "jugalkishore"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A mere right to sue is not an actionable claim transferable under the Act."
+          }
+        ],
+        "wordCount": 153,
+        "source": "Generated revision question",
+        "topicIds": [
+          "actionable"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Actionable claims and assignment.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "An actionable claim includes a claim to an unsecured debt or a beneficial interest in movable property not in the claimant's possession, recognised by civil courts as affording grounds for relief, whether existing, accruing, conditional or contingent. Section 130 requires a written instrument signed by the transferor or authorised agent."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s130",
+              "s3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The transfer becomes effective on execution, and the transferee may sue in his own name subject to statutory protections and equities. Secured debts such as those secured by mortgage, pledge or hypothecation are excluded from the definition."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "jugalkishore"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A mere right to sue is not an actionable claim transferable under the Act."
+          }
+        ],
+        "wordCount": 178,
+        "source": "Generated revision question",
+        "topicIds": [
+          "actionable"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "easement": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Easements and kinds.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Under Section 4 of the Easements Act, an easement is a right possessed by the owner or occupier of land for its beneficial enjoyment to do or prevent something in or upon another's land. The land benefited is dominant heritage and the burdened land is servient heritage."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "e4",
+              "e5"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Section 5 distinguishes continuous and discontinuous, apparent and non-apparent easements. Rights of way, light, air or drainage may arise by grant, necessity, prescription or custom depending on the facts."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "hero",
+              "bachhaj"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "An easement is annexed to the dominant land, not a personal permission."
+          }
+        ],
+        "wordCount": 162,
+        "source": "Generated revision question",
+        "topicIds": [
+          "easement"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Easements and kinds.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Under Section 4 of the Easements Act, an easement is a right possessed by the owner or occupier of land for its beneficial enjoyment to do or prevent something in or upon another's land. The land benefited is dominant heritage and the burdened land is servient heritage."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "e4",
+              "e5"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Section 5 distinguishes continuous and discontinuous, apparent and non-apparent easements. Rights of way, light, air or drainage may arise by grant, necessity, prescription or custom depending on the facts."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "hero",
+              "bachhaj"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "An easement is annexed to the dominant land, not a personal permission."
+          }
+        ],
+        "wordCount": 206,
+        "source": "Generated revision question",
+        "topicIds": [
+          "easement"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "necessity": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Easement of necessity and quasi-easement.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 13 recognises easements of necessity and certain quasi-easements on transfer, bequest or partition of property. A right of necessity requires more than inconvenience; it enables enjoyment of land following severance where access or use would otherwise be impossible in the legal sense."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "e13",
+              "e37"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Section 41 provides that necessity-based easements end when necessity ends. A right expressly granted is governed by its grant and does not automatically disappear because another route exists."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "hero",
+              "bachhaj"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Identify the origin of the claimed right before applying extinction rules."
+          }
+        ],
+        "wordCount": 158,
+        "source": "Generated revision question",
+        "topicIds": [
+          "necessity"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Easement of necessity and quasi-easement.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 13 recognises easements of necessity and certain quasi-easements on transfer, bequest or partition of property. A right of necessity requires more than inconvenience; it enables enjoyment of land following severance where access or use would otherwise be impossible in the legal sense."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "e13",
+              "e37"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Section 41 provides that necessity-based easements end when necessity ends. A right expressly granted is governed by its grant and does not automatically disappear because another route exists."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "hero",
+              "bachhaj"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Identify the origin of the claimed right before applying extinction rules."
+          }
+        ],
+        "wordCount": 202,
+        "source": "Generated revision question",
+        "topicIds": [
+          "necessity"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "prescription": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Easement by prescription.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 15 requires peaceable, open, as-of-right and uninterrupted enjoyment for the prescribed period, ordinarily twenty years, or thirty years for government property. The statutory period must end within the prescribed proximity to the suit."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "e15"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Permission, secrecy or force defeats the as-of-right requirement. Mere long use is not enough without proof of the nature and duration of enjoyment."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "justin",
+              "bachhaj"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish acquisition by prescription from an easement expressly granted or arising through necessity."
+          }
+        ],
+        "wordCount": 142,
+        "source": "Generated revision question",
+        "topicIds": [
+          "prescription"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Easement by prescription.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 15 requires peaceable, open, as-of-right and uninterrupted enjoyment for the prescribed period, ordinarily twenty years, or thirty years for government property. The statutory period must end within the prescribed proximity to the suit."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "e15"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Permission, secrecy or force defeats the as-of-right requirement. Mere long use is not enough without proof of the nature and duration of enjoyment."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "justin",
+              "bachhaj"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish acquisition by prescription from an easement expressly granted or arising through necessity."
+          }
+        ],
+        "wordCount": 183,
+        "source": "Generated revision question",
+        "topicIds": [
+          "prescription"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "extinction": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Termination of easement.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Easements may terminate by release, expiry of a limited term or condition, destruction of heritage, unity of ownership, cessation of necessity or statutory non-enjoyment. Suspension is not necessarily extinction."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "e37"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The source and character of the easement determine the applicable rule. An easement of necessity ceases when necessity ends, but an express grant may survive alternative access."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "hero"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Establish the statutory ground rather than assuming that non-use for a short time ends the right."
+          }
+        ],
+        "wordCount": 116,
+        "source": "Generated revision question",
+        "topicIds": [
+          "extinction"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Termination of easement.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Easements may terminate by release, expiry of a limited term or condition, destruction of heritage, unity of ownership, cessation of necessity or statutory non-enjoyment. Suspension is not necessarily extinction."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "e37"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The source and character of the easement determine the applicable rule. An easement of necessity ceases when necessity ends, but an express grant may survive alternative access."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "hero"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Establish the statutory ground rather than assuming that non-use for a short time ends the right."
+          }
+        ],
+        "wordCount": 138,
+        "source": "Generated revision question",
+        "topicIds": [
+          "extinction"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "licence": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Licence versus easement.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Section 52 defines a licence as permission to do something on another's immovable property which would otherwise be unlawful and which does not amount to an easement or interest in the property. A licence is ordinarily personal and revocable."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "e52",
+              "e60",
+              "e4"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Section 60 protects certain licences coupled with a transfer of property and those acted upon by execution of permanent work and expenditure, subject to applicable law."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ram",
+              "associated"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish licence from easement, which benefits dominant land, and lease, which transfers a right to enjoy property."
+          }
+        ],
+        "wordCount": 168,
+        "source": "Generated revision question",
+        "topicIds": [
+          "licence"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Licence versus easement.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Section 52 defines a licence as permission to do something on another's immovable property which would otherwise be unlawful and which does not amount to an easement or interest in the property. A licence is ordinarily personal and revocable."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "e52",
+              "e60",
+              "e4"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Section 60 protects certain licences coupled with a transfer of property and those acted upon by execution of permanent work and expenditure, subject to applicable law."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ram",
+              "associated",
+              "delta"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish licence from easement, which benefits dominant land, and lease, which transfers a right to enjoy property."
+          }
+        ],
+        "wordCount": 259,
+        "source": "Generated revision question",
+        "topicIds": [
+          "licence"
+        ],
+        "kind": "compact model answer"
+      }
+    }
+  },
+  "questions": [
+    {
+      "part": "B",
+      "prompt": "Define Mortgage and explain the different kinds of Mortgages.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "A mortgage under Section 58 is transfer of an interest in specific immovable property to secure a loan, existing or future debt, or performance of an engagement giving rise to pecuniary liability. Simple mortgage: personal covenant and right to sale without possession; conditional sale: ostensible sale subject to a qualifying condition; usufructuary: possession and rents or profits appropriated; English: absolute transfer subject to retransfer on repayment; title-deed deposit: delivery of documents with security intention; anomalous: other or mixed forms."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s58",
+            "s59"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Section 59 governs formalities, including registration and attestation where required; mortgage by deposit of title deeds has special rules. Distinguish security from outright sale."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "chunchun",
+            "narandas"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The mortgagor normally retains redemption rights, while the mortgagee's remedies depend on the kind of mortgage."
+        }
+      ],
+      "wordCount": 251,
+      "source": "Assignment I",
+      "topicIds": [
+        "mortgage"
+      ],
+      "kind": "compact model answer",
+      "id": "q01",
+      "topic": "mortgage"
+    },
+    {
+      "part": "B",
+      "prompt": "Explain the Doctrine of Part Performance with examples.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Section 53A protects a transferee who has a written contract for consideration, signed by or on behalf of the transferor, with ascertainable terms, takes or continues in possession in part performance and performs or is willing to perform his obligations. It operates as a defence against the transferor and persons claiming under him, subject to the statutory exception."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s53a",
+            "r17"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "The doctrine does not convey title or dispense with registration. For contracts executed after the 2001 amendment, registration is necessary to invoke Section 53A. A transferee for consideration without notice of the contract or part performance has statutory protection."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "nathulal",
+            "rambhau",
+            "suraj"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish a defence of possession from a suit for specific performance."
+        }
+      ],
+      "wordCount": 289,
+      "source": "Assignment I",
+      "topicIds": [
+        "part-performance"
+      ],
+      "kind": "compact model answer",
+      "id": "q02",
+      "topic": "part-performance"
+    },
+    {
+      "part": "A",
+      "prompt": "Actionable Claim",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "An actionable claim includes a claim to an unsecured debt or a beneficial interest in movable property not in the claimant's possession, recognised by civil courts as affording grounds for relief, whether existing, accruing, conditional or contingent. Section 130 requires a written instrument signed by the transferor or authorised agent."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s130",
+            "s3"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "The transfer becomes effective on execution, and the transferee may sue in his own name subject to statutory protections and equities. Secured debts such as those secured by mortgage, pledge or hypothecation are excluded from the definition."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "jugalkishore"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "A mere right to sue is not an actionable claim transferable under the Act."
+        }
+      ],
+      "wordCount": 153,
+      "source": "Assignment I",
+      "topicIds": [
+        "actionable"
+      ],
+      "kind": "compact model answer",
+      "id": "q03",
+      "topic": "actionable"
+    },
+    {
+      "part": "A",
+      "prompt": "Exchange",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Section 118 defines exchange as mutual transfer of ownership of one thing for ownership of another, neither thing or both things being money only. An exchange of land for other land differs from a sale for money."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s118",
+            "s54"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Completion must follow the manner prescribed for sale of the relevant property. The parties are subject to rights and liabilities comparable to sellers and buyers under Section 120."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish transfer of ownership from a mere agreement to exchange."
+        }
+      ],
+      "wordCount": 94,
+      "source": "Assignment I",
+      "topicIds": [
+        "exchange"
+      ],
+      "kind": "compact model answer",
+      "id": "q04",
+      "topic": "exchange"
+    },
+    {
+      "part": "A",
+      "prompt": "Mortgage",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "A mortgage under Section 58 is transfer of an interest in specific immovable property to secure a loan, existing or future debt, or performance of an engagement giving rise to pecuniary liability. Simple mortgage: personal covenant and right to sale without possession; conditional sale: ostensible sale subject to a qualifying condition; usufructuary: possession and rents or profits appropriated; English: absolute transfer subject to retransfer on repayment; title-deed deposit: delivery of documents with security intention; anomalous: other or mixed forms."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s58",
+            "s59"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Section 59 governs formalities, including registration and attestation where required; mortgage by deposit of title deeds has special rules. Distinguish security from outright sale."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "chunchun",
+            "narandas"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The mortgagor normally retains redemption rights, while the mortgagee's remedies depend on the kind of mortgage."
+        }
+      ],
+      "wordCount": 200,
+      "source": "Assignment I",
+      "topicIds": [
+        "mortgage"
+      ],
+      "kind": "compact model answer",
+      "id": "q05",
+      "topic": "mortgage"
+    },
+    {
+      "part": "A",
+      "prompt": "Subrogation",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Section 92 enables certain persons redeeming a mortgage to step into the redeemed mortgagee's rights for redemption, foreclosure or sale. Legal subrogation arises for qualifying interested persons; conventional subrogation arises where money is advanced for redemption and the mortgagor agrees by registered instrument."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s92"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Subrogation requires redemption of the mortgage in full. The mortgagor cannot claim subrogation merely by paying his own debt."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "ganeshi"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Its object is to preserve the security priority for the person who discharges the prior mortgage, not to confer a windfall."
+        }
+      ],
+      "wordCount": 129,
+      "source": "Assignment I",
+      "topicIds": [
+        "subrogation"
+      ],
+      "kind": "compact model answer",
+      "id": "q06",
+      "topic": "subrogation"
+    },
+    {
+      "part": "B",
+      "prompt": "What properties cannot be transferred under the TP Act?",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Section 6 begins with a general rule of transferability but excludes specified interests. These include a mere chance of succession, a mere right of re-entry apart from the affected property, an easement apart from the dominant heritage, an interest restricted to personal enjoyment, a right to future maintenance and a mere right to sue. Public office and its salary, specified pensions and transfers opposed to law are also restricted."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s6"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Distinguish an existing transferable interest from a mere expectation. A prospective heir cannot sell the mere chance of inheriting, but a separate representation of present title may raise Section 43 if its conditions are satisfied."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "jumma",
+            "tagore"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The exceptions protect public duties, personal rights and legal policy."
+        }
+      ],
+      "wordCount": 233,
+      "source": "Assignment II",
+      "topicIds": [
+        "nontransfer"
+      ],
+      "kind": "compact model answer",
+      "id": "q07",
+      "topic": "nontransfer"
+    },
+    {
+      "part": "B",
+      "prompt": "Define Lease and explain how the lease can be determined.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Section 111 lists determination by efflux of time, specified event, termination of lessor's interest, merger, express surrender, implied surrender, forfeiture and expiry of notice to quit. Merger requires complete union of the lessor's and lessee's interests in the same person in the same right."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s111",
+            "s105",
+            "s106",
+            "s107",
+            "e52"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Forfeiture requires statutory conditions, including written notice where applicable; relief against forfeiture may be available. Holding over with the lessor's assent may create a fresh tenancy under Section 116."
+        },
+        {
+          "heading": "Lease, formalities and licence",
+          "text": "Section 105 defines lease as transfer of a right to enjoy immovable property for a certain time, express or implied, or in perpetuity, in consideration of premium, rent, service or other value. A lease creates an interest; a licence merely authorises an act otherwise unlawful. Section 107 prescribes registered instruments for specified leases, including year-to-year or terms exceeding one year. Section 106 supplies default duration and notice rules subject to contract, local law or usage. Exclusive possession is relevant but not decisive; ascertain the parties' intention."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "pramod",
+            "bhawanji",
+            "associated",
+            "delta"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish expiry, surrender and termination for breach."
+        }
+      ],
+      "wordCount": 397,
+      "source": "Assignment II",
+      "topicIds": [
+        "determination",
+        "lease"
+      ],
+      "kind": "compact model answer",
+      "id": "q08",
+      "topic": "determination"
+    },
+    {
+      "part": "A",
+      "prompt": "Kinds of Easement",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Under Section 4 of the Easements Act, an easement is a right possessed by the owner or occupier of land for its beneficial enjoyment to do or prevent something in or upon another's land. The land benefited is dominant heritage and the burdened land is servient heritage."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "e4",
+            "e5"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Section 5 distinguishes continuous and discontinuous, apparent and non-apparent easements. Rights of way, light, air or drainage may arise by grant, necessity, prescription or custom depending on the facts."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "hero",
+            "bachhaj"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "An easement is annexed to the dominant land, not a personal permission."
+        }
+      ],
+      "wordCount": 162,
+      "source": "Assignment II",
+      "topicIds": [
+        "easement"
+      ],
+      "kind": "compact model answer",
+      "id": "q09",
+      "topic": "easement"
+    },
+    {
+      "part": "A",
+      "prompt": "Rule Against Perpetuity",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Section 14 prevents property from being tied up through remote future interests. Vesting cannot be postponed beyond the lifetime of one or more persons living at the date of transfer and the minority of the ultimate beneficiary who is in existence at the end of that period."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s14"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "The rule concerns the remoteness of vesting, not merely the duration of enjoyment. A vested interest with postponed possession may be valid."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "sopher",
+            "tagore"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Examine the date of transfer, the measuring lives, the event of vesting and the public-benefit exception in Section 18."
+        }
+      ],
+      "wordCount": 157,
+      "source": "Assignment II",
+      "topicIds": [
+        "perpetuity"
+      ],
+      "kind": "compact model answer",
+      "id": "q10",
+      "topic": "perpetuity"
+    },
+    {
+      "part": "A",
+      "prompt": "Estoppel (property transfer)",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Under Section 43, a person fraudulently or erroneously representing that he is authorised to transfer certain immovable property transfers it for consideration. If he later acquires an interest while the contract subsists, the transferee may elect to have the later interest operate on the transfer."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s43",
+            "s6"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "The option belongs to the transferee; it is not an automatic validation of every defective transaction. The rights of a subsequent transferee in good faith for consideration without notice are protected."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "jumma",
+            "hardev"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish transfer of a mere expectancy under Section 6 from a representation of present authority."
+        }
+      ],
+      "wordCount": 175,
+      "source": "Assignment II",
+      "topicIds": [
+        "feeding"
+      ],
+      "kind": "compact model answer",
+      "id": "q11",
+      "topic": "feeding"
+    },
+    {
+      "part": "A",
+      "prompt": "Tenancy at Will",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "A tenancy at will is an occupation of property with the landlord’s consent for an indefinite period, continuing at the will of the parties subject to applicable law. It is distinguished from a fixed-term lease, a periodic tenancy and tenancy at sufferance. A tenant at sufferance remains after lawful possession has ended without fresh assent; holding over under Section 116 may create a new tenancy where the landlord accepts rent or otherwise assents. The court examines intention and conduct, not merely the label used. Any termination and recovery of possession must comply with applicable legal requirements."
+        },
+        {
+          "heading": "Statutory foundation",
+          "sections": [
+            "s105",
+            "s116"
+          ]
+        }
+      ],
+      "wordCount": 106,
+      "source": "Assignment II",
+      "topicIds": [
+        "tenancies"
+      ],
+      "kind": "compact model answer",
+      "id": "q12",
+      "topic": "tenancies"
+    },
+    {
+      "part": "A",
+      "prompt": "Right of Redemption",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Under Section 60, after the principal money becomes due, the mortgagor may redeem by paying or tendering the mortgage money and obtain documents, possession where appropriate, and retransfer or acknowledgment. The right continues until extinguished by act of parties or decree."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s60"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "A term that prevents or unfairly obstructs redemption is a clog: once a mortgage, always a mortgage. Not every long mortgage term is invalid; examine whether the condition effectively destroys the right."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "ganga",
+            "narandas"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Redemption is distinct from a subsequent contractual repurchase of an outright sale."
+        }
+      ],
+      "wordCount": 156,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "redemption"
+      ],
+      "kind": "compact model answer",
+      "id": "q13",
+      "topic": "redemption"
+    },
+    {
+      "part": "A",
+      "prompt": "Difference between Easement and Licence",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Section 52 defines a licence as permission to do something on another's immovable property which would otherwise be unlawful and which does not amount to an easement or interest in the property. A licence is ordinarily personal and revocable."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "e52",
+            "e60",
+            "e4"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Section 60 protects certain licences coupled with a transfer of property and those acted upon by execution of permanent work and expenditure, subject to applicable law."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "ram",
+            "associated"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish licence from easement, which benefits dominant land, and lease, which transfers a right to enjoy property."
+        }
+      ],
+      "wordCount": 168,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "licence",
+        "easement"
+      ],
+      "kind": "compact model answer",
+      "id": "q14",
+      "topic": "licence"
+    },
+    {
+      "part": "A",
+      "prompt": "Contingent Interest",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "Under Section 21 of the Transfer of Property Act, a contingent interest is one created to take effect only on the happening or non-happening of a specified uncertain event. It becomes vested when the event happens or its happening becomes impossible, as applicable. A transfer to B if B attains a specified qualification is contingent. Unlike a vested interest under Section 19, it depends upon fulfilment of an uncertain condition, not mere postponement of possession. Section 21 also contains a special rule concerning income given to a person before attaining a specified age."
+        },
+        {
+          "heading": "Statutory foundation",
+          "sections": [
+            "s19",
+            "s21"
+          ]
+        }
+      ],
+      "wordCount": 104,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "vested"
+      ],
+      "kind": "compact model answer",
+      "id": "q15",
+      "topic": "vested"
+    },
+    {
+      "part": "A",
+      "prompt": "Oral Transfer",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "Section 9 of the Transfer of Property Act, 1882 permits a transfer without writing whenever writing is not expressly required by law. Oral transfer is therefore not a universal method of conveyance. The requirements depend on the kind of property and transaction. Sale, gift of immovable property, specified mortgages and specified leases require the prescribed registered instrument. Mere delivery or oral agreement does not replace mandatory registration. The section recognises freedom of form only where the law permits it."
+        },
+        {
+          "heading": "Statutory foundation",
+          "sections": [
+            "s9",
+            "s54",
+            "s59",
+            "s107",
+            "s123"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "suraj"
+          ],
+          "detail": false
+        }
+      ],
+      "wordCount": 135,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "transfer"
+      ],
+      "kind": "compact model answer",
+      "id": "q16",
+      "topic": "transfer"
+    },
+    {
+      "part": "A",
+      "prompt": "Condition subsequent",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "A condition subsequent is a condition attached to an interest already created, on the occurrence of which that interest may cease. It differs from a condition precedent, which must be fulfilled before an interest comes into existence. Sections 31 and 32 of the Transfer of Property Act govern specified conditions for cessation of interests; the condition must be legally valid. For example, an interest may be made to terminate on a specified lawful uncertain event. Invalid conditions cannot be used to defeat an interest in a manner prohibited by the Act."
+        },
+        {
+          "heading": "Statutory foundation",
+          "sections": [
+            "s25"
+          ]
+        }
+      ],
+      "wordCount": 98,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "conditions"
+      ],
+      "kind": "compact model answer",
+      "id": "q17",
+      "topic": "conditions"
+    },
+    {
+      "part": "B",
+      "prompt": "Explain the Doctrine of Election.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Section 35 applies when a person professes to transfer property he has no right to transfer and, in the same transaction, confers a benefit on the true owner. The owner must elect to confirm the disposition or dissent from it and relinquish the inconsistent benefit."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s35"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Acceptance with knowledge of the duty to elect may amount to confirmation; statutory rules govern presumed knowledge, disability and compensation in specified cases. The doctrine prevents approbation and reprobation of the same instrument."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "cbeep",
+            "codrington"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Establish the same transaction, the inconsistent dispositions and informed election."
+        }
+      ],
+      "wordCount": 203,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "election"
+      ],
+      "kind": "compact model answer",
+      "id": "q18",
+      "topic": "election"
+    },
+    {
+      "part": "B",
+      "prompt": "Explain the circumstances which lead to termination of Easement.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Easements may terminate by release, expiry of a limited term or condition, destruction of heritage, unity of ownership, cessation of necessity or statutory non-enjoyment. Suspension is not necessarily extinction."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "e37"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "The source and character of the easement determine the applicable rule. An easement of necessity ceases when necessity ends, but an express grant may survive alternative access."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "hero"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Establish the statutory ground rather than assuming that non-use for a short time ends the right."
+        }
+      ],
+      "wordCount": 138,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "extinction"
+      ],
+      "kind": "compact model answer",
+      "id": "q19",
+      "topic": "extinction"
+    },
+    {
+      "part": "A",
+      "prompt": "Dominant Heritage",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "Section 4 of the Indian Easements Act, 1882 defines the dominant heritage as the land for the beneficial enjoyment of which an easement exists. Its owner or occupier is the dominant owner. The land on which the liability is imposed is the servient heritage. For instance, if the owner of plot A has a lawful right of way over plot B for access to A, plot A is the dominant heritage and B the servient heritage. An easement benefits the dominant land rather than merely granting personal permission to an individual."
+        },
+        {
+          "heading": "Statutory foundation",
+          "sections": [
+            "e4"
+          ]
+        }
+      ],
+      "wordCount": 97,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "easement"
+      ],
+      "kind": "compact model answer",
+      "id": "q20",
+      "topic": "easement"
+    },
+    {
+      "part": "A",
+      "prompt": "Charge",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Section 100 recognises a charge when immovable property is made security for payment of money by act of parties or operation of law without the transaction amounting to a mortgage. A mortgage transfers an interest in property; a charge creates a right to resort to the property as security."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s100",
+            "s58"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "A charge ordinarily cannot be enforced against a transferee for consideration without notice unless a law expressly provides otherwise. Apply the relevant statutory or contractual source of the charge."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "chunchun"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish personal debt from a security enforceable against the property."
+        }
+      ],
+      "wordCount": 142,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "charge"
+      ],
+      "kind": "compact model answer",
+      "id": "q21",
+      "topic": "charge"
+    },
+    {
+      "part": "A",
+      "prompt": "Kinds of Properties",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Property may be movable or immovable, tangible or intangible, public or private. Immovable property includes benefits arising out of land; standing timber, growing crops and grass are excluded from the TPA definition. Notice may be actual or imputed through wilful abstention from inquiry, gross negligence or legally prescribed registration and possession rules."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s3"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Classification controls the mode of conveyance and registration."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "anand",
+            "shantabai"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "A purchaser should examine title documents and inquire into possession; merely relying on the seller's assertion may not constitute reasonable care."
+        }
+      ],
+      "wordCount": 150,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "property-types"
+      ],
+      "kind": "compact model answer",
+      "id": "q22",
+      "topic": "property-types"
+    },
+    {
+      "part": "A",
+      "prompt": "Ostensible Owner",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Section 41 protects a transferee who purchases for consideration from an ostensible owner with the express or implied consent of the persons interested in the property. The transferee must take reasonable care to ascertain the transferor's authority and act in good faith."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s41"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "All four elements are cumulative: appearance of ownership, real owner's consent, consideration, and reasonable inquiry with good faith. A mere fraudulent impersonator without the owner's consent cannot ordinarily rely on Section 41."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "ramcoomar",
+            "hardev"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The purchaser must establish the statutory protection."
+        }
+      ],
+      "wordCount": 156,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "ostensible"
+      ],
+      "kind": "compact model answer",
+      "id": "q23",
+      "topic": "ostensible"
+    },
+    {
+      "part": "B",
+      "prompt": "Define sale and explain the rights and liabilities of seller and buyer.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Section 55 sets out reciprocal obligations in the absence of a contract to the contrary. The seller must disclose material defects in property or title known to him but not discoverable by ordinary care, produce title documents, answer relevant questions, execute a proper conveyance and deliver possession. The buyer must pay or tender price and disclose facts materially increasing the value of the seller's interest that are not known to the seller."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s55",
+            "s54"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "After ownership passes, the buyer ordinarily bears loss not caused by the seller and pays public charges; the seller is entitled to rents and profits until ownership passes. Section 55 creates specified charges for unpaid purchase money or purchase money properly paid in advance."
+        },
+        {
+          "heading": "Sale and agreement to sell",
+          "text": "Section 54 defines sale as transfer of ownership in exchange for a price paid, promised or partly paid and partly promised. A contract for sale is merely an agreement that a sale shall take place on agreed terms; it creates no interest or charge by itself. Apply the registration and delivery requirements under the Act and registration law. Payment alone or a general power of attorney does not convey ownership. The buyer may have contractual remedies without becoming the legal owner. Distinguish sale from exchange, mortgage and gift."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "kaliaperumal",
+            "narandas",
+            "suraj"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish passage of ownership from mere possession."
+        }
+      ],
+      "wordCount": 402,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "buyer-seller",
+        "sale"
+      ],
+      "kind": "compact model answer",
+      "id": "q24",
+      "topic": "buyer-seller"
+    },
+    {
+      "part": "B",
+      "prompt": "Explain the liabilities of Lessor and Lessee.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Under Section 108, the lessor must disclose relevant latent defects, deliver possession on request and secure quiet enjoyment if the lessee performs his obligations. The lessee may enjoy the property, make permitted transfers, remove qualifying fixtures and exercise specified remedies where the lessor fails in duties."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s108"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "The lessee must pay rent or premium, use reasonable care, disclose facts materially affecting the lessor's interest, avoid unauthorised permanent structures and restore possession on termination."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "associated",
+            "antony"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The rules apply in the absence of contrary contract or local usage; identify which party breached a particular duty."
+        }
+      ],
+      "wordCount": 225,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "lessor-lessee"
+      ],
+      "kind": "compact model answer",
+      "id": "q25",
+      "topic": "lessor-lessee"
+    },
+    {
+      "part": "A",
+      "prompt": "Finder of Lost Goods",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "A finder of goods belonging to another who takes them into custody has the responsibilities of a bailee under Section 71 of the Indian Contract Act, 1872. The finder must take reasonable care and make reasonable efforts to identify the true owner, and cannot treat the goods as personal property. Under Section 168 the finder may retain the goods against the owner until lawful compensation for trouble and expense is received; a specifically offered reward may be claimed. Section 169 permits sale in limited circumstances, including inability to find the owner or refusal to pay lawful charges, together with the statutory conditions concerning perishable goods or charges amounting to two-thirds of value. The finder has possessory rights, not absolute ownership."
+        }
+      ],
+      "wordCount": 121,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "property-types"
+      ],
+      "kind": "compact model answer",
+      "id": "q26",
+      "topic": "property-types"
+    }
+  ],
+  "problemAnswers": {
+    "owner": {
+      "part": "C",
+      "prompt": "Sale by apparent owner",
+      "source": "Mid-semester problem (paraphrased)",
+      "topicIds": [
+        "ostensible"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A lets B appear as owner; C buys after reasonable inquiry in good faith. A challenges sale."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Transfer by ostensible owner and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 41 protects a transferee who purchases for consideration from an ostensible owner with the express or implied consent of the persons interested in the property. The transferee must take reasonable care to ascertain the transferor's authority and act in good faith.",
+          "sections": [
+            "s41"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "ramcoomar",
+            "hardev"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "A's permission to B establishes the appearance with consent; C's inquiry and good faith meet two further elements. The facts say C buys, so consideration is indicated; verify that the consent and inquiry relate to the actual title and authority."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "If those requirements are proved, C is protected against A's challenge. Without consent or reasonable inquiry, A may prevail."
+        }
+      ],
+      "wordCount": 255,
+      "kind": "IRAC model answer"
+    },
+    "elect": {
+      "part": "C",
+      "prompt": "Gift of another person's property",
+      "source": "Mid-semester problem (paraphrased)",
+      "topicIds": [
+        "election"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A purports to give B's property to C and confers money on B under same instrument. B accepts money then claims property."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Doctrine of election and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 35 applies when a person professes to transfer property he has no right to transfer and, in the same transaction, confers a benefit on the true owner. The owner must elect to confirm the disposition or dissent from it and relinquish the inconsistent benefit.",
+          "sections": [
+            "s35"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "cbeep",
+            "codrington"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The disposition of B's property to C and the benefit to B appear in one transaction. B cannot keep the benefit and simultaneously reject the disposition. Acceptance may amount to election if B knew of the duty to choose; otherwise the statutory rules concerning knowledge and election apply."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "B must either confirm the transfer or dissent and relinquish the inconsistent benefit, subject to Section 35's compensation and other rules."
+        }
+      ],
+      "wordCount": 263,
+      "kind": "IRAC model answer"
+    },
+    "conditional": {
+      "part": "C",
+      "prompt": "Conditional sale mortgage",
+      "source": "Mid-semester problem (paraphrased)",
+      "topicIds": [
+        "conditional-sale"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A borrows money and executes apparent sale with repayment condition in same deed."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Mortgage by conditional sale and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 58(c) covers an ostensible sale subject to a condition that on default the sale becomes absolute, on payment it becomes void, or the buyer retransfers. The condition must be embodied in the same document for the transaction to qualify as a mortgage by conditional sale.",
+          "sections": [
+            "s58"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "chunchun"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The apparent sale and repayment condition are in the same deed, satisfying the statutory document condition. The borrowing points towards a security transaction, but the language of the deed and the parties' intention determine whether a debt and mortgage subsist."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "If the transaction is a mortgage by conditional sale, A retains redemption rights; if it is a genuine sale with repurchase, contractual terms govern instead."
+        }
+      ],
+      "wordCount": 213,
+      "kind": "IRAC model answer"
+    },
+    "merger": {
+      "part": "C",
+      "prompt": "Tenant buys ownership",
+      "source": "Mid-semester problem (paraphrased)",
+      "topicIds": [
+        "determination"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A leases house to B; B acquires entire reversion in same right."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Determination of lease and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 111 lists determination by efflux of time, specified event, termination of lessor's interest, merger, express surrender, implied surrender, forfeiture and expiry of notice to quit. Merger requires complete union of the lessor's and lessee's interests in the same person in the same right.",
+          "sections": [
+            "s111"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "pramod",
+            "bhawanji"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "B's leasehold and the entire lessor's reversion are acquired in the same right. No separate lessor's interest remains against which the lease operates. If only a partial share were acquired, the statutory merger test would not necessarily be satisfied."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The lease determines by merger under Section 111(d) on the stated facts."
+        }
+      ],
+      "wordCount": 228,
+      "kind": "IRAC model answer"
+    },
+    "vesting": {
+      "part": "C",
+      "prompt": "Gift for unborn child",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "unborn"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A transfers life interest to B, remainder to B's future child for life only."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Transfer to unborn person and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "A direct transfer to a person not in existence cannot operate as an ordinary transfer between living persons. Section 13 permits an interest for an unborn beneficiary after a prior interest created by the same transfer, provided the unborn beneficiary receives the whole remaining interest of the transferor.",
+          "sections": [
+            "s13",
+            "s14"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "sopher",
+            "tagore"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "B is a living life tenant, but the child is unborn at the transfer. The proposed interest for the child is only a life estate, rather than the whole remaining interest. The mere presence of a valid prior interest does not cure this defect."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The limited interest for the unborn beneficiary fails under Section 13; a separate perpetuity analysis may also be necessary."
+        }
+      ],
+      "wordCount": 251,
+      "kind": "IRAC model answer"
+    },
+    "litigation": {
+      "part": "C",
+      "prompt": "Purchase during title suit",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "lis"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "B sells disputed land to C during pending title litigation."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Lis pendens and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 52 applies during a non-collusive suit or proceeding before a competent court in which a right to immovable property is directly and specifically in question. A party cannot deal with the property so as to affect another party's rights under the eventual decree except under court authority.",
+          "sections": [
+            "s52"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "thomson",
+            "jayaram"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The property is already the subject of pending title litigation. If the proceeding is non-collusive and directly concerns the immovable property, a party cannot convey it free of the eventual decree. C's asserted lack of notice does not by itself defeat lis pendens."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "C takes subject to the decree; the sale is not necessarily void, and court-authorised dealings may be treated differently."
+        }
+      ],
+      "wordCount": 251,
+      "kind": "IRAC model answer"
+    },
+    "possess": {
+      "part": "C",
+      "prompt": "Unregistered agreement and possession",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "part-performance"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Buyer holds possession under an unregistered post-2001 written sale agreement."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Doctrine of part performance and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 53A protects a transferee who has a written contract for consideration, signed by or on behalf of the transferor, with ascertainable terms, takes or continues in possession in part performance and performs or is willing to perform his obligations. It operates as a defence against the transferor and persons claiming under him, subject to the statutory exception.",
+          "sections": [
+            "r17",
+            "s53a"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "rambhau",
+            "nathulal"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "A written agreement and possession are not enough: the contract was made after the 2001 registration requirement came into force. Even willingness to perform does not overcome the absence of registration for Section 53A protection."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The buyer cannot rely on Section 53A on the stated facts. A separate claim for specific performance, if otherwise available, is a different remedy."
+        }
+      ],
+      "wordCount": 262,
+      "kind": "IRAC model answer"
+    },
+    "clog": {
+      "part": "C",
+      "prompt": "Mortgage bars redemption forever",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "redemption"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Loan deed states borrower can never redeem the land."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Right of redemption and clog and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Under Section 60, after the principal money becomes due, the mortgagor may redeem by paying or tendering the mortgage money and obtain documents, possession where appropriate, and retransfer or acknowledgment. The right continues until extinguished by act of parties or decree.",
+          "sections": [
+            "s60"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "ganga",
+            "narandas"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The deed purports to deprive the borrower of redemption altogether. If the transaction is in substance a mortgage, this contradicts the statutory right to redeem after the debt becomes due. A genuine sale is a different transaction."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The prohibition is a clog on redemption and cannot ordinarily defeat the mortgagor's statutory right."
+        }
+      ],
+      "wordCount": 231,
+      "kind": "IRAC model answer"
+    },
+    "way": {
+      "part": "C",
+      "prompt": "Alternate access appears",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "necessity"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A's easement of necessity is claimed after new access becomes available."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Easement of necessity and quasi-easement and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 13 recognises easements of necessity and certain quasi-easements on transfer, bequest or partition of property. A right of necessity requires more than inconvenience; it enables enjoyment of land following severance where access or use would otherwise be impossible in the legal sense.",
+          "sections": [
+            "e37",
+            "e13"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "hero",
+            "bachhaj"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "If the original right arose solely from necessity following severance, the new lawful access removes the necessity. A right created by express grant, however, is not automatically extinguished merely because another route exists."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "On the stated assumption of a true easement of necessity, the right ends when the necessity ceases; verify its source first."
+        }
+      ],
+      "wordCount": 242,
+      "kind": "IRAC model answer"
+    },
+    "absolute-restraint": {
+      "part": "C",
+      "prompt": "Absolute restraint on sale",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "restraint"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A gifts land absolutely to B on condition B shall never sell it. B wants to sell. Decide."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Restraint on alienation and enjoyment and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "An absolute condition prohibiting the transferee from disposing of the interest is generally void under Section 10; the transfer itself remains effective. Section 11 generally permits the holder of an absolute interest to enjoy it despite a repugnant direction about enjoyment.",
+          "sections": [
+            "s10",
+            "s11"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "tagore"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The transfer creates an absolute interest but prohibits alienation entirely. The condition is prima facie void under Section 10; no lessor-benefiting lease exception appears."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "B can ordinarily transfer the interest notwithstanding the void restraint."
+        }
+      ],
+      "wordCount": 175,
+      "kind": "IRAC model answer"
+    },
+    "exchange-land": {
+      "part": "C",
+      "prompt": "Exchange of two plots",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "exchange"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A and B orally agree to exchange ownership of their two plots and take possession. Has ownership passed?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Exchange and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 118 defines exchange as mutual transfer of ownership of one thing for ownership of another, neither thing or both things being money only. An exchange of land for other land differs from a sale for money.",
+          "sections": [
+            "s118",
+            "s54"
+          ]
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The transaction is an exchange, not a sale for a price. Section 118 requires completion in the manner prescribed for sale; possession and oral agreement alone do not replace the registered instruments required for these plots."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Ownership has not necessarily passed merely on oral agreement; comply with the applicable conveyancing requirements."
+        }
+      ],
+      "wordCount": 136,
+      "kind": "IRAC model answer"
+    },
+    "assignment-debt": {
+      "part": "C",
+      "prompt": "Assignment of unsecured debt",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "actionable"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A assigns an unsecured debt owed by B to C by a signed written instrument. B disputes C's right to sue."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Actionable claims and assignment and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "An actionable claim includes a claim to an unsecured debt or a beneficial interest in movable property not in the claimant's possession, recognised by civil courts as affording grounds for relief, whether existing, accruing, conditional or contingent. Section 130 requires a written instrument signed by the transferor or authorised agent.",
+          "sections": [
+            "s130",
+            "s3"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "jugalkishore"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "An unsecured debt may be an actionable claim. The signed instrument fulfils the basic form of Section 130; check its terms and any protected dealings or equities affecting B. Notice may matter for dealings made before B learns of assignment."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "C can generally sue on the assigned claim in his own name, subject to statutory protections."
+        }
+      ],
+      "wordCount": 217,
+      "kind": "IRAC model answer"
+    },
+    "later-title": {
+      "part": "C",
+      "prompt": "Seller later acquires title",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "feeding"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "B claims to own land, sells it for consideration to C and subsequently acquires the title. C seeks the land while the contract subsists."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Feeding grant by estoppel and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Under Section 43, a person fraudulently or erroneously representing that he is authorised to transfer certain immovable property transfers it for consideration. If he later acquires an interest while the contract subsists, the transferee may elect to have the later interest operate on the transfer.",
+          "sections": [
+            "s43",
+            "s6"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "jumma",
+            "hardev"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "B represented present authority and later acquired the interest. C may elect to take the later-acquired title if the statutory elements are established. Check for a protected subsequent good-faith purchaser without notice."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Section 43 can feed the earlier grant at C's option, subject to the statutory exception."
+        }
+      ],
+      "wordCount": 263,
+      "kind": "IRAC model answer"
+    },
+    "accepted-gift": {
+      "part": "C",
+      "prompt": "Donor attempts to revoke gift",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "gift"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A registers an attested gift deed of land to B, who accepts it during A's lifetime. A later seeks revocation solely because of regret."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Gift: essentials and acceptance and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Under Section 122, a gift is a voluntary transfer of existing movable or immovable property without consideration, accepted by or on behalf of the donee during the donor's lifetime and while the donor is capable of giving. Section 123 requires a registered instrument signed by the donor and attested by two witnesses for immovable property; movable gifts may be effected by delivery or prescribed instrument.",
+          "sections": [
+            "s126",
+            "s122",
+            "s123"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "renikuntla",
+            "kbal"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The facts indicate a completed gift. Mere change of mind is not a statutory ground of revocation; no lawful agreed condition or rescission ground is stated."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The gift cannot ordinarily be revoked for regret alone."
+        }
+      ],
+      "wordCount": 264,
+      "kind": "IRAC model answer"
+    },
+    "right-of-way": {
+      "part": "C",
+      "prompt": "Permissive use for twenty years",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "prescription"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A uses B's pathway for twenty-five years under B's express permission and claims an easement by prescription."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Easement by prescription and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 15 requires peaceable, open, as-of-right and uninterrupted enjoyment for the prescribed period, ordinarily twenty years, or thirty years for government property. The statutory period must end within the prescribed proximity to the suit.",
+          "sections": [
+            "e15"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "bachhaj",
+            "justin"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Duration alone is insufficient. Express permission makes the use permissive rather than as of right; A must establish a qualifying uninterrupted period of use as of right."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "A cannot establish prescription solely on the stated permissive use."
+        }
+      ],
+      "wordCount": 213,
+      "kind": "IRAC model answer"
+    }
+  },
+  "relatedProblems": {
+    "transfer": {
+      "direct": [],
+      "related": [
+        "possess"
+      ]
+    },
+    "property-types": {
+      "direct": [],
+      "related": [
+        "possess"
+      ]
+    },
+    "nontransfer": {
+      "direct": [],
+      "related": [
+        "owner",
+        "later-title"
+      ]
+    },
+    "restraint": {
+      "direct": [
+        "absolute-restraint"
+      ],
+      "related": []
+    },
+    "unborn": {
+      "direct": [
+        "vesting"
+      ],
+      "related": []
+    },
+    "perpetuity": {
+      "direct": [],
+      "related": [
+        "vesting"
+      ]
+    },
+    "vested": {
+      "direct": [],
+      "related": [
+        "vesting"
+      ]
+    },
+    "conditions": {
+      "direct": [],
+      "related": [
+        "vesting"
+      ]
+    },
+    "election": {
+      "direct": [
+        "elect"
+      ],
+      "related": [
+        "accepted-gift"
+      ]
+    },
+    "covenants": {
+      "direct": [],
+      "related": [
+        "owner",
+        "later-title"
+      ]
+    },
+    "ostensible": {
+      "direct": [
+        "owner"
+      ],
+      "related": [
+        "later-title"
+      ]
+    },
+    "feeding": {
+      "direct": [
+        "later-title"
+      ],
+      "related": [
+        "owner"
+      ]
+    },
+    "lis": {
+      "direct": [
+        "litigation"
+      ],
+      "related": []
+    },
+    "fraud": {
+      "direct": [],
+      "related": [
+        "owner",
+        "later-title"
+      ]
+    },
+    "part-performance": {
+      "direct": [
+        "possess"
+      ],
+      "related": []
+    },
+    "sale": {
+      "direct": [],
+      "related": [
+        "possess"
+      ]
+    },
+    "buyer-seller": {
+      "direct": [],
+      "related": [
+        "possess"
+      ]
+    },
+    "mortgage": {
+      "direct": [],
+      "related": [
+        "conditional",
+        "clog"
+      ]
+    },
+    "conditional-sale": {
+      "direct": [
+        "conditional"
+      ],
+      "related": [
+        "clog"
+      ]
+    },
+    "redemption": {
+      "direct": [
+        "clog"
+      ],
+      "related": [
+        "conditional"
+      ]
+    },
+    "mortgagee": {
+      "direct": [],
+      "related": [
+        "conditional",
+        "clog"
+      ]
+    },
+    "marshalling": {
+      "direct": [],
+      "related": [
+        "conditional",
+        "clog"
+      ]
+    },
+    "subrogation": {
+      "direct": [],
+      "related": [
+        "conditional",
+        "clog"
+      ]
+    },
+    "charge": {
+      "direct": [],
+      "related": [
+        "conditional",
+        "clog"
+      ]
+    },
+    "lease": {
+      "direct": [],
+      "related": [
+        "merger"
+      ]
+    },
+    "lessor-lessee": {
+      "direct": [],
+      "related": [
+        "merger"
+      ]
+    },
+    "determination": {
+      "direct": [
+        "merger"
+      ],
+      "related": []
+    },
+    "tenancies": {
+      "direct": [],
+      "related": [
+        "merger"
+      ]
+    },
+    "gift": {
+      "direct": [
+        "accepted-gift"
+      ],
+      "related": [
+        "elect"
+      ]
+    },
+    "revocation": {
+      "direct": [],
+      "related": [
+        "elect",
+        "accepted-gift"
+      ]
+    },
+    "onerous": {
+      "direct": [],
+      "related": [
+        "elect",
+        "accepted-gift"
+      ]
+    },
+    "mortis": {
+      "direct": [],
+      "related": [
+        "elect",
+        "accepted-gift"
+      ]
+    },
+    "exchange": {
+      "direct": [
+        "exchange-land"
+      ],
+      "related": []
+    },
+    "actionable": {
+      "direct": [
+        "assignment-debt"
+      ],
+      "related": []
+    },
+    "easement": {
+      "direct": [],
+      "related": [
+        "way",
+        "right-of-way"
+      ]
+    },
+    "necessity": {
+      "direct": [
+        "way"
+      ],
+      "related": [
+        "right-of-way"
+      ]
+    },
+    "prescription": {
+      "direct": [
+        "right-of-way"
+      ],
+      "related": [
+        "way"
+      ]
+    },
+    "extinction": {
+      "direct": [],
+      "related": [
+        "way",
+        "right-of-way"
+      ]
+    },
+    "licence": {
+      "direct": [],
+      "related": [
+        "merger",
+        "way",
+        "right-of-way"
+      ]
+    }
+  }
+}

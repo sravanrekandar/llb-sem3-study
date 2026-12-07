@@ -1,0 +1,4062 @@
+{
+  "schemaVersion": 1,
+  "subject": "labour",
+  "note": "Compact model answers supplement the AU questions and existing revision data. Not official answer keys or individually verified legal opinions. Word counts are approximate; linked provisions may be contextual. Historical labour-law and company-law procedures are identified in the subject notes. Source questions are lightly edited for readability.",
+  "topicAnswers": {
+    "union": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Trade union: meaning, movement and objectives.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A trade union is an organised combination formed to regulate relations between workers and employers, between workers, or between employers, including federations. It emerged as a response to unequal bargaining power; objectives include collective negotiation, representation, dispute resolution, welfare and protection against victimisation."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "tu2",
+              "a19",
+              "ir6"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Article 19(1)(c) protects association subject to Article 19(4), but does not automatically guarantee recognition or a right to strike. Registration and representative status are distinct."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "allindia",
+              "rangaswami"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The Trade Unions Act 1926 is historical syllabus law; distinguish the Industrial Relations Code 2020 and its savings."
+          }
+        ],
+        "wordCount": 169,
+        "source": "Generated revision question",
+        "topicIds": [
+          "union"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Trade union: meaning, movement and objectives.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A trade union is an organised combination formed to regulate relations between workers and employers, between workers, or between employers, including federations. It emerged as a response to unequal bargaining power; objectives include collective negotiation, representation, dispute resolution, welfare and protection against victimisation."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "tu2",
+              "a19",
+              "ir6"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Article 19(1)(c) protects association subject to Article 19(4), but does not automatically guarantee recognition or a right to strike. Registration and representative status are distinct."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "allindia",
+              "rangaswami",
+              "balmer"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The Trade Unions Act 1926 is historical syllabus law; distinguish the Industrial Relations Code 2020 and its savings."
+          }
+        ],
+        "wordCount": 268,
+        "source": "Generated revision question",
+        "topicIds": [
+          "union"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "registration": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Trade union registration.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Registration gives a union statutory recognition as a registered legal body. Under the historical Act, an application required at least seven applicants and the prescribed minimum membership of 10% or 100 workers, whichever is less, subject to a minimum of seven; rules, office particulars and prescribed information accompanied it. The Registrar scrutinised compliance, issued a certificate and could cancel registration on statutory grounds."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "tu4",
+              "tu13",
+              "ir6"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The Code retains membership thresholds and provides its own registration procedure; refer to Section 6 and applicable rules. Employer opposition is not an independent legal veto."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "rangaswami",
+              "balmer"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish legal registration from recognition as negotiating union, and consider continuing membership requirements."
+          }
+        ],
+        "wordCount": 182,
+        "source": "Generated revision question",
+        "topicIds": [
+          "registration"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Trade union registration.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Registration gives a union statutory recognition as a registered legal body. Under the historical Act, an application required at least seven applicants and the prescribed minimum membership of 10% or 100 workers, whichever is less, subject to a minimum of seven; rules, office particulars and prescribed information accompanied it. The Registrar scrutinised compliance, issued a certificate and could cancel registration on statutory grounds."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "tu4",
+              "tu13",
+              "ir6"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The Code retains membership thresholds and provides its own registration procedure; refer to Section 6 and applicable rules. Employer opposition is not an independent legal veto."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "rangaswami",
+              "balmer",
+              "allindia"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish legal registration from recognition as negotiating union, and consider continuing membership requirements."
+          }
+        ],
+        "wordCount": 281,
+        "source": "Generated revision question",
+        "topicIds": [
+          "registration"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "rights": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Union rights, liabilities, funds and immunity.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A registered union can hold property, contract and sue or be sued in its registered name. Its general funds may be used for prescribed union purposes; political funds are separately regulated. Members enjoy limited protection against criminal conspiracy and civil suits in contemplation or furtherance of a trade dispute."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "tu13",
+              "tu15",
+              "tu17"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Immunity is not permission to commit violence or an independent criminal offence; tortious conduct outside statutory protection may attract liability. The union must maintain rules, accounts, records and returns."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "rohtas",
+              "allindia"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Explain the rights under the historical Act and identify the corresponding Code framework separately."
+          }
+        ],
+        "wordCount": 177,
+        "source": "Generated revision question",
+        "topicIds": [
+          "rights"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Union rights, liabilities, funds and immunity.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A registered union can hold property, contract and sue or be sued in its registered name. Its general funds may be used for prescribed union purposes; political funds are separately regulated. Members enjoy limited protection against criminal conspiracy and civil suits in contemplation or furtherance of a trade dispute."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "tu13",
+              "tu15",
+              "tu17",
+              "tu21",
+              "ir15"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Immunity is not permission to commit violence or an independent criminal offence; tortious conduct outside statutory protection may attract liability. The union must maintain rules, accounts, records and returns."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "rohtas",
+              "allindia"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Explain the rights under the historical Act and identify the corresponding Code framework separately."
+          }
+        ],
+        "wordCount": 227,
+        "source": "Generated revision question",
+        "topicIds": [
+          "rights"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "amalgamation": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Amalgamation and dissolution.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Amalgamation combines two or more registered trade unions; dissolution ends a union's existence. Under the historical Act amalgamation required the prescribed vote, written notice and registration; dissolution required notice to the Registrar signed by the prescribed officers or members and compliance with the union's rules."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "tu24",
+              "ir24"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Amalgamation does not ordinarily prejudice existing creditor rights. On dissolution, funds are distributed according to rules or statutory arrangements."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish a change of name from a merger of unions; for a current transaction consult the Code and applicable rules."
+          }
+        ],
+        "wordCount": 108,
+        "source": "Generated revision question",
+        "topicIds": [
+          "amalgamation"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Amalgamation and dissolution.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Amalgamation combines two or more registered trade unions; dissolution ends a union's existence. Under the historical Act amalgamation required the prescribed vote, written notice and registration; dissolution required notice to the Registrar signed by the prescribed officers or members and compliance with the union's rules."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "tu24",
+              "ir24"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Amalgamation does not ordinarily prejudice existing creditor rights. On dissolution, funds are distributed according to rules or statutory arrangements."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish a change of name from a merger of unions; for a current transaction consult the Code and applicable rules."
+          }
+        ],
+        "wordCount": 109,
+        "source": "Generated revision question",
+        "topicIds": [
+          "amalgamation"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "recognition": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Recognition and multiplicity of unions.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Registration establishes legal status, whereas recognition identifies the representative union for negotiations. Multiple unions may cause rivalry and weaken bargaining; closed-shop and union-shop arrangements raise questions of representation and individual freedom. A negotiating agent should represent workers and have procedures for resolving disagreements."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "tu4",
+              "a19",
+              "ir14"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The Industrial Relations Code Section 14 provides for a sole negotiating union where the statutory majority threshold is met, otherwise a negotiating council under the prescribed conditions. The historical Trade Unions Act did not itself give every registered union automatic recognition."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "food",
+              "balmer"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Examine membership support and applicable rules."
+          }
+        ],
+        "wordCount": 179,
+        "source": "Generated revision question",
+        "topicIds": [
+          "recognition"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Recognition and multiplicity of unions.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Registration establishes legal status, whereas recognition identifies the representative union for negotiations. Multiple unions may cause rivalry and weaken bargaining; closed-shop and union-shop arrangements raise questions of representation and individual freedom. A negotiating agent should represent workers and have procedures for resolving disagreements."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "tu4",
+              "a19",
+              "ir14"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The Industrial Relations Code Section 14 provides for a sole negotiating union where the statutory majority threshold is met, otherwise a negotiating council under the prescribed conditions. The historical Trade Unions Act did not itself give every registered union automatic recognition."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "food",
+              "balmer",
+              "allindia"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Examine membership support and applicable rules."
+          }
+        ],
+        "wordCount": 266,
+        "source": "Generated revision question",
+        "topicIds": [
+          "recognition"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "bargaining": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Collective bargaining.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Collective bargaining is a process in which employers and representatives of workers negotiate wages, hours, service conditions and dispute settlement. It involves identification of demands, exchange of proposals, negotiation, agreement and implementation at plant, industry or national level."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id18",
+              "ir14"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Advantages include industrial peace, fairer bargaining power and predictable conditions; weaknesses include rivalry, delays and unequal representation. Success requires genuine representative organisations, good faith, information, enforceable settlements and mutual trust."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "herbert",
+              "barauni"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A settlement's binding effect depends on whether reached privately or in statutory conciliation."
+          }
+        ],
+        "wordCount": 161,
+        "source": "Generated revision question",
+        "topicIds": [
+          "bargaining"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Collective bargaining.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Collective bargaining is a process in which employers and representatives of workers negotiate wages, hours, service conditions and dispute settlement. It involves identification of demands, exchange of proposals, negotiation, agreement and implementation at plant, industry or national level."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id18",
+              "ir14"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Advantages include industrial peace, fairer bargaining power and predictable conditions; weaknesses include rivalry, delays and unequal representation. Success requires genuine representative organisations, good faith, information, enforceable settlements and mutual trust."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "herbert",
+              "barauni",
+              "br"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A settlement's binding effect depends on whether reached privately or in statutory conciliation."
+          }
+        ],
+        "wordCount": 238,
+        "source": "Generated revision question",
+        "topicIds": [
+          "bargaining"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "negotiation": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Negotiation and pressure techniques.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Negotiation involves proposals, counterproposals and compromise to settle employment demands. Pressure techniques include strike, lockout, go-slow, work-to-rule and gherao, but their legal effects differ. A collective refusal to work is distinct from reduced output while remaining on duty."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id22",
+              "ir62"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Lawful collective action is subject to statutory notice and prohibition periods; coercion or violence is not protected merely because connected with a dispute."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "br",
+              "bharat"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Negotiators should use conciliation or recognised bargaining machinery rather than assume every pressure technique is legitimate."
+          }
+        ],
+        "wordCount": 158,
+        "source": "Generated revision question",
+        "topicIds": [
+          "negotiation"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Negotiation and pressure techniques.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Negotiation involves proposals, counterproposals and compromise to settle employment demands. Pressure techniques include strike, lockout, go-slow, work-to-rule and gherao, but their legal effects differ. A collective refusal to work is distinct from reduced output while remaining on duty."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id22",
+              "ir62"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Lawful collective action is subject to statutory notice and prohibition periods; coercion or violence is not protected merely because connected with a dispute."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "br",
+              "bharat",
+              "syndicate"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Negotiators should use conciliation or recognised bargaining machinery rather than assume every pressure technique is legitimate."
+          }
+        ],
+        "wordCount": 236,
+        "source": "Generated revision question",
+        "topicIds": [
+          "negotiation"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "industry": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Definition of industry.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Under the historical Industrial Disputes Act, Bangalore Water Supply formulated the triple test: systematic activity, cooperation between employer and employee, and production or distribution of goods or services satisfying human wants. Profit motive or capital investment was not decisive; strictly sovereign functions were excluded."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "idj",
+              "ir2"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Apply the dominant-nature test to integrated activities and examine exclusions. The Code has its own definition and express exclusions, including specified charitable, social or philanthropic institutions and sovereign functions."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "bangalore"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The historical judgment remains essential for the syllabus but must not be substituted for the current text."
+          }
+        ],
+        "wordCount": 152,
+        "source": "Generated revision question",
+        "topicIds": [
+          "industry"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Definition of industry.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Under the historical Industrial Disputes Act, Bangalore Water Supply formulated the triple test: systematic activity, cooperation between employer and employee, and production or distribution of goods or services satisfying human wants. Profit motive or capital investment was not decisive; strictly sovereign functions were excluded."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "idj",
+              "ir2"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Apply the dominant-nature test to integrated activities and examine exclusions. The Code has its own definition and express exclusions, including specified charitable, social or philanthropic institutions and sovereign functions."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "bangalore"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The historical judgment remains essential for the syllabus but must not be substituted for the current text."
+          }
+        ],
+        "wordCount": 175,
+        "source": "Generated revision question",
+        "topicIds": [
+          "industry"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "dispute": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Industrial dispute and individual dispute.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "An industrial dispute concerns employment, non-employment, terms of employment or conditions of labour between the parties specified in the statute. The historical Section 2A deemed specified individual termination disputes to be industrial disputes even without union espousal."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "idk",
+              "ir2"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Distinguish a personal grievance from a dispute with the necessary statutory employment nexus. Identify the parties, worker status and subject matter, then choose the appropriate conciliation or adjudication mechanism."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "dimakuchi",
+              "bombay"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Current Code definitions and procedures should be checked separately."
+          }
+        ],
+        "wordCount": 166,
+        "source": "Generated revision question",
+        "topicIds": [
+          "dispute"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Industrial dispute and individual dispute.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "An industrial dispute concerns employment, non-employment, terms of employment or conditions of labour between the parties specified in the statute. The historical Section 2A deemed specified individual termination disputes to be industrial disputes even without union espousal."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "idk",
+              "ir2"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Distinguish a personal grievance from a dispute with the necessary statutory employment nexus. Identify the parties, worker status and subject matter, then choose the appropriate conciliation or adjudication mechanism."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "dimakuchi",
+              "bombay"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Current Code definitions and procedures should be checked separately."
+          }
+        ],
+        "wordCount": 203,
+        "source": "Generated revision question",
+        "topicIds": [
+          "dispute"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "workman": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Workman and worker.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Workman status under the historical Act depends on actual duties, such as manual, skilled, technical, operational, clerical or qualifying supervisory work, rather than job title. Persons employed mainly in managerial or administrative capacity and supervisory employees within specified exclusions are not covered."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "ids",
+              "ir2"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Examine the dominant nature of work, authority over others and applicable statutory wage limits. Distinguish employee in a broad sense from the statutory workman or worker."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "hr",
+              "burmah"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The Code uses a distinct worker definition and excludes specified classes; use the version applicable to the dispute."
+          }
+        ],
+        "wordCount": 167,
+        "source": "Generated revision question",
+        "topicIds": [
+          "workman"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Workman and worker.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Workman status under the historical Act depends on actual duties, such as manual, skilled, technical, operational, clerical or qualifying supervisory work, rather than job title. Persons employed mainly in managerial or administrative capacity and supervisory employees within specified exclusions are not covered."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "ids",
+              "ir2"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Examine the dominant nature of work, authority over others and applicable statutory wage limits. Distinguish employee in a broad sense from the statutory workman or worker."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "hr",
+              "burmah",
+              "sk"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The Code uses a distinct worker definition and excludes specified classes; use the version applicable to the dispute."
+          }
+        ],
+        "wordCount": 241,
+        "source": "Generated revision question",
+        "topicIds": [
+          "workman"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "strike": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Strike: kinds, restrictions and wages.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A strike involves cessation of work by a body of workers acting in combination or a concerted refusal to continue work or accept employment. Forms include general, token, sit-down and other collective stoppages; legality depends on notice, pending proceedings and other statutory restrictions."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "iddefs",
+              "id22",
+              "ir62"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The historical Act had special restrictions in public utility services and general prohibitions; the Code extends notice requirements to industrial establishments under Section 62. Legality and justification are distinct; wages for strike periods are not automatic."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "syndicate",
+              "crompton"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The right to form a union is not an unrestricted fundamental right to strike."
+          }
+        ],
+        "wordCount": 181,
+        "source": "Generated revision question",
+        "topicIds": [
+          "strike"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Strike: kinds, restrictions and wages.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A strike involves cessation of work by a body of workers acting in combination or a concerted refusal to continue work or accept employment. Forms include general, token, sit-down and other collective stoppages; legality depends on notice, pending proceedings and other statutory restrictions."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "iddefs",
+              "id22",
+              "ir62"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The historical Act had special restrictions in public utility services and general prohibitions; the Code extends notice requirements to industrial establishments under Section 62. Legality and justification are distinct; wages for strike periods are not automatic."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "syndicate",
+              "crompton",
+              "tk",
+              "br"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The right to form a union is not an unrestricted fundamental right to strike."
+          }
+        ],
+        "wordCount": 305,
+        "source": "Generated revision question",
+        "topicIds": [
+          "strike"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "lockout": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Lockout versus strike and lay-off.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A lockout is temporary closing of a place of employment, suspension of work or refusal by an employer to continue employing workers. It is the employer's industrial pressure mechanism and differs from a permanent closure or lay-off caused by inability to provide work."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "iddefs",
+              "id22",
+              "ir62"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Apply notice and prohibited-period rules, then consider whether the action is justified. A lockout is not automatically lawful merely because workers have struck."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kairbetta",
+              "syndicate"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The applicable statute and facts determine wage consequences and remedies."
+          }
+        ],
+        "wordCount": 166,
+        "source": "Generated revision question",
+        "topicIds": [
+          "lockout"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Lockout versus strike and lay-off.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A lockout is temporary closing of a place of employment, suspension of work or refusal by an employer to continue employing workers. It is the employer's industrial pressure mechanism and differs from a permanent closure or lay-off caused by inability to provide work."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "iddefs",
+              "id22",
+              "ir62"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Apply notice and prohibited-period rules, then consider whether the action is justified. A lockout is not automatically lawful merely because workers have struck."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kairbetta",
+              "syndicate"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The applicable statute and facts determine wage consequences and remedies."
+          }
+        ],
+        "wordCount": 201,
+        "source": "Generated revision question",
+        "topicIds": [
+          "lockout"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "goslow": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Go-slow, work-to-rule and gherao.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Go-slow means deliberate reduction of normal output without stopping work. Work-to-rule means strict adherence to rules, which may reduce output; gherao is a form of collective pressure and may become unlawful if it involves restraint or coercion."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "iddefs",
+              "id11a"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Go-slow is not necessarily a strike under the statutory definition, but deliberate underperformance can be serious misconduct. Prove the conduct, identify the applicable standing order and provide a fair domestic enquiry before imposing punishment."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "bharat"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish legitimate inability to achieve targets from deliberate misconduct."
+          }
+        ],
+        "wordCount": 138,
+        "source": "Generated revision question",
+        "topicIds": [
+          "goslow"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Go-slow, work-to-rule and gherao.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Go-slow means deliberate reduction of normal output without stopping work. Work-to-rule means strict adherence to rules, which may reduce output; gherao is a form of collective pressure and may become unlawful if it involves restraint or coercion."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "iddefs",
+              "id11a"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Go-slow is not necessarily a strike under the statutory definition, but deliberate underperformance can be serious misconduct. Prove the conduct, identify the applicable standing order and provide a fair domestic enquiry before imposing punishment."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "bharat"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish legitimate inability to achieve targets from deliberate misconduct."
+          }
+        ],
+        "wordCount": 155,
+        "source": "Generated revision question",
+        "topicIds": [
+          "goslow"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "layoff": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Lay-off and compensation.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Lay-off is the employer's failure, refusal or inability to provide employment to a worker on the muster rolls who has not been retrenched, for statutory reasons such as shortage of power, raw materials, accumulation of stocks or breakdown. The employment relationship continues."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "iddefs",
+              "id25c",
+              "ir67"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Eligible workers may receive compensation, generally half of basic wages and dearness allowance for qualifying lay-off days, subject to conditions and exceptions. Alternative employment and attendance requirements matter; special permission rules may apply to covered establishments."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kairbetta"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish lay-off from permanent termination and lockout."
+          }
+        ],
+        "wordCount": 144,
+        "source": "Generated revision question",
+        "topicIds": [
+          "layoff"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Lay-off and compensation.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Lay-off is the employer's failure, refusal or inability to provide employment to a worker on the muster rolls who has not been retrenched, for statutory reasons such as shortage of power, raw materials, accumulation of stocks or breakdown. The employment relationship continues."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "iddefs",
+              "id25c",
+              "ir67"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Eligible workers may receive compensation, generally half of basic wages and dearness allowance for qualifying lay-off days, subject to conditions and exceptions. Alternative employment and attendance requirements matter; special permission rules may apply to covered establishments."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kairbetta"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish lay-off from permanent termination and lockout."
+          }
+        ],
+        "wordCount": 164,
+        "source": "Generated revision question",
+        "topicIds": [
+          "layoff"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "retrenchment": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Retrenchment: meaning and conditions.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Retrenchment is termination by an employer for any reason whatsoever other than disciplinary punishment, subject to specified exclusions including voluntary retirement, qualifying superannuation, specified contractual termination and continued ill-health. Under historical Section 25F, an eligible worker with requisite continuous service is entitled to notice or wages in lieu and prescribed compensation."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "iddefs",
+              "id25f",
+              "id25g"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The compensation rule is generally fifteen days' average pay for each completed year or part exceeding six months. Last-come-first-go and preference on re-employment are governed by statutory rules."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "sundara",
+              "punjab"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Apply the current Code provisions and special permission regime where appropriate; not every termination is retrenchment."
+          }
+        ],
+        "wordCount": 193,
+        "source": "Generated revision question",
+        "topicIds": [
+          "retrenchment"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Retrenchment: meaning and conditions.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Retrenchment is termination by an employer for any reason whatsoever other than disciplinary punishment, subject to specified exclusions including voluntary retirement, qualifying superannuation, specified contractual termination and continued ill-health. Under historical Section 25F, an eligible worker with requisite continuous service is entitled to notice or wages in lieu and prescribed compensation."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "iddefs",
+              "id25f",
+              "id25g",
+              "ir70"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The compensation rule is generally fifteen days' average pay for each completed year or part exceeding six months. Last-come-first-go and preference on re-employment are governed by statutory rules."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "sundara",
+              "punjab",
+              "pramod"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Apply the current Code provisions and special permission regime where appropriate; not every termination is retrenchment."
+          }
+        ],
+        "wordCount": 273,
+        "source": "Generated revision question",
+        "topicIds": [
+          "retrenchment"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "closure": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Closure and special permission.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Closure is permanent closing down of a place of employment or part thereof, unlike a temporary lockout. The statute provides notice and compensation to qualifying workers; special provisions require prior permission for covered establishments."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id25fff",
+              "id25k",
+              "ir75"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The right to close a business is subject to valid legislative restrictions protecting workers. Distinguish genuine closure from a sham lockout and examine whether the special statutory threshold, permission, exceptions and compensation requirements apply."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "excel",
+              "orissa"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Use the relevant historical or Code regime."
+          }
+        ],
+        "wordCount": 161,
+        "source": "Generated revision question",
+        "topicIds": [
+          "closure"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Closure and special permission.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Closure is permanent closing down of a place of employment or part thereof, unlike a temporary lockout. The statute provides notice and compensation to qualifying workers; special provisions require prior permission for covered establishments."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id25fff",
+              "id25k",
+              "ir75",
+              "ir77"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The right to close a business is subject to valid legislative restrictions protecting workers. Distinguish genuine closure from a sham lockout and examine whether the special statutory threshold, permission, exceptions and compensation requirements apply."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "excel",
+              "orissa",
+              "pipraich"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Use the relevant historical or Code regime."
+          }
+        ],
+        "wordCount": 249,
+        "source": "Generated revision question",
+        "topicIds": [
+          "closure"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "machinery": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Dispute settlement machinery.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Industrial dispute settlement seeks resolution through bipartite consultation, conciliation and adjudication. Under the historical Act, works committees promoted amity; conciliation officers and boards facilitated settlement; labour courts, industrial tribunals and national tribunals adjudicated specified disputes."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id3",
+              "ir4",
+              "ir43"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The Code restructures the forums, including industrial tribunals and national industrial tribunals, and provides conciliation machinery. Conciliation does not ordinarily impose a decision, whereas adjudication produces an award."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ram",
+              "grindlays"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Identify subject matter, jurisdiction, referral or application procedure and binding effect."
+          }
+        ],
+        "wordCount": 157,
+        "source": "Generated revision question",
+        "topicIds": [
+          "machinery"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Dispute settlement machinery.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Industrial dispute settlement seeks resolution through bipartite consultation, conciliation and adjudication. Under the historical Act, works committees promoted amity; conciliation officers and boards facilitated settlement; labour courts, industrial tribunals and national tribunals adjudicated specified disputes."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id3",
+              "ir4",
+              "ir43"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The Code restructures the forums, including industrial tribunals and national industrial tribunals, and provides conciliation machinery. Conciliation does not ordinarily impose a decision, whereas adjudication produces an award."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ram",
+              "grindlays"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Identify subject matter, jurisdiction, referral or application procedure and binding effect."
+          }
+        ],
+        "wordCount": 196,
+        "source": "Generated revision question",
+        "topicIds": [
+          "machinery"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "reference": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Reference and voluntary arbitration.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Under the historical Act the appropriate government could refer an existing or apprehended industrial dispute to the proper forum, but should not adjudicate disputed merits when deciding reference. Section 10A permitted voluntary arbitration by written agreement subject to statutory requirements."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id3",
+              "id10a",
+              "ir42"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The Code provides its own routes for adjudication after conciliation and voluntary arbitration. Distinguish consensual reference from compulsory adjudication."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ram",
+              "rohtas"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The forum cannot ordinarily travel beyond the reference or jurisdiction conferred by statute."
+          }
+        ],
+        "wordCount": 155,
+        "source": "Generated revision question",
+        "topicIds": [
+          "reference"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Reference and voluntary arbitration.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Under the historical Act the appropriate government could refer an existing or apprehended industrial dispute to the proper forum, but should not adjudicate disputed merits when deciding reference. Section 10A permitted voluntary arbitration by written agreement subject to statutory requirements."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id3",
+              "id10a",
+              "ir42",
+              "ir43"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The Code provides its own routes for adjudication after conciliation and voluntary arbitration. Distinguish consensual reference from compulsory adjudication."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ram",
+              "rohtas"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The forum cannot ordinarily travel beyond the reference or jurisdiction conferred by statute."
+          }
+        ],
+        "wordCount": 195,
+        "source": "Generated revision question",
+        "topicIds": [
+          "reference"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "award": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Awards and settlements: binding effect.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "An award is an adjudicatory determination; a settlement is an agreement reached in the statutory manner. Under historical Section 18, a private settlement generally binds the parties, while a conciliation settlement or enforceable award may bind a wider statutory class."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id18",
+              "ir57"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Publication, enforceability, duration and termination follow statutory rules. Judicial review concerns jurisdiction, legality and fairness rather than routine reconsideration of merits."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "herbert",
+              "barauni"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish statutory settlements from informal understandings and apply the Code's corresponding regime where applicable."
+          }
+        ],
+        "wordCount": 155,
+        "source": "Generated revision question",
+        "topicIds": [
+          "award"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Awards and settlements: binding effect.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "An award is an adjudicatory determination; a settlement is an agreement reached in the statutory manner. Under historical Section 18, a private settlement generally binds the parties, while a conciliation settlement or enforceable award may bind a wider statutory class."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id18",
+              "ir57"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Publication, enforceability, duration and termination follow statutory rules. Judicial review concerns jurisdiction, legality and fairness rather than routine reconsideration of merits."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "herbert",
+              "barauni",
+              "grindlays"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish statutory settlements from informal understandings and apply the Code's corresponding regime where applicable."
+          }
+        ],
+        "wordCount": 236,
+        "source": "Generated revision question",
+        "topicIds": [
+          "award"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "standing": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Standing orders and certification.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Standing orders are formally prescribed service conditions covering matters such as classification, attendance, shifts, leave, misconduct and termination. The historical Act required draft orders, certification, opportunity for objections, appeal and prescribed modification; model orders operated in specified circumstances."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "so3",
+              "so6",
+              "so13a"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The Code establishes a separate standing-orders regime, generally for establishments meeting its statutory threshold. Certified orders constrain arbitrary management action and cannot simply be displaced by inconsistent individual terms."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "western",
+              "buckingham"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Check the applicable model orders and rules, and distinguish interpretation from modification."
+          }
+        ],
+        "wordCount": 161,
+        "source": "Generated revision question",
+        "topicIds": [
+          "standing"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Standing orders and certification.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Standing orders are formally prescribed service conditions covering matters such as classification, attendance, shifts, leave, misconduct and termination. The historical Act required draft orders, certification, opportunity for objections, appeal and prescribed modification; model orders operated in specified circumstances."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "so3",
+              "so6",
+              "so13a",
+              "ir28"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The Code establishes a separate standing-orders regime, generally for establishments meeting its statutory threshold. Certified orders constrain arbitrary management action and cannot simply be displaced by inconsistent individual terms."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "western",
+              "buckingham",
+              "glaxo"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Check the applicable model orders and rules, and distinguish interpretation from modification."
+          }
+        ],
+        "wordCount": 249,
+        "source": "Generated revision question",
+        "topicIds": [
+          "standing"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "misconduct": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Misconduct and disciplinary action.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Industrial misconduct is conduct violating applicable standing orders or service rules, such as proved dishonesty, deliberate disobedience or serious unauthorised absence. Discipline aims at orderly production, not arbitrary punishment. A charge should identify the rule allegedly breached and the material facts."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "so3",
+              "id11a"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Provide a fair opportunity to respond and base findings on evidence. Punishment must be lawful and appropriate to the gravity and circumstances of the offence."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "glaxo",
+              "bharat"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish allegation from proof and misconduct from ordinary retrenchment; adjudicators may have statutory power to review dismissal."
+          }
+        ],
+        "wordCount": 166,
+        "source": "Generated revision question",
+        "topicIds": [
+          "misconduct"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Misconduct and disciplinary action.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Industrial misconduct is conduct violating applicable standing orders or service rules, such as proved dishonesty, deliberate disobedience or serious unauthorised absence. Discipline aims at orderly production, not arbitrary punishment. A charge should identify the rule allegedly breached and the material facts."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "so3",
+              "id11a"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Provide a fair opportunity to respond and base findings on evidence. Punishment must be lawful and appropriate to the gravity and circumstances of the offence."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "glaxo",
+              "bharat",
+              "dk"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish allegation from proof and misconduct from ordinary retrenchment; adjudicators may have statutory power to review dismissal."
+          }
+        ],
+        "wordCount": 242,
+        "source": "Generated revision question",
+        "topicIds": [
+          "misconduct"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "enquiry": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Domestic enquiry and natural justice.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A domestic enquiry is the employer's internal fact-finding procedure before disciplinary punishment. It ordinarily requires a clear charge-sheet, reasonable notice, access to relevant material, opportunity to present evidence and challenge adverse evidence, an impartial inquiry officer and findings based on evidence."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id11a",
+              "so3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A worker must receive the procedural protections applicable under the standing orders and law. Denial of hearing or bias may vitiate the enquiry; relief and the employer's ability to justify misconduct before the tribunal depend on the governing statute and prejudice."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "sur",
+              "dk"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Record reasons and consider proportional punishment."
+          }
+        ],
+        "wordCount": 167,
+        "source": "Generated revision question",
+        "topicIds": [
+          "enquiry"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Domestic enquiry and natural justice.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A domestic enquiry is the employer's internal fact-finding procedure before disciplinary punishment. It ordinarily requires a clear charge-sheet, reasonable notice, access to relevant material, opportunity to present evidence and challenge adverse evidence, an impartial inquiry officer and findings based on evidence."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id11a",
+              "so3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A worker must receive the procedural protections applicable under the standing orders and law. Denial of hearing or bias may vitiate the enquiry; relief and the employer's ability to justify misconduct before the tribunal depend on the governing statute and prejudice."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "sur",
+              "dk",
+              "firestone",
+              "cooper"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Record reasons and consider proportional punishment."
+          }
+        ],
+        "wordCount": 293,
+        "source": "Generated revision question",
+        "topicIds": [
+          "enquiry"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "tribunal-powers": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Review of dismissal and punishment.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Historical Section 11A empowered labour courts and tribunals adjudicating discharge or dismissal to set aside unjustified punishment, order reinstatement or grant other relief including lesser punishment. Firestone explains the distinction between a valid enquiry and a defective or absent enquiry."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id11a",
+              "ir43"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A defective domestic enquiry does not automatically establish innocence; the employer may seek to prove misconduct in adjudication subject to procedural rules. The tribunal should assess evidence, fairness and appropriate relief."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "firestone",
+              "cooper"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish its statutory powers from limited judicial review in writ proceedings."
+          }
+        ],
+        "wordCount": 161,
+        "source": "Generated revision question",
+        "topicIds": [
+          "tribunal-powers"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Review of dismissal and punishment.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Historical Section 11A empowered labour courts and tribunals adjudicating discharge or dismissal to set aside unjustified punishment, order reinstatement or grant other relief including lesser punishment. Firestone explains the distinction between a valid enquiry and a defective or absent enquiry."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id11a",
+              "ir43"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A defective domestic enquiry does not automatically establish innocence; the employer may seek to prove misconduct in adjudication subject to procedural rules. The tribunal should assess evidence, fairness and appropriate relief."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "firestone",
+              "cooper",
+              "sur"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish its statutory powers from limited judicial review in writ proceedings."
+          }
+        ],
+        "wordCount": 244,
+        "source": "Generated revision question",
+        "topicIds": [
+          "tribunal-powers"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "protected": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Protected workmen and pending proceedings.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "During pending industrial proceedings, special statutory controls prevent victimisation or alteration of conditions connected to the dispute. Under historical Section 33, prior permission may be required for specified connected matters or protected workmen, while specified unrelated dismissal may require wages and an approval application."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id33"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A protected workman is a recognised category of union office-bearer under the applicable rules, not every worker. Distinguish permission before action from approval after action and consider the consequence of non-compliance."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "jaipur"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Apply the Code's corresponding provisions and current procedural rules."
+          }
+        ],
+        "wordCount": 132,
+        "source": "Generated revision question",
+        "topicIds": [
+          "protected"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Protected workmen and pending proceedings.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "During pending industrial proceedings, special statutory controls prevent victimisation or alteration of conditions connected to the dispute. Under historical Section 33, prior permission may be required for specified connected matters or protected workmen, while specified unrelated dismissal may require wages and an approval application."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id33"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A protected workman is a recognised category of union office-bearer under the applicable rules, not every worker. Distinguish permission before action from approval after action and consider the consequence of non-compliance."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "jaipur"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Apply the Code's corresponding provisions and current procedural rules."
+          }
+        ],
+        "wordCount": 150,
+        "source": "Generated revision question",
+        "topicIds": [
+          "protected"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "unfair": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Unfair labour practices.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Unfair labour practices include prohibited forms of interference with union activity, victimisation, discriminatory dismissal and other specified practices by employers or workers' organisations. Their identification depends on statutory schedules and the evidence of conduct."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id25t",
+              "ir84"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A lawful managerial decision is not automatically unfair because a worker is a union member. Examine motive, comparator treatment, timing, the applicable listed practice and procedural fairness."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "allindia",
+              "jaipur"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Historical Sections 25T and 25U prohibited and penalised such practices; current Code provisions must be distinguished."
+          }
+        ],
+        "wordCount": 159,
+        "source": "Generated revision question",
+        "topicIds": [
+          "unfair"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Unfair labour practices.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Unfair labour practices include prohibited forms of interference with union activity, victimisation, discriminatory dismissal and other specified practices by employers or workers' organisations. Their identification depends on statutory schedules and the evidence of conduct."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "id25t",
+              "ir84"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A lawful managerial decision is not automatically unfair because a worker is a union member. Examine motive, comparator treatment, timing, the applicable listed practice and procedural fairness."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "allindia",
+              "jaipur"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Historical Sections 25T and 25U prohibited and penalised such practices; current Code provisions must be distinguished."
+          }
+        ],
+        "wordCount": 199,
+        "source": "Generated revision question",
+        "topicIds": [
+          "unfair"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "welfare": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Labour welfare: laissez-faire to welfare State.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Industrialisation created unequal bargaining power, long hours and unsafe or exploitative conditions. Labour law moved from laissez-faire and freedom of contract towards protective statutory standards, collective organisation, social security and adjudication. Employment became subject to mandatory legal status as well as contract."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a23",
+              "a39"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Articles 23, 24, 39, 41, 42, 43 and 43A express constitutional protection or policy relevant to workers. Social welfare legislation seeks a balance between industrial productivity, dignity and fair conditions."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "pudr",
+              "bandhua"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Fundamental rights and enforceable statutes must be distinguished from non-justiciable Directive Principles."
+          }
+        ],
+        "wordCount": 170,
+        "source": "Generated revision question",
+        "topicIds": [
+          "welfare"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Labour welfare: laissez-faire to welfare State.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Industrialisation created unequal bargaining power, long hours and unsafe or exploitative conditions. Labour law moved from laissez-faire and freedom of contract towards protective statutory standards, collective organisation, social security and adjudication. Employment became subject to mandatory legal status as well as contract."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a23",
+              "a39"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Articles 23, 24, 39, 41, 42, 43 and 43A express constitutional protection or policy relevant to workers. Social welfare legislation seeks a balance between industrial productivity, dignity and fair conditions."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "pudr",
+              "bandhua",
+              "sanjit"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Fundamental rights and enforceable statutes must be distinguished from non-justiciable Directive Principles."
+          }
+        ],
+        "wordCount": 251,
+        "source": "Generated revision question",
+        "topicIds": [
+          "welfare"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "ilo": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on International Labour Standards and ILO.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "The International Labour Organization is a tripartite institution involving governments, employers and workers. It adopts conventions and recommendations on labour standards, including freedom of association, forced labour, discrimination and working conditions. Conventions bind ratifying states internationally subject to their terms; recommendations provide guidance."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a39"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Domestic implementation depends on ratification, legislation and applicable constitutional principles. International labour standards support minimum protection and social dialogue but do not automatically override domestic statutory text."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish a convention from a recommendation and international obligation from domestic enforcement."
+          }
+        ],
+        "wordCount": 101,
+        "source": "Generated revision question",
+        "topicIds": [
+          "ilo"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain International Labour Standards and ILO.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "The International Labour Organization is a tripartite institution involving governments, employers and workers. It adopts conventions and recommendations on labour standards, including freedom of association, forced labour, discrimination and working conditions. Conventions bind ratifying states internationally subject to their terms; recommendations provide guidance."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a39"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Domestic implementation depends on ratification, legislation and applicable constitutional principles. International labour standards support minimum protection and social dialogue but do not automatically override domestic statutory text."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish a convention from a recommendation and international obligation from domestic enforcement."
+          }
+        ],
+        "wordCount": 102,
+        "source": "Generated revision question",
+        "topicIds": [
+          "ilo"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "unorganised": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Unorganised and vulnerable labour.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Unorganised workers often lack stable employment, collective bargaining, formal records and access to social protection. Their vulnerability arises from fragmented work arrangements, low wages and limited enforcement capacity."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a23",
+              "a39"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Constitutional protections against forced labour and exploitative conditions apply according to their terms; social-security and wage legislation provide separate statutory mechanisms. Identification, registration, portability and accessible enforcement are important."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "pudr",
+              "bandhua"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Do not assume every informal worker is a statutory worker under the industrial relations regime."
+          }
+        ],
+        "wordCount": 158,
+        "source": "Generated revision question",
+        "topicIds": [
+          "unorganised"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Unorganised and vulnerable labour.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Unorganised workers often lack stable employment, collective bargaining, formal records and access to social protection. Their vulnerability arises from fragmented work arrangements, low wages and limited enforcement capacity."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a23",
+              "a39"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Constitutional protections against forced labour and exploitative conditions apply according to their terms; social-security and wage legislation provide separate statutory mechanisms. Identification, registration, portability and accessible enforcement are important."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "pudr",
+              "bandhua"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Do not assume every informal worker is a statutory worker under the industrial relations regime."
+          }
+        ],
+        "wordCount": 194,
+        "source": "Generated revision question",
+        "topicIds": [
+          "unorganised"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "code": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Industrial Relations Code 2020 and transition.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "The Industrial Relations Code 2020 consolidates trade union, standing order and industrial dispute law. Its principal features include registration, negotiating union or council, standing orders, dispute settlement machinery, regulation of strikes and lockouts, and rules on lay-off, retrenchment and closure."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "ir2",
+              "ir6",
+              "ir14"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The three legacy Acts remain examinable because the AU syllabus expressly names them, but were repealed subject to savings after the Code commenced. Identify the date and applicable transitional provisions before giving a legal answer."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Do not merge historical notice requirements, thresholds or forums with Code requirements."
+          }
+        ],
+        "wordCount": 114,
+        "source": "Generated revision question",
+        "topicIds": [
+          "code"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Industrial Relations Code 2020 and transition.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "The Industrial Relations Code 2020 consolidates trade union, standing order and industrial dispute law. Its principal features include registration, negotiating union or council, standing orders, dispute settlement machinery, regulation of strikes and lockouts, and rules on lay-off, retrenchment and closure."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "ir2",
+              "ir6",
+              "ir14",
+              "ir28",
+              "ir62",
+              "ir70",
+              "ir77",
+              "ir83"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The three legacy Acts remain examinable because the AU syllabus expressly names them, but were repealed subject to savings after the Code commenced. Identify the date and applicable transitional provisions before giving a legal answer."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Do not merge historical notice requirements, thresholds or forums with Code requirements."
+          }
+        ],
+        "wordCount": 136,
+        "source": "Generated revision question",
+        "topicIds": [
+          "code"
+        ],
+        "kind": "compact model answer"
+      }
+    }
+  },
+  "questions": [
+    {
+      "part": "B",
+      "prompt": "What is Collective Bargaining? What are its advantages?",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Collective bargaining is a process in which employers and representatives of workers negotiate wages, hours, service conditions and dispute settlement. It involves identification of demands, exchange of proposals, negotiation, agreement and implementation at plant, industry or national level."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "id18",
+            "ir14"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Advantages include industrial peace, fairer bargaining power and predictable conditions; weaknesses include rivalry, delays and unequal representation. Success requires genuine representative organisations, good faith, information, enforceable settlements and mutual trust."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "herbert",
+            "barauni",
+            "br"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "A settlement's binding effect depends on whether reached privately or in statutory conciliation."
+        }
+      ],
+      "wordCount": 238,
+      "source": "Assignment I",
+      "topicIds": [
+        "bargaining"
+      ],
+      "kind": "compact model answer",
+      "id": "q01",
+      "topic": "bargaining"
+    },
+    {
+      "part": "B",
+      "prompt": "Explain the provisions relating to strike under the Industrial Disputes Act.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "A strike involves cessation of work by a body of workers acting in combination or a concerted refusal to continue work or accept employment. Forms include general, token, sit-down and other collective stoppages; legality depends on notice, pending proceedings and other statutory restrictions."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "iddefs",
+            "id22",
+            "ir62"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "The historical Act had special restrictions in public utility services and general prohibitions; the Code extends notice requirements to industrial establishments under Section 62. Legality and justification are distinct; wages for strike periods are not automatic."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "syndicate",
+            "crompton",
+            "tk",
+            "br"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The right to form a union is not an unrestricted fundamental right to strike."
+        }
+      ],
+      "wordCount": 305,
+      "source": "Assignment I",
+      "topicIds": [
+        "strike"
+      ],
+      "kind": "compact model answer",
+      "id": "q02",
+      "topic": "strike"
+    },
+    {
+      "part": "A",
+      "prompt": "Industrial Dispute",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "An industrial dispute concerns employment, non-employment, terms of employment or conditions of labour between the parties specified in the statute. The historical Section 2A deemed specified individual termination disputes to be industrial disputes even without union espousal."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "idk",
+            "ir2"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Distinguish a personal grievance from a dispute with the necessary statutory employment nexus. Identify the parties, worker status and subject matter, then choose the appropriate conciliation or adjudication mechanism."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "dimakuchi",
+            "bombay"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Current Code definitions and procedures should be checked separately."
+        }
+      ],
+      "wordCount": 166,
+      "source": "Assignment I",
+      "topicIds": [
+        "dispute"
+      ],
+      "kind": "compact model answer",
+      "id": "q03",
+      "topic": "dispute"
+    },
+    {
+      "part": "A",
+      "prompt": "Collective Bargaining",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Collective bargaining is a process in which employers and representatives of workers negotiate wages, hours, service conditions and dispute settlement. It involves identification of demands, exchange of proposals, negotiation, agreement and implementation at plant, industry or national level."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "id18",
+            "ir14"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Advantages include industrial peace, fairer bargaining power and predictable conditions; weaknesses include rivalry, delays and unequal representation. Success requires genuine representative organisations, good faith, information, enforceable settlements and mutual trust."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "herbert",
+            "barauni"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "A settlement's binding effect depends on whether reached privately or in statutory conciliation."
+        }
+      ],
+      "wordCount": 161,
+      "source": "Assignment I",
+      "topicIds": [
+        "bargaining"
+      ],
+      "kind": "compact model answer",
+      "id": "q04",
+      "topic": "bargaining"
+    },
+    {
+      "part": "A",
+      "prompt": "Lay Off",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Lay-off is the employer's failure, refusal or inability to provide employment to a worker on the muster rolls who has not been retrenched, for statutory reasons such as shortage of power, raw materials, accumulation of stocks or breakdown. The employment relationship continues."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "iddefs",
+            "id25c",
+            "ir67"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Eligible workers may receive compensation, generally half of basic wages and dearness allowance for qualifying lay-off days, subject to conditions and exceptions. Alternative employment and attendance requirements matter; special permission rules may apply to covered establishments."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "kairbetta"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish lay-off from permanent termination and lockout."
+        }
+      ],
+      "wordCount": 144,
+      "source": "Assignment I",
+      "topicIds": [
+        "layoff"
+      ],
+      "kind": "compact model answer",
+      "id": "q05",
+      "topic": "layoff"
+    },
+    {
+      "part": "A",
+      "prompt": "Unorganized Labor",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Unorganised workers often lack stable employment, collective bargaining, formal records and access to social protection. Their vulnerability arises from fragmented work arrangements, low wages and limited enforcement capacity."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "a23",
+            "a39"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Constitutional protections against forced labour and exploitative conditions apply according to their terms; social-security and wage legislation provide separate statutory mechanisms. Identification, registration, portability and accessible enforcement are important."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "pudr",
+            "bandhua"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Do not assume every informal worker is a statutory worker under the industrial relations regime."
+        }
+      ],
+      "wordCount": 158,
+      "source": "Assignment I",
+      "topicIds": [
+        "unorganised"
+      ],
+      "kind": "compact model answer",
+      "id": "q06",
+      "topic": "unorganised"
+    },
+    {
+      "part": "B",
+      "prompt": "Explain the Legal Control and Protection of Trade Union.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "A registered union can hold property, contract and sue or be sued in its registered name. Its general funds may be used for prescribed union purposes; political funds are separately regulated. Members enjoy limited protection against criminal conspiracy and civil suits in contemplation or furtherance of a trade dispute."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "tu13",
+            "tu15",
+            "tu17",
+            "tu21",
+            "ir15",
+            "tu4",
+            "ir6",
+            "tu24"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Immunity is not permission to commit violence or an independent criminal offence; tortious conduct outside statutory protection may attract liability. The union must maintain rules, accounts, records and returns."
+        },
+        {
+          "heading": "Trade union registration",
+          "text": "Registration gives a union statutory recognition as a registered legal body. Under the historical Act, an application required at least seven applicants and the prescribed minimum membership of 10% or 100 workers, whichever is less, subject to a minimum of seven; rules, office particulars and prescribed information accompanied it. The Registrar scrutinised compliance, issued a certificate and could cancel registration on statutory grounds."
+        },
+        {
+          "heading": "Amalgamation and dissolution",
+          "text": "Amalgamation combines two or more registered trade unions; dissolution ends a union's existence. Under the historical Act amalgamation required the prescribed vote, written notice and registration; dissolution required notice to the Registrar signed by the prescribed officers or members and compliance with the union's rules."
+        },
+        {
+          "heading": "Recognition and multiplicity of unions",
+          "text": "Registration establishes legal status, whereas recognition identifies the representative union for negotiations. Multiple unions may cause rivalry and weaken bargaining; closed-shop and union-shop arrangements raise questions of representation and individual freedom. A negotiating agent should represent workers and have procedures for resolving disagreements."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "rohtas",
+            "allindia",
+            "rangaswami",
+            "balmer"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Explain the rights under the historical Act and identify the corresponding Code framework separately."
+        }
+      ],
+      "wordCount": 503,
+      "source": "Assignment II",
+      "topicIds": [
+        "rights",
+        "registration",
+        "amalgamation",
+        "recognition"
+      ],
+      "kind": "compact model answer",
+      "id": "q07",
+      "topic": "rights"
+    },
+    {
+      "part": "B",
+      "prompt": "Explain the salient features of Industrial Disputes Act.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Industrial dispute settlement seeks resolution through bipartite consultation, conciliation and adjudication. Under the historical Act, works committees promoted amity; conciliation officers and boards facilitated settlement; labour courts, industrial tribunals and national tribunals adjudicated specified disputes."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "id3",
+            "ir4",
+            "ir43",
+            "idk",
+            "ir2",
+            "iddefs",
+            "id22",
+            "ir62"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "The Code restructures the forums, including industrial tribunals and national industrial tribunals, and provides conciliation machinery. Conciliation does not ordinarily impose a decision, whereas adjudication produces an award."
+        },
+        {
+          "heading": "Industrial dispute and individual dispute",
+          "text": "An industrial dispute concerns employment, non-employment, terms of employment or conditions of labour between the parties specified in the statute. The historical Section 2A deemed specified individual termination disputes to be industrial disputes even without union espousal."
+        },
+        {
+          "heading": "Strike: kinds, restrictions and wages",
+          "text": "A strike involves cessation of work by a body of workers acting in combination or a concerted refusal to continue work or accept employment. Forms include general, token, sit-down and other collective stoppages; legality depends on notice, pending proceedings and other statutory restrictions."
+        },
+        {
+          "heading": "Retrenchment: meaning and conditions",
+          "text": "Retrenchment is termination by an employer for any reason whatsoever other than disciplinary punishment, subject to specified exclusions including voluntary retirement, qualifying superannuation, specified contractual termination and continued ill-health. Under historical Section 25F, an eligible worker with requisite continuous service is entitled to notice or wages in lieu and prescribed compensation."
+        },
+        {
+          "heading": "Awards and settlements: binding effect",
+          "text": "An award is an adjudicatory determination; a settlement is an agreement reached in the statutory manner. Under historical Section 18, a private settlement generally binds the parties, while a conciliation settlement or enforceable award may bind a wider statutory class."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "ram",
+            "grindlays",
+            "dimakuchi",
+            "bombay"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Identify subject matter, jurisdiction, referral or application procedure and binding effect."
+        }
+      ],
+      "wordCount": 520,
+      "source": "Assignment II",
+      "topicIds": [
+        "machinery",
+        "dispute",
+        "strike",
+        "retrenchment",
+        "award"
+      ],
+      "kind": "compact model answer",
+      "id": "q08",
+      "topic": "machinery"
+    },
+    {
+      "part": "A",
+      "prompt": "Trade Union",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "A trade union is an organised combination formed to regulate relations between workers and employers, between workers, or between employers, including federations. It emerged as a response to unequal bargaining power; objectives include collective negotiation, representation, dispute resolution, welfare and protection against victimisation."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "tu2",
+            "a19",
+            "ir6"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Article 19(1)(c) protects association subject to Article 19(4), but does not automatically guarantee recognition or a right to strike. Registration and representative status are distinct."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "allindia",
+            "rangaswami"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The Trade Unions Act 1926 is historical syllabus law; distinguish the Industrial Relations Code 2020 and its savings."
+        }
+      ],
+      "wordCount": 169,
+      "source": "Assignment II",
+      "topicIds": [
+        "union"
+      ],
+      "kind": "compact model answer",
+      "id": "q09",
+      "topic": "union"
+    },
+    {
+      "part": "A",
+      "prompt": "Domestic Inquiry",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "A domestic enquiry is the employer's internal fact-finding procedure before disciplinary punishment. It ordinarily requires a clear charge-sheet, reasonable notice, access to relevant material, opportunity to present evidence and challenge adverse evidence, an impartial inquiry officer and findings based on evidence."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "id11a",
+            "so3"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "A worker must receive the procedural protections applicable under the standing orders and law. Denial of hearing or bias may vitiate the enquiry; relief and the employer's ability to justify misconduct before the tribunal depend on the governing statute and prejudice."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "sur",
+            "dk"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Record reasons and consider proportional punishment."
+        }
+      ],
+      "wordCount": 167,
+      "source": "Assignment II",
+      "topicIds": [
+        "enquiry"
+      ],
+      "kind": "compact model answer",
+      "id": "q10",
+      "topic": "enquiry"
+    },
+    {
+      "part": "A",
+      "prompt": "Standing Orders",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Standing orders are formally prescribed service conditions covering matters such as classification, attendance, shifts, leave, misconduct and termination. The historical Act required draft orders, certification, opportunity for objections, appeal and prescribed modification; model orders operated in specified circumstances."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "so3",
+            "so6",
+            "so13a"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "The Code establishes a separate standing-orders regime, generally for establishments meeting its statutory threshold. Certified orders constrain arbitrary management action and cannot simply be displaced by inconsistent individual terms."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "western",
+            "buckingham"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Check the applicable model orders and rules, and distinguish interpretation from modification."
+        }
+      ],
+      "wordCount": 161,
+      "source": "Assignment II",
+      "topicIds": [
+        "standing"
+      ],
+      "kind": "compact model answer",
+      "id": "q11",
+      "topic": "standing"
+    },
+    {
+      "part": "A",
+      "prompt": "Retrenchment",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Retrenchment is termination by an employer for any reason whatsoever other than disciplinary punishment, subject to specified exclusions including voluntary retirement, qualifying superannuation, specified contractual termination and continued ill-health. Under historical Section 25F, an eligible worker with requisite continuous service is entitled to notice or wages in lieu and prescribed compensation."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "iddefs",
+            "id25f",
+            "id25g"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "The compensation rule is generally fifteen days' average pay for each completed year or part exceeding six months. Last-come-first-go and preference on re-employment are governed by statutory rules."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "sundara",
+            "punjab"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Apply the current Code provisions and special permission regime where appropriate; not every termination is retrenchment."
+        }
+      ],
+      "wordCount": 193,
+      "source": "Assignment II",
+      "topicIds": [
+        "retrenchment"
+      ],
+      "kind": "compact model answer",
+      "id": "q12",
+      "topic": "retrenchment"
+    },
+    {
+      "part": "A",
+      "prompt": "Recognition of Trade Union",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Registration establishes legal status, whereas recognition identifies the representative union for negotiations. Multiple unions may cause rivalry and weaken bargaining; closed-shop and union-shop arrangements raise questions of representation and individual freedom. A negotiating agent should represent workers and have procedures for resolving disagreements."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "tu4",
+            "a19",
+            "ir14"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "The Industrial Relations Code Section 14 provides for a sole negotiating union where the statutory majority threshold is met, otherwise a negotiating council under the prescribed conditions. The historical Trade Unions Act did not itself give every registered union automatic recognition."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "food",
+            "balmer"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Examine membership support and applicable rules."
+        }
+      ],
+      "wordCount": 179,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "recognition"
+      ],
+      "kind": "compact model answer",
+      "id": "q13",
+      "topic": "recognition"
+    },
+    {
+      "part": "A",
+      "prompt": "Closure",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Closure is permanent closing down of a place of employment or part thereof, unlike a temporary lockout. The statute provides notice and compensation to qualifying workers; special provisions require prior permission for covered establishments."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "id25fff",
+            "id25k",
+            "ir75"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "The right to close a business is subject to valid legislative restrictions protecting workers. Distinguish genuine closure from a sham lockout and examine whether the special statutory threshold, permission, exceptions and compensation requirements apply."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "excel",
+            "orissa"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Use the relevant historical or Code regime."
+        }
+      ],
+      "wordCount": 161,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "closure"
+      ],
+      "kind": "compact model answer",
+      "id": "q14",
+      "topic": "closure"
+    },
+    {
+      "part": "A",
+      "prompt": "Disciplinary action",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Industrial misconduct is conduct violating applicable standing orders or service rules, such as proved dishonesty, deliberate disobedience or serious unauthorised absence. Discipline aims at orderly production, not arbitrary punishment. A charge should identify the rule allegedly breached and the material facts."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "so3",
+            "id11a"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Provide a fair opportunity to respond and base findings on evidence. Punishment must be lawful and appropriate to the gravity and circumstances of the offence."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "glaxo",
+            "bharat"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish allegation from proof and misconduct from ordinary retrenchment; adjudicators may have statutory power to review dismissal."
+        }
+      ],
+      "wordCount": 166,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "misconduct"
+      ],
+      "kind": "compact model answer",
+      "id": "q15",
+      "topic": "misconduct"
+    },
+    {
+      "part": "A",
+      "prompt": "Slave Labor",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "Slave labour means work extracted from persons treated as property or compelled to work without genuine freedom. Historically, labour moved from slavery and feudal dependence to wage contracts and statutory protections. Article 23 prohibits trafficking, begar and other similar forms of forced labour; Article 24 protects children against specified hazardous employment. The Bonded Labour System (Abolition) Act, 1976 addresses bonded labour. The welfare-state approach rejects coercion and seeks dignity, minimum conditions and effective remedies. Distinguish slavery and forced labour from ordinary contractual employment, which is itself subject to protective labour legislation."
+        },
+        {
+          "heading": "Statutory foundation",
+          "sections": [
+            "a23",
+            "a39"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "pudr",
+            "bandhua"
+          ],
+          "detail": false
+        }
+      ],
+      "wordCount": 167,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "welfare"
+      ],
+      "kind": "compact model answer",
+      "id": "q16",
+      "topic": "welfare"
+    },
+    {
+      "part": "A",
+      "prompt": "Negotiation",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Negotiation involves proposals, counterproposals and compromise to settle employment demands. Pressure techniques include strike, lockout, go-slow, work-to-rule and gherao, but their legal effects differ. A collective refusal to work is distinct from reduced output while remaining on duty."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "id22",
+            "ir62"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Lawful collective action is subject to statutory notice and prohibition periods; coercion or violence is not protected merely because connected with a dispute."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "br",
+            "bharat"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Negotiators should use conciliation or recognised bargaining machinery rather than assume every pressure technique is legitimate."
+        }
+      ],
+      "wordCount": 158,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "negotiation"
+      ],
+      "kind": "compact model answer",
+      "id": "q17",
+      "topic": "negotiation"
+    },
+    {
+      "part": "B",
+      "prompt": "Explain the evolution of Labor Law and evolution of International Labor Standards.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Industrialisation created unequal bargaining power, long hours and unsafe or exploitative conditions. Labour law moved from laissez-faire and freedom of contract towards protective statutory standards, collective organisation, social security and adjudication. Employment became subject to mandatory legal status as well as contract."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "a23",
+            "a39"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Articles 23, 24, 39, 41, 42, 43 and 43A express constitutional protection or policy relevant to workers. Social welfare legislation seeks a balance between industrial productivity, dignity and fair conditions."
+        },
+        {
+          "heading": "International Labour Standards and ILO",
+          "text": "The International Labour Organization is a tripartite institution involving governments, employers and workers. It adopts conventions and recommendations on labour standards, including freedom of association, forced labour, discrimination and working conditions. Conventions bind ratifying states internationally subject to their terms; recommendations provide guidance. Domestic implementation depends on ratification, legislation and applicable constitutional principles. International labour standards support minimum protection and social dialogue but do not automatically override domestic statutory text. Distinguish a convention from a recommendation and international obligation from domestic enforcement."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "pudr",
+            "bandhua",
+            "sanjit"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Fundamental rights and enforceable statutes must be distinguished from non-justiciable Directive Principles."
+        }
+      ],
+      "wordCount": 338,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "welfare",
+        "ilo"
+      ],
+      "kind": "compact model answer",
+      "id": "q18",
+      "topic": "welfare"
+    },
+    {
+      "part": "B",
+      "prompt": "Discuss the Legal Control and protection of Trade Unions.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "A registered union can hold property, contract and sue or be sued in its registered name. Its general funds may be used for prescribed union purposes; political funds are separately regulated. Members enjoy limited protection against criminal conspiracy and civil suits in contemplation or furtherance of a trade dispute."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "tu13",
+            "tu15",
+            "tu17",
+            "tu21",
+            "ir15",
+            "tu4",
+            "ir6",
+            "tu24"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Immunity is not permission to commit violence or an independent criminal offence; tortious conduct outside statutory protection may attract liability. The union must maintain rules, accounts, records and returns."
+        },
+        {
+          "heading": "Trade union registration",
+          "text": "Registration gives a union statutory recognition as a registered legal body. Under the historical Act, an application required at least seven applicants and the prescribed minimum membership of 10% or 100 workers, whichever is less, subject to a minimum of seven; rules, office particulars and prescribed information accompanied it. The Registrar scrutinised compliance, issued a certificate and could cancel registration on statutory grounds."
+        },
+        {
+          "heading": "Amalgamation and dissolution",
+          "text": "Amalgamation combines two or more registered trade unions; dissolution ends a union's existence. Under the historical Act amalgamation required the prescribed vote, written notice and registration; dissolution required notice to the Registrar signed by the prescribed officers or members and compliance with the union's rules."
+        },
+        {
+          "heading": "Recognition and multiplicity of unions",
+          "text": "Registration establishes legal status, whereas recognition identifies the representative union for negotiations. Multiple unions may cause rivalry and weaken bargaining; closed-shop and union-shop arrangements raise questions of representation and individual freedom. A negotiating agent should represent workers and have procedures for resolving disagreements."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "rohtas",
+            "allindia",
+            "rangaswami",
+            "balmer"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Explain the rights under the historical Act and identify the corresponding Code framework separately."
+        }
+      ],
+      "wordCount": 503,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "rights",
+        "registration",
+        "amalgamation",
+        "recognition"
+      ],
+      "kind": "compact model answer",
+      "id": "q19",
+      "topic": "rights"
+    },
+    {
+      "part": "A",
+      "prompt": "Industry",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Under the historical Industrial Disputes Act, Bangalore Water Supply formulated the triple test: systematic activity, cooperation between employer and employee, and production or distribution of goods or services satisfying human wants. Profit motive or capital investment was not decisive; strictly sovereign functions were excluded."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "idj",
+            "ir2"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Apply the dominant-nature test to integrated activities and examine exclusions. The Code has its own definition and express exclusions, including specified charitable, social or philanthropic institutions and sovereign functions."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "bangalore"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The historical judgment remains essential for the syllabus but must not be substituted for the current text."
+        }
+      ],
+      "wordCount": 152,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "industry"
+      ],
+      "kind": "compact model answer",
+      "id": "q20",
+      "topic": "industry"
+    },
+    {
+      "part": "A",
+      "prompt": "International Labor Standard",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "The International Labour Organization is a tripartite institution involving governments, employers and workers. It adopts conventions and recommendations on labour standards, including freedom of association, forced labour, discrimination and working conditions. Conventions bind ratifying states internationally subject to their terms; recommendations provide guidance."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "a39"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Domestic implementation depends on ratification, legislation and applicable constitutional principles. International labour standards support minimum protection and social dialogue but do not automatically override domestic statutory text."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish a convention from a recommendation and international obligation from domestic enforcement."
+        }
+      ],
+      "wordCount": 101,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "ilo"
+      ],
+      "kind": "compact model answer",
+      "id": "q21",
+      "topic": "ilo"
+    },
+    {
+      "part": "A",
+      "prompt": "Workmen",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Workman status under the historical Act depends on actual duties, such as manual, skilled, technical, operational, clerical or qualifying supervisory work, rather than job title. Persons employed mainly in managerial or administrative capacity and supervisory employees within specified exclusions are not covered."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "ids",
+            "ir2"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Examine the dominant nature of work, authority over others and applicable statutory wage limits. Distinguish employee in a broad sense from the statutory workman or worker."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "hr",
+            "burmah"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The Code uses a distinct worker definition and excludes specified classes; use the version applicable to the dispute."
+        }
+      ],
+      "wordCount": 167,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "workman"
+      ],
+      "kind": "compact model answer",
+      "id": "q22",
+      "topic": "workman"
+    },
+    {
+      "part": "A",
+      "prompt": "Go-slow strike",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Go-slow means deliberate reduction of normal output without stopping work. Work-to-rule means strict adherence to rules, which may reduce output; gherao is a form of collective pressure and may become unlawful if it involves restraint or coercion."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "iddefs",
+            "id11a"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Go-slow is not necessarily a strike under the statutory definition, but deliberate underperformance can be serious misconduct. Prove the conduct, identify the applicable standing order and provide a fair domestic enquiry before imposing punishment."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "bharat"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish legitimate inability to achieve targets from deliberate misconduct."
+        }
+      ],
+      "wordCount": 138,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "goslow"
+      ],
+      "kind": "compact model answer",
+      "id": "q23",
+      "topic": "goslow"
+    },
+    {
+      "part": "A",
+      "prompt": "Protected Workmen",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "During pending industrial proceedings, special statutory controls prevent victimisation or alteration of conditions connected to the dispute. Under historical Section 33, prior permission may be required for specified connected matters or protected workmen, while specified unrelated dismissal may require wages and an approval application."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "id33"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "A protected workman is a recognised category of union office-bearer under the applicable rules, not every worker. Distinguish permission before action from approval after action and consider the consequence of non-compliance."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "jaipur"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Apply the Code's corresponding provisions and current procedural rules."
+        }
+      ],
+      "wordCount": 132,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "protected"
+      ],
+      "kind": "compact model answer",
+      "id": "q24",
+      "topic": "protected"
+    },
+    {
+      "part": "B",
+      "prompt": "Define trade union. Explain the procedure for registration of trade union.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Registration gives a union statutory recognition as a registered legal body. Under the historical Act, an application required at least seven applicants and the prescribed minimum membership of 10% or 100 workers, whichever is less, subject to a minimum of seven; rules, office particulars and prescribed information accompanied it. The Registrar scrutinised compliance, issued a certificate and could cancel registration on statutory grounds."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "tu4",
+            "tu13",
+            "ir6",
+            "tu2",
+            "a19"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "The Code retains membership thresholds and provides its own registration procedure; refer to Section 6 and applicable rules. Employer opposition is not an independent legal veto."
+        },
+        {
+          "heading": "Trade union: meaning, movement and objectives",
+          "text": "A trade union is an organised combination formed to regulate relations between workers and employers, between workers, or between employers, including federations. It emerged as a response to unequal bargaining power; objectives include collective negotiation, representation, dispute resolution, welfare and protection against victimisation. Article 19(1)(c) protects association subject to Article 19(4), but does not automatically guarantee recognition or a right to strike. Registration and representative status are distinct. The Trade Unions Act 1926 is historical syllabus law; distinguish the Industrial Relations Code 2020 and its savings."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "rangaswami",
+            "balmer",
+            "allindia"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish legal registration from recognition as negotiating union, and consider continuing membership requirements."
+        }
+      ],
+      "wordCount": 382,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "registration",
+        "union"
+      ],
+      "kind": "compact model answer",
+      "id": "q25",
+      "topic": "registration"
+    },
+    {
+      "part": "B",
+      "prompt": "Define Industry. How does the Judiciary interpret the term Industry as per the Industrial Disputes Act?",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Under the historical Industrial Disputes Act, Bangalore Water Supply formulated the triple test: systematic activity, cooperation between employer and employee, and production or distribution of goods or services satisfying human wants. Profit motive or capital investment was not decisive; strictly sovereign functions were excluded."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "idj",
+            "ir2"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Apply the dominant-nature test to integrated activities and examine exclusions. The Code has its own definition and express exclusions, including specified charitable, social or philanthropic institutions and sovereign functions."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "bangalore"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The historical judgment remains essential for the syllabus but must not be substituted for the current text."
+        }
+      ],
+      "wordCount": 175,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "industry"
+      ],
+      "kind": "compact model answer",
+      "id": "q26",
+      "topic": "industry"
+    }
+  ],
+  "problemAnswers": {
+    "union-form": {
+      "part": "C",
+      "prompt": "Workers organise a union",
+      "source": "Mid-semester problem (paraphrased)",
+      "topicIds": [
+        "registration"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "75 out of 150 workers apply for union registration; employer objects."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Trade union registration and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Registration gives a union statutory recognition as a registered legal body. Under the historical Act, an application required at least seven applicants and the prescribed minimum membership of 10% or 100 workers, whichever is less, subject to a minimum of seven; rules, office particulars and prescribed information accompanied it. The Registrar scrutinised compliance, issued a certificate and could cancel registration on statutory grounds.",
+          "sections": [
+            "tu4",
+            "tu13",
+            "ir6"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "allindia",
+            "rangaswami"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Seventy-five applicants exceed seven and the historical minimum of 10% of 150 (15), subject to the other registration requirements. The current Code also requires checking the relevant membership criteria, rules and application documents. The employer's disagreement is not a statutory ground of refusal."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The union may be registered if statutory requirements are met; the employer has no independent veto. Registration does not automatically confer negotiating recognition."
+        }
+      ],
+      "wordCount": 284,
+      "kind": "IRAC model answer"
+    },
+    "slow": {
+      "part": "C",
+      "prompt": "Deliberate go-slow",
+      "source": "Mid-semester problem (paraphrased)",
+      "topicIds": [
+        "goslow"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Workers reduce production from 1000 to 400 units but continue attending work."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Go-slow, work-to-rule and gherao and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Go-slow means deliberate reduction of normal output without stopping work. Work-to-rule means strict adherence to rules, which may reduce output; gherao is a form of collective pressure and may become unlawful if it involves restraint or coercion.",
+          "sections": [
+            "iddefs",
+            "id11a"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "bharat"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The employees remain at work, so a collective stoppage is not established solely from reduced output. The deliberate reduction may nevertheless breach applicable standing orders. Management must prove deliberateness, specify the misconduct and give a fair opportunity to answer."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Discipline may be justified after a lawful enquiry; the workers' argument that they did not strike does not establish immunity from misconduct proceedings."
+        }
+      ],
+      "wordCount": 199,
+      "kind": "IRAC model answer"
+    },
+    "dismiss": {
+      "part": "C",
+      "prompt": "Dismissal without enquiry",
+      "source": "Mid-semester problem (paraphrased)",
+      "topicIds": [
+        "enquiry"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Worker dismissed for alleged theft without charge-sheet or opportunity to respond."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Domestic enquiry and natural justice and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "A domestic enquiry is the employer's internal fact-finding procedure before disciplinary punishment. It ordinarily requires a clear charge-sheet, reasonable notice, access to relevant material, opportunity to present evidence and challenge adverse evidence, an impartial inquiry officer and findings based on evidence.",
+          "sections": [
+            "id11a",
+            "so3"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "sur",
+            "dk"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "A theft allegation is not proof of theft. The worker was denied notice and an opportunity to answer, making the employer's process unfair. In industrial adjudication the employer may be permitted to establish misconduct on evidence, subject to the applicable procedure."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The dismissal is open to challenge; appropriate relief depends on proof, prejudice and the governing law, not automatic reinstatement in every case."
+        }
+      ],
+      "wordCount": 241,
+      "kind": "IRAC model answer"
+    },
+    "exploitation": {
+      "part": "C",
+      "prompt": "Exploitation and freedom of association",
+      "source": "Mid-semester problem (paraphrased)",
+      "topicIds": [
+        "welfare"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Factory owner requires long hours, low wages and threatens union supporters."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Labour welfare: laissez-faire to welfare State and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Industrialisation created unequal bargaining power, long hours and unsafe or exploitative conditions. Labour law moved from laissez-faire and freedom of contract towards protective statutory standards, collective organisation, social security and adjudication. Employment became subject to mandatory legal status as well as contract.",
+          "sections": [
+            "a23",
+            "a39"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "pudr",
+            "bandhua"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The facts suggest unequal bargaining power and possible breaches of statutory wage, working-time and industrial-relations protections. Threatening dismissal for union activity may amount to victimisation. Low wages or long hours alone do not establish a particular statutory breach without the applicable rates and limits."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The workers can seek applicable labour-law remedies and challenge anti-union threats; precise liability requires the governing legislation and facts."
+        }
+      ],
+      "wordCount": 253,
+      "kind": "IRAC model answer"
+    },
+    "industry-prob": {
+      "part": "C",
+      "prompt": "Municipal water service",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "industry"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Workers in a public water supply undertaking seek industrial remedies."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Definition of industry and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Under the historical Industrial Disputes Act, Bangalore Water Supply formulated the triple test: systematic activity, cooperation between employer and employee, and production or distribution of goods or services satisfying human wants. Profit motive or capital investment was not decisive; strictly sovereign functions were excluded.",
+          "sections": [
+            "idj",
+            "ir2"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "bangalore"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The water-supply undertaking appears to conduct organised activity involving employers and employees in providing a service. Public ownership or absence of profit is not decisive under the historical triple test. Strictly sovereign functions and current Code exclusions require separate examination."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Under the historical test, the undertaking is likely an industry; for a contemporary dispute apply the Code definition and exclusions."
+        }
+      ],
+      "wordCount": 211,
+      "kind": "IRAC model answer"
+    },
+    "strike-wage": {
+      "part": "C",
+      "prompt": "Strike wages",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "strike"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Workers demand wages for a strike despite statutory notice violation."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Strike: kinds, restrictions and wages and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "A strike involves cessation of work by a body of workers acting in combination or a concerted refusal to continue work or accept employment. Forms include general, token, sit-down and other collective stoppages; legality depends on notice, pending proceedings and other statutory restrictions.",
+          "sections": [
+            "id22",
+            "iddefs",
+            "ir62"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "syndicate",
+            "crompton"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "A breach of a mandatory notice rule may render the strike illegal under the applicable regime. Even a legal strike may need to be justified before wages are recoverable. Determine the governing date, notice rules and nature of the action."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The wage claim is not automatic and is likely to fail if the strike was illegal, subject to the particular legal and factual circumstances."
+        }
+      ],
+      "wordCount": 251,
+      "kind": "IRAC model answer"
+    },
+    "retrench-prob": {
+      "part": "C",
+      "prompt": "Termination without compensation",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "retrenchment"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Eligible worker is retrenched without statutory notice or compensation."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Retrenchment: meaning and conditions and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Retrenchment is termination by an employer for any reason whatsoever other than disciplinary punishment, subject to specified exclusions including voluntary retirement, qualifying superannuation, specified contractual termination and continued ill-health. Under historical Section 25F, an eligible worker with requisite continuous service is entitled to notice or wages in lieu and prescribed compensation.",
+          "sections": [
+            "id25f",
+            "iddefs",
+            "id25g",
+            "ir70"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "pramod",
+            "sundara"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The question states eligibility but the precise termination must still fall within the statutory definition of retrenchment. Absence of notice or wages in lieu and prescribed compensation violates the applicable preconditions. Check continuous service and any special permission requirement."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The retrenchment is liable to challenge; the adjudicator determines the legally appropriate relief."
+        }
+      ],
+      "wordCount": 256,
+      "kind": "IRAC model answer"
+    },
+    "closure-prob": {
+      "part": "C",
+      "prompt": "Closure without permission",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "closure"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Covered industrial establishment closes without obtaining required permission."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Closure and special permission and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Closure is permanent closing down of a place of employment or part thereof, unlike a temporary lockout. The statute provides notice and compensation to qualifying workers; special provisions require prior permission for covered establishments.",
+          "sections": [
+            "id25k",
+            "id25fff",
+            "ir75",
+            "ir77"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "orissa",
+            "excel"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The establishment is described as covered, so the applicable special closure provision must be examined. If prior permission was required and no exemption or statutory deemed permission applies, closing without it breaches the statutory regime."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Workers may claim statutory consequences and remedies; apply the applicable historical or Code thresholds and compensation rules."
+        }
+      ],
+      "wordCount": 227,
+      "kind": "IRAC model answer"
+    },
+    "approval": {
+      "part": "C",
+      "prompt": "Dismissal during pending dispute",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "protected"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Employer dismisses worker for unrelated misconduct during industrial proceeding but omits required approval."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Protected workmen and pending proceedings and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "During pending industrial proceedings, special statutory controls prevent victimisation or alteration of conditions connected to the dispute. Under historical Section 33, prior permission may be required for specified connected matters or protected workmen, while specified unrelated dismissal may require wages and an approval application.",
+          "sections": [
+            "id33"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "jaipur"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "During the pending proceeding the alleged misconduct is unrelated to the dispute. If Section 33(2)(b) applies, payment of prescribed wages and seeking approval form part of the statutory protection. Omission of the required approval is material, not a mere technical irregularity."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Under the historical rule, the dismissal is inoperative if required approval is not obtained; apply the current Code counterpart for contemporary proceedings."
+        }
+      ],
+      "wordCount": 200,
+      "kind": "IRAC model answer"
+    }
+  },
+  "relatedProblems": {
+    "union": {
+      "direct": [],
+      "related": [
+        "union-form",
+        "exploitation"
+      ]
+    },
+    "registration": {
+      "direct": [
+        "union-form"
+      ],
+      "related": []
+    },
+    "rights": {
+      "direct": [],
+      "related": [
+        "union-form"
+      ]
+    },
+    "amalgamation": {
+      "direct": [],
+      "related": [
+        "union-form"
+      ]
+    },
+    "recognition": {
+      "direct": [],
+      "related": [
+        "union-form"
+      ]
+    },
+    "bargaining": {
+      "direct": [],
+      "related": [
+        "union-form"
+      ]
+    },
+    "negotiation": {
+      "direct": [],
+      "related": [
+        "slow",
+        "strike-wage"
+      ]
+    },
+    "industry": {
+      "direct": [
+        "industry-prob"
+      ],
+      "related": []
+    },
+    "dispute": {
+      "direct": [],
+      "related": [
+        "industry-prob"
+      ]
+    },
+    "workman": {
+      "direct": [],
+      "related": [
+        "industry-prob"
+      ]
+    },
+    "strike": {
+      "direct": [
+        "strike-wage"
+      ],
+      "related": [
+        "slow"
+      ]
+    },
+    "lockout": {
+      "direct": [],
+      "related": [
+        "slow",
+        "strike-wage"
+      ]
+    },
+    "goslow": {
+      "direct": [
+        "slow"
+      ],
+      "related": [
+        "strike-wage"
+      ]
+    },
+    "layoff": {
+      "direct": [],
+      "related": [
+        "retrench-prob",
+        "closure-prob"
+      ]
+    },
+    "retrenchment": {
+      "direct": [
+        "retrench-prob"
+      ],
+      "related": [
+        "closure-prob"
+      ]
+    },
+    "closure": {
+      "direct": [
+        "closure-prob"
+      ],
+      "related": [
+        "retrench-prob"
+      ]
+    },
+    "machinery": {
+      "direct": [],
+      "related": [
+        "industry-prob"
+      ]
+    },
+    "reference": {
+      "direct": [],
+      "related": [
+        "industry-prob"
+      ]
+    },
+    "award": {
+      "direct": [],
+      "related": [
+        "industry-prob"
+      ]
+    },
+    "standing": {
+      "direct": [],
+      "related": [
+        "dismiss",
+        "approval"
+      ]
+    },
+    "misconduct": {
+      "direct": [],
+      "related": [
+        "dismiss",
+        "approval"
+      ]
+    },
+    "enquiry": {
+      "direct": [
+        "dismiss"
+      ],
+      "related": [
+        "approval"
+      ]
+    },
+    "tribunal-powers": {
+      "direct": [],
+      "related": [
+        "dismiss",
+        "approval"
+      ]
+    },
+    "protected": {
+      "direct": [
+        "approval"
+      ],
+      "related": [
+        "dismiss"
+      ]
+    },
+    "unfair": {
+      "direct": [],
+      "related": [
+        "union-form",
+        "dismiss",
+        "approval"
+      ]
+    },
+    "welfare": {
+      "direct": [
+        "exploitation"
+      ],
+      "related": []
+    },
+    "ilo": {
+      "direct": [],
+      "related": [
+        "exploitation"
+      ]
+    },
+    "unorganised": {
+      "direct": [],
+      "related": [
+        "exploitation"
+      ]
+    },
+    "code": {
+      "direct": [],
+      "related": [
+        "exploitation"
+      ]
+    }
+  }
+}

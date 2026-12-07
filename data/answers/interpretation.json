@@ -1,0 +1,4868 @@
+{
+  "schemaVersion": 1,
+  "subject": "interpretation",
+  "note": "Compact model answers supplement the AU questions and existing revision data. Not official answer keys or individually verified legal opinions. Word counts are approximate; linked provisions may be contextual. Historical labour-law and company-law procedures are identified in the subject notes. Source questions are lightly edited for readability.",
+  "topicAnswers": {
+    "intro": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Interpretation versus construction.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Interpretation ascertains the meaning of enacted words; construction determines their legal effect when applied to facts or when implications must be drawn. The terms frequently overlap in judicial practice. The task is to ascertain legislative intention through text, context, purpose and established rules."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Begin with enacted language, definitions and statutory scheme. Courts may resolve ambiguity or harmonise provisions but do not ordinarily legislate by supplying omissions."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kanai",
+              "rbi"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish identifying meaning from determining consequences in a particular case."
+          }
+        ],
+        "wordCount": 153,
+        "source": "Generated revision question",
+        "topicIds": [
+          "intro"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Interpretation versus construction.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Interpretation ascertains the meaning of enacted words; construction determines their legal effect when applied to facts or when implications must be drawn. The terms frequently overlap in judicial practice. The task is to ascertain legislative intention through text, context, purpose and established rules."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Begin with enacted language, definitions and statutory scheme. Courts may resolve ambiguity or harmonise provisions but do not ordinarily legislate by supplying omissions."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kanai",
+              "rbi",
+              "padma"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish identifying meaning from determining consequences in a particular case."
+          }
+        ],
+        "wordCount": 243,
+        "source": "Generated revision question",
+        "topicIds": [
+          "intro"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "literal": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Literal rule and primary rule.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "The literal or primary rule gives statutory words their ordinary grammatical meaning, or their technical meaning where the context requires it. Clear language read in its statutory context ordinarily governs even if a different rule might appear more convenient."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Read the whole provision, definitions and related sections before declaring a word plain. Avoid adding or deleting words; resort to other interpretive principles where ambiguity, absurdity or conflicting provisions genuinely arise."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "sussex",
+              "kanai"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Literal construction is not isolated dictionary reading."
+          }
+        ],
+        "wordCount": 147,
+        "source": "Generated revision question",
+        "topicIds": [
+          "literal"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Literal rule and primary rule.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "The literal or primary rule gives statutory words their ordinary grammatical meaning, or their technical meaning where the context requires it. Clear language read in its statutory context ordinarily governs even if a different rule might appear more convenient."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Read the whole provision, definitions and related sections before declaring a word plain. Avoid adding or deleting words; resort to other interpretive principles where ambiguity, absurdity or conflicting provisions genuinely arise."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "sussex",
+              "kanai",
+              "keshavji",
+              "rbi"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Literal construction is not isolated dictionary reading."
+          }
+        ],
+        "wordCount": 283,
+        "source": "Generated revision question",
+        "topicIds": [
+          "literal"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "golden": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Golden rule and avoidance of absurdity.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "The golden rule modifies the ordinary meaning only so far as necessary to avoid absurdity, inconsistency or repugnance that the legislature cannot reasonably have intended. It preserves the enacted scheme rather than authorising free judicial amendment."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "First identify the ordinary reading and demonstrate the absurd consequence; then choose a permissible construction that avoids it. Distinguish the golden rule from the mischief rule, which concentrates on the defect in prior law and statutory remedy."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "grey",
+              "tirath"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Mere hardship does not justify rewriting clear text."
+          }
+        ],
+        "wordCount": 155,
+        "source": "Generated revision question",
+        "topicIds": [
+          "golden"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Golden rule and avoidance of absurdity.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "The golden rule modifies the ordinary meaning only so far as necessary to avoid absurdity, inconsistency or repugnance that the legislature cannot reasonably have intended. It preserves the enacted scheme rather than authorising free judicial amendment."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "First identify the ordinary reading and demonstrate the absurd consequence; then choose a permissible construction that avoids it. Distinguish the golden rule from the mischief rule, which concentrates on the defect in prior law and statutory remedy."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "grey",
+              "tirath",
+              "adler"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Mere hardship does not justify rewriting clear text."
+          }
+        ],
+        "wordCount": 237,
+        "source": "Generated revision question",
+        "topicIds": [
+          "golden"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "mischief": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Mischief rule.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Heydon's Case identifies four questions: what was the prior law, what defect or mischief existed, what remedy the legislature provided, and the reason for that remedy. Courts adopt a construction suppressing the mischief and advancing the remedy within the statutory language."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The approach is useful where literal alternatives would undermine the reform intended by the enactment. Prior law and statutory history may assist. It does not permit courts to invent a new remedy beyond the text."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "heydon",
+              "smith"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish the mischief rule from the broader purposive approach."
+          }
+        ],
+        "wordCount": 159,
+        "source": "Generated revision question",
+        "topicIds": [
+          "mischief"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Mischief rule.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Heydon's Case identifies four questions: what was the prior law, what defect or mischief existed, what remedy the legislature provided, and the reason for that remedy. Courts adopt a construction suppressing the mischief and advancing the remedy within the statutory language."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The approach is useful where literal alternatives would undermine the reform intended by the enactment. Prior law and statutory history may assist. It does not permit courts to invent a new remedy beyond the text."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "heydon",
+              "smith",
+              "bengal",
+              "kpv"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish the mischief rule from the broader purposive approach."
+          }
+        ],
+        "wordCount": 300,
+        "source": "Generated revision question",
+        "topicIds": [
+          "mischief"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "purposive": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Purposive interpretation and context.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Purposive interpretation reads statutory language in light of the object, context and scheme of the enactment. It seeks a meaning that makes the statutory remedy effective and gives coherent operation to the law."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Purpose is derived from legitimate interpretive materials, not the judge's personal preferences. A construction inconsistent with clear language cannot normally be justified merely by an appealing policy."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "rbi",
+              "kpv"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Text and context work together; the rule is particularly helpful in resolving ambiguity and avoiding evasion."
+          }
+        ],
+        "wordCount": 151,
+        "source": "Generated revision question",
+        "topicIds": [
+          "purposive"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Purposive interpretation and context.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Purposive interpretation reads statutory language in light of the object, context and scheme of the enactment. It seeks a meaning that makes the statutory remedy effective and gives coherent operation to the law."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Purpose is derived from legitimate interpretive materials, not the judge's personal preferences. A construction inconsistent with clear language cannot normally be justified merely by an appealing policy."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "rbi",
+              "kpv",
+              "kanai"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Text and context work together; the rule is particularly helpful in resolving ambiguity and avoiding evasion."
+          }
+        ],
+        "wordCount": 237,
+        "source": "Generated revision question",
+        "topicIds": [
+          "purposive"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "harmonious": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Harmonious construction.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Harmonious construction seeks to reconcile apparently conflicting provisions so that each has meaningful operation. A statute is read as a whole and one provision should not normally be interpreted to render another redundant."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3",
+              "a13"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Where one provision grants broad power and another supplies safeguards, the power ordinarily operates subject to those safeguards unless the statute clearly provides otherwise."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "rajkrushna",
+              "venter"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish harmonious reading from overriding a provision under a specific non-obstante clause or constitutional repugnancy rule."
+          }
+        ],
+        "wordCount": 154,
+        "source": "Generated revision question",
+        "topicIds": [
+          "harmonious"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Harmonious construction.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Harmonious construction seeks to reconcile apparently conflicting provisions so that each has meaningful operation. A statute is read as a whole and one provision should not normally be interpreted to render another redundant."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3",
+              "a13"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Where one provision grants broad power and another supplies safeguards, the power ordinarily operates subject to those safeguards unless the statute clearly provides otherwise."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "rajkrushna",
+              "venter",
+              "bhavnagar",
+              "gramin"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish harmonious reading from overriding a provision under a specific non-obstante clause or constitutional repugnancy rule."
+          }
+        ],
+        "wordCount": 272,
+        "source": "Generated revision question",
+        "topicIds": [
+          "harmonious"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "beneficial": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Beneficial and restrictive construction.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Beneficial construction gives welfare, remedial and protective statutes a liberal interpretation that advances their intended benefits. Restrictive construction limits a provision to its proper scope, particularly where a broader reading would impose burdens without legal authority."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Beneficial construction is a tendency rather than an absolute rule. Courts cannot extend benefits to persons plainly excluded by statute or disregard conditions imposed by legislature."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "workmen",
+              "bshah"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Compare competing readings, identify the protected class and choose a legally permissible interpretation advancing the remedy."
+          }
+        ],
+        "wordCount": 154,
+        "source": "Generated revision question",
+        "topicIds": [
+          "beneficial"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Beneficial and restrictive construction.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Beneficial construction gives welfare, remedial and protective statutes a liberal interpretation that advances their intended benefits. Restrictive construction limits a provision to its proper scope, particularly where a broader reading would impose burdens without legal authority."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Beneficial construction is a tendency rather than an absolute rule. Courts cannot extend benefits to persons plainly excluded by statute or disregard conditions imposed by legislature."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "workmen",
+              "bshah",
+              "regional"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Compare competing readings, identify the protected class and choose a legally permissible interpretation advancing the remedy."
+          }
+        ],
+        "wordCount": 242,
+        "source": "Generated revision question",
+        "topicIds": [
+          "beneficial"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "penal": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Strict construction of penal statutes.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Penal statutes must define prohibited conduct with sufficient certainty; no person should be punished by extending an offence through doubtful implication. Courts first apply ordinary meaning, context and legislative purpose. If two genuinely reasonable interpretations remain, the one favouring the accused is ordinarily preferred."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a20",
+              "b14"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Strict construction does not mean artificially narrowing plain words or defeating the statutory object. Article 20(1) prohibits retrospective criminalisation and greater retrospective punishment."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "toll",
+              "nathulal"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish substantive offences and penalties from procedural provisions and legally recognised general exceptions."
+          }
+        ],
+        "wordCount": 162,
+        "source": "Generated revision question",
+        "topicIds": [
+          "penal"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Strict construction of penal statutes.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Penal statutes must define prohibited conduct with sufficient certainty; no person should be punished by extending an offence through doubtful implication. Courts first apply ordinary meaning, context and legislative purpose. If two genuinely reasonable interpretations remain, the one favouring the accused is ordinarily preferred."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a20",
+              "b14"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Strict construction does not mean artificially narrowing plain words or defeating the statutory object. Article 20(1) prohibits retrospective criminalisation and greater retrospective punishment."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "toll",
+              "nathulal",
+              "sweet",
+              "mayor"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish substantive offences and penalties from procedural provisions and legally recognised general exceptions."
+          }
+        ],
+        "wordCount": 291,
+        "source": "Generated revision question",
+        "topicIds": [
+          "penal"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "mensrea": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Mens rea in statutory offences.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Mens rea is the guilty mental element of an offence. Courts ordinarily presume that a statutory offence requires an appropriate mental element unless express language or necessary implication excludes it. The wording, object, penalty and regulatory context help determine legislative intention."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "b14"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Strict-liability offences may be justified by statutory policy, but exclusion is not presumed merely because an Act is regulatory. Identify the prohibited act, specified mental state and available exceptions."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "nathulal",
+              "mayor"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish absence of knowledge, mistake of fact and statutory defences from ignorance of law."
+          }
+        ],
+        "wordCount": 157,
+        "source": "Generated revision question",
+        "topicIds": [
+          "mensrea"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Mens rea in statutory offences.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Mens rea is the guilty mental element of an offence. Courts ordinarily presume that a statutory offence requires an appropriate mental element unless express language or necessary implication excludes it. The wording, object, penalty and regulatory context help determine legislative intention."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "b14"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Strict-liability offences may be justified by statutory policy, but exclusion is not presumed merely because an Act is regulatory. Identify the prohibited act, specified mental state and available exceptions."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "nathulal",
+              "mayor",
+              "sherras",
+              "sweet"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish absence of knowledge, mistake of fact and statutory defences from ignorance of law."
+          }
+        ],
+        "wordCount": 288,
+        "source": "Generated revision question",
+        "topicIds": [
+          "mensrea"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "fiscal": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Fiscal statutes and exemptions.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Article 265 requires authority of law for taxation. A charging provision must clearly identify the taxable event, liable person, measure and rate or lawful mechanism. Tax cannot be imposed merely by equitable analogy or perceived legislative intention."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a265"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Distinguish charging provisions from machinery, deduction and exemption provisions, which may call for different construction. Ambiguity about exemption eligibility does not automatically favour the claimant."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "mathuram",
+              "dilip"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Read the fiscal scheme and applicable binding precedent rather than mechanically applying one rule to every provision."
+          }
+        ],
+        "wordCount": 164,
+        "source": "Generated revision question",
+        "topicIds": [
+          "fiscal"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Fiscal statutes and exemptions.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Article 265 requires authority of law for taxation. A charging provision must clearly identify the taxable event, liable person, measure and rate or lawful mechanism. Tax cannot be imposed merely by equitable analogy or perceived legislative intention."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a265"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Distinguish charging provisions from machinery, deduction and exemption provisions, which may call for different construction. Ambiguity about exemption eligibility does not automatically favour the claimant."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "mathuram",
+              "dilip",
+              "kpv",
+              "amba"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Read the fiscal scheme and applicable binding precedent rather than mechanically applying one rule to every provision."
+          }
+        ],
+        "wordCount": 291,
+        "source": "Generated revision question",
+        "topicIds": [
+          "fiscal"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "internal": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Internal aids to interpretation.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Internal aids are materials contained within the statute: long and short titles, preamble, definitions, headings, marginal notes where appropriate, provisos, explanations, illustrations, schedules and punctuation. They help identify scope, purpose and contextual meaning."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A definition may be exhaustive or inclusive; a proviso ordinarily qualifies the main provision; an explanation clarifies rather than automatically enlarges it. Schedules may form part of the enactment."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "aswini",
+              "rbi"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Internal aids must be reconciled with substantive text; a heading cannot normally override clear operative words."
+          }
+        ],
+        "wordCount": 155,
+        "source": "Generated revision question",
+        "topicIds": [
+          "internal"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Internal aids to interpretation.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Internal aids are materials contained within the statute: long and short titles, preamble, definitions, headings, marginal notes where appropriate, provisos, explanations, illustrations, schedules and punctuation. They help identify scope, purpose and contextual meaning."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A definition may be exhaustive or inclusive; a proviso ordinarily qualifies the main provision; an explanation clarifies rather than automatically enlarges it. Schedules may form part of the enactment."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "aswini",
+              "rbi",
+              "gramin"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Internal aids must be reconciled with substantive text; a heading cannot normally override clear operative words."
+          }
+        ],
+        "wordCount": 232,
+        "source": "Generated revision question",
+        "topicIds": [
+          "internal"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "external": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on External aids to interpretation.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "External aids include prior law, historical background, legislative history, statements of objects and reasons, reports, dictionaries, international instruments and contemporaneous practice. They may help identify the mischief, technical meaning or purpose where legitimate."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a51"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The weight of each aid depends on its nature and relevance. Legislative speeches or reports cannot override enacted words; dictionaries must be used in context. International obligations may guide compatible construction but cannot automatically displace contrary domestic law."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kpv",
+              "pepper"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish internal aids contained in the enactment."
+          }
+        ],
+        "wordCount": 150,
+        "source": "Generated revision question",
+        "topicIds": [
+          "external"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain External aids to interpretation.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "External aids include prior law, historical background, legislative history, statements of objects and reasons, reports, dictionaries, international instruments and contemporaneous practice. They may help identify the mischief, technical meaning or purpose where legitimate."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a51"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The weight of each aid depends on its nature and relevance. Legislative speeches or reports cannot override enacted words; dictionaries must be used in context. International obligations may guide compatible construction but cannot automatically displace contrary domestic law."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kpv",
+              "pepper",
+              "desh",
+              "vishaka"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish internal aids contained in the enactment."
+          }
+        ],
+        "wordCount": 292,
+        "source": "Generated revision question",
+        "topicIds": [
+          "external"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "ejusdem": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Ejusdem generis.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Ejusdem generis means of the same kind. Where specific words form an identifiable class and are followed by general words, the general expression may be confined to that class if the context and legislative intention support it."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The rule requires an enumeration, a genuine genus, general words and absence of contrary intention. It does not apply where the specific items exhaust the class or are too heterogeneous to form a genus."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "amar",
+              "siddeshwari"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "It is a contextual aid, not a rigid restriction on every general phrase."
+          }
+        ],
+        "wordCount": 173,
+        "source": "Generated revision question",
+        "topicIds": [
+          "ejusdem"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Ejusdem generis.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Ejusdem generis means of the same kind. Where specific words form an identifiable class and are followed by general words, the general expression may be confined to that class if the context and legislative intention support it."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The rule requires an enumeration, a genuine genus, general words and absence of contrary intention. It does not apply where the specific items exhaust the class or are too heterogeneous to form a genus."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "amar",
+              "siddeshwari"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "It is a contextual aid, not a rigid restriction on every general phrase."
+          }
+        ],
+        "wordCount": 212,
+        "source": "Generated revision question",
+        "topicIds": [
+          "ejusdem"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "noscitur": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Noscitur a sociis.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Noscitur a sociis means a word is known by the company it keeps. Associated expressions can clarify an ambiguous term through their common context or purpose. It is broader than ejusdem generis and does not necessarily require a list followed by general words."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The rule cannot restrict a word where the statutory scheme deliberately gives it a broad meaning. Read associated words and the whole provision, then test the proposed meaning against statutory purpose."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "rohit",
+              "hospital"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish contextual association from an identifiable genus."
+          }
+        ],
+        "wordCount": 156,
+        "source": "Generated revision question",
+        "topicIds": [
+          "noscitur"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Noscitur a sociis.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Noscitur a sociis means a word is known by the company it keeps. Associated expressions can clarify an ambiguous term through their common context or purpose. It is broader than ejusdem generis and does not necessarily require a list followed by general words."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The rule cannot restrict a word where the statutory scheme deliberately gives it a broad meaning. Read associated words and the whole provision, then test the proposed meaning against statutory purpose."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "rohit",
+              "hospital"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish contextual association from an identifiable genus."
+          }
+        ],
+        "wordCount": 202,
+        "source": "Generated revision question",
+        "topicIds": [
+          "noscitur"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "special": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Generalia specialibus non derogant.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Generalia specialibus non derogant means general provisions do not ordinarily derogate from special provisions dealing with a particular subject. Where both can operate, the special rule governs its specific field while the general rule continues elsewhere."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "First attempt harmonious construction; if conflict remains, determine the scope, legislative intention, chronology and any express overriding language. A later general statute does not automatically repeal a special statute."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "jk",
+              "nagar"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish this rule from constitutional repugnancy between competent laws."
+          }
+        ],
+        "wordCount": 161,
+        "source": "Generated revision question",
+        "topicIds": [
+          "special"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Generalia specialibus non derogant.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Generalia specialibus non derogant means general provisions do not ordinarily derogate from special provisions dealing with a particular subject. Where both can operate, the special rule governs its specific field while the general rule continues elsewhere."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "First attempt harmonious construction; if conflict remains, determine the scope, legislative intention, chronology and any express overriding language. A later general statute does not automatically repeal a special statute."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "jk",
+              "nagar"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish this rule from constitutional repugnancy between competent laws."
+          }
+        ],
+        "wordCount": 201,
+        "source": "Generated revision question",
+        "topicIds": [
+          "special"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "mandatory": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Mandatory and directory provisions.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A mandatory requirement must be complied with for the legal consequence intended by the legislature; a directory requirement guides procedure without necessarily invalidating every departure. Shall and may are relevant but not conclusive."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g9",
+              "g10"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Consider purpose, consequences of non-compliance, protection of rights, statutory sanctions and overall scheme. For time limits, examine whether the statute confers extension or condonation power; courts cannot invent it."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "sharif",
+              "khub"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A provision may be mandatory in one respect and directory in another."
+          }
+        ],
+        "wordCount": 158,
+        "source": "Generated revision question",
+        "topicIds": [
+          "mandatory"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Mandatory and directory provisions.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A mandatory requirement must be complied with for the legal consequence intended by the legislature; a directory requirement guides procedure without necessarily invalidating every departure. Shall and may are relevant but not conclusive."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g9",
+              "g10"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Consider purpose, consequences of non-compliance, protection of rights, statutory sanctions and overall scheme. For time limits, examine whether the statute confers extension or condonation power; courts cannot invent it."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "sharif",
+              "khub",
+              "naz",
+              "bhikraj"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A provision may be mandatory in one respect and directory in another."
+          }
+        ],
+        "wordCount": 288,
+        "source": "Generated revision question",
+        "topicIds": [
+          "mandatory"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "waiver": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Absolute and qualified duties, waiver and impossibility.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Absolute duties must be performed according to their terms, while qualified duties operate subject to statutory conditions, reasonable steps or exceptions. The maxim that law does not compel the impossible may inform construction where the statute permits it."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g10"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Waiver is knowing relinquishment of a right, but mandatory public-interest duties cannot necessarily be waived by private agreement. Distinguish personal procedural benefits from public safeguards."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "naz",
+              "bhikraj"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Consider the statute's purpose, impossibility not caused by the claimant, and the remedy actually provided."
+          }
+        ],
+        "wordCount": 155,
+        "source": "Generated revision question",
+        "topicIds": [
+          "waiver"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Absolute and qualified duties, waiver and impossibility.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Absolute duties must be performed according to their terms, while qualified duties operate subject to statutory conditions, reasonable steps or exceptions. The maxim that law does not compel the impossible may inform construction where the statute permits it."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g10"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Waiver is knowing relinquishment of a right, but mandatory public-interest duties cannot necessarily be waived by private agreement. Distinguish personal procedural benefits from public safeguards."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "naz",
+              "bhikraj",
+              "sangram"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Consider the statute's purpose, impossibility not caused by the claimant, and the remedy actually provided."
+          }
+        ],
+        "wordCount": 236,
+        "source": "Generated revision question",
+        "topicIds": [
+          "waiver"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "casus": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Casus omissus and exceptional construction.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Casus omissus means a case omitted by legislation. Courts ordinarily cannot supply missing words or create provisions merely because the omission appears inconvenient. Exceptional modification may be justified only by compelling necessity apparent from the statute itself and a legally permissible construction."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Read the entire scheme before treating a gap as accidental. Distinguish correcting an obvious textual anomaly from creating a new right, burden or offence."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "padma",
+              "bhavnagar"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Equitable construction must remain consistent with legislative authority and separation of powers."
+          }
+        ],
+        "wordCount": 150,
+        "source": "Generated revision question",
+        "topicIds": [
+          "casus"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Casus omissus and exceptional construction.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Casus omissus means a case omitted by legislation. Courts ordinarily cannot supply missing words or create provisions merely because the omission appears inconvenient. Exceptional modification may be justified only by compelling necessity apparent from the statute itself and a legally permissible construction."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Read the entire scheme before treating a gap as accidental. Distinguish correcting an obvious textual anomaly from creating a new right, burden or offence."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "padma",
+              "bhavnagar"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Equitable construction must remain consistent with legislative authority and separation of powers."
+          }
+        ],
+        "wordCount": 196,
+        "source": "Generated revision question",
+        "topicIds": [
+          "casus"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "retrospective": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Retrospective operation and accrued rights.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A statute is presumed prospective where it creates new liabilities, burdens or impairs vested rights, unless retrospective operation is expressed or necessarily implied. Procedural changes may apply to pending matters depending on their nature, context and savings."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g6",
+              "a20"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Article 20(1) prohibits retrospective criminalisation and greater punishment. Distinguish true retrospectivity from application of new law to future consequences of past facts, and substantive rights from procedure."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "vatika",
+              "garikapati"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Examine commencement, transitional and saving provisions before applying an amendment."
+          }
+        ],
+        "wordCount": 153,
+        "source": "Generated revision question",
+        "topicIds": [
+          "retrospective"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Retrospective operation and accrued rights.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A statute is presumed prospective where it creates new liabilities, burdens or impairs vested rights, unless retrospective operation is expressed or necessarily implied. Procedural changes may apply to pending matters depending on their nature, context and savings."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g6",
+              "a20"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Article 20(1) prohibits retrospective criminalisation and greater punishment. Distinguish true retrospectivity from application of new law to future consequences of past facts, and substantive rights from procedure."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "vatika",
+              "garikapati",
+              "rattan"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Examine commencement, transitional and saving provisions before applying an amendment."
+          }
+        ],
+        "wordCount": 241,
+        "source": "Generated revision question",
+        "topicIds": [
+          "retrospective"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "repeal": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Express and implied repeal, savings.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Express repeal states that an earlier enactment is displaced; implied repeal arises only when provisions are irreconcilable or the later statute clearly replaces the field. Courts ordinarily prefer reconciliation to implied repeal."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g6",
+              "g8",
+              "g24"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Section 6 of the General Clauses Act preserves specified accrued rights, liabilities and proceedings unless contrary intention appears; Sections 8 and 24 address references and continuance of instruments in specified circumstances."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "mohar",
+              "zaver"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Examine express savings and the new scheme rather than assuming every prior action disappears."
+          }
+        ],
+        "wordCount": 162,
+        "source": "Generated revision question",
+        "topicIds": [
+          "repeal"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Express and implied repeal, savings.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Express repeal states that an earlier enactment is displaced; implied repeal arises only when provisions are irreconcilable or the later statute clearly replaces the field. Courts ordinarily prefer reconciliation to implied repeal."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g6",
+              "g8",
+              "g24"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Section 6 of the General Clauses Act preserves specified accrued rights, liabilities and proceedings unless contrary intention appears; Sections 8 and 24 address references and continuance of instruments in specified circumstances."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "mohar",
+              "zaver"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Examine express savings and the new scheme rather than assuming every prior action disappears."
+          }
+        ],
+        "wordCount": 196,
+        "source": "Generated revision question",
+        "topicIds": [
+          "repeal"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "commonlaw": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Presumption against change in common law.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "The presumption against alteration of common law assumes that established legal rights and principles are not displaced by ambiguous language without sufficient indication. It promotes continuity and legal certainty."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g6"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Clear statutory text, necessary implication and legislative purpose can rebut the presumption. Indian law must be interpreted in its own statutory and constitutional setting rather than blindly importing English common-law rules."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "garikapati",
+              "padma"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish repeal of legislation from modification of judge-made principles."
+          }
+        ],
+        "wordCount": 141,
+        "source": "Generated revision question",
+        "topicIds": [
+          "commonlaw"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Presumption against change in common law.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "The presumption against alteration of common law assumes that established legal rights and principles are not displaced by ambiguous language without sufficient indication. It promotes continuity and legal certainty."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g6"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Clear statutory text, necessary implication and legislative purpose can rebut the presumption. Indian law must be interpreted in its own statutory and constitutional setting rather than blindly importing English common-law rules."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "garikapati",
+              "padma"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish repeal of legislation from modification of judge-made principles."
+          }
+        ],
+        "wordCount": 190,
+        "source": "Generated revision question",
+        "topicIds": [
+          "commonlaw"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "jurisdiction": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Presumptions concerning jurisdiction.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Courts presume ordinary civil jurisdiction is not excluded unless express words or necessary implication indicate exclusion. Section 9 CPC embodies general civil jurisdiction subject to statutory bars. Special statutory forums may have exclusive jurisdiction within their assigned field."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "c9",
+              "a32"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Examine the scheme, adequacy of remedies, nature of finality clauses and whether the authority complied with fundamental statutory requirements. Constitutional judicial review cannot be eliminated by ordinary legislation."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "dhulabhai",
+              "secretary"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A new jurisdiction must rest on legal authority; courts cannot enlarge it merely for convenience."
+          }
+        ],
+        "wordCount": 161,
+        "source": "Generated revision question",
+        "topicIds": [
+          "jurisdiction"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Presumptions concerning jurisdiction.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Courts presume ordinary civil jurisdiction is not excluded unless express words or necessary implication indicate exclusion. Section 9 CPC embodies general civil jurisdiction subject to statutory bars. Special statutory forums may have exclusive jurisdiction within their assigned field."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "c9",
+              "a32"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Examine the scheme, adequacy of remedies, nature of finality clauses and whether the authority complied with fundamental statutory requirements. Constitutional judicial review cannot be eliminated by ordinary legislation."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "dhulabhai",
+              "secretary",
+              "lchandra"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A new jurisdiction must rest on legal authority; courts cannot enlarge it merely for convenience."
+          }
+        ],
+        "wordCount": 241,
+        "source": "Generated revision question",
+        "topicIds": [
+          "jurisdiction"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "contemporanea": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Contemporanea expositio.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Contemporanea expositio permits reliance on contemporaneous interpretation or long-standing official practice as an aid to understanding ambiguous legislation, particularly older statutes. It may indicate how the provision was understood near its enactment."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Administrative practice is not binding on courts and cannot override clear statutory language or constitutional rights."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "desh"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Its weight decreases where the practice is inconsistent, unlawful or unrelated to the provision's original context."
+          }
+        ],
+        "wordCount": 113,
+        "source": "Generated revision question",
+        "topicIds": [
+          "contemporanea"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Contemporanea expositio.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Contemporanea expositio permits reliance on contemporaneous interpretation or long-standing official practice as an aid to understanding ambiguous legislation, particularly older statutes. It may indicate how the provision was understood near its enactment."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Administrative practice is not binding on courts and cannot override clear statutory language or constitutional rights."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "desh"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Its weight decreases where the practice is inconsistent, unlawful or unrelated to the provision's original context."
+          }
+        ],
+        "wordCount": 131,
+        "source": "Generated revision question",
+        "topicIds": [
+          "contemporanea"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "territorial": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Territorial operation, Crown and foreign rights.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Article 245 allocates territorial legislative competence; Parliament may enact laws with extra-territorial operation subject to constitutional principles. State legislation ordinarily requires sufficient territorial nexus with the subject. The presumption against extra-territorial operation is applied with the text and competence rules."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a245"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Historical English presumptions concerning the Crown and foreigners depend on their legal setting and are not mechanically transferable to India. A statute may confer rights on foreigners where its language permits; constitutional rights vary by provision."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "gvk"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Examine territorial connection and express statutory reach."
+          }
+        ],
+        "wordCount": 128,
+        "source": "Generated revision question",
+        "topicIds": [
+          "territorial"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Territorial operation, Crown and foreign rights.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Article 245 allocates territorial legislative competence; Parliament may enact laws with extra-territorial operation subject to constitutional principles. State legislation ordinarily requires sufficient territorial nexus with the subject. The presumption against extra-territorial operation is applied with the text and competence rules."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a245"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Historical English presumptions concerning the Crown and foreigners depend on their legal setting and are not mechanically transferable to India. A statute may confer rights on foreigners where its language permits; constitutional rights vary by provision."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "gvk"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Examine territorial connection and express statutory reach."
+          }
+        ],
+        "wordCount": 144,
+        "source": "Generated revision question",
+        "topicIds": [
+          "territorial"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "international": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Presumption against violation of international law.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Courts prefer a construction consistent with international law where domestic language reasonably permits. Article 51 encourages respect for international law; treaties and conventions may inform interpretation, particularly in rights-related gaps."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a51"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "An unincorporated international obligation does not automatically override conflicting domestic legislation. Identify ratification, implementing law and constitutional authority."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "jolly",
+              "vishaka"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Use international materials as persuasive aids where appropriate while preserving the supremacy of applicable domestic law."
+          }
+        ],
+        "wordCount": 141,
+        "source": "Generated revision question",
+        "topicIds": [
+          "international"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Presumption against violation of international law.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Courts prefer a construction consistent with international law where domestic language reasonably permits. Article 51 encourages respect for international law; treaties and conventions may inform interpretation, particularly in rights-related gaps."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a51"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "An unincorporated international obligation does not automatically override conflicting domestic legislation. Identify ratification, implementing law and constitutional authority."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "jolly",
+              "vishaka"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Use international materials as persuasive aids where appropriate while preserving the supremacy of applicable domestic law."
+          }
+        ],
+        "wordCount": 188,
+        "source": "Generated revision question",
+        "topicIds": [
+          "international"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "constitutional": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Constitutional interpretation.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Constitutional interpretation differs from ordinary statutory interpretation because the Constitution is a supreme, enduring framework allocating powers and guaranteeing rights. Courts use text, structure, history, purpose, precedent and constitutional values."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a13",
+              "a21",
+              "a246"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A broad reading may be appropriate for fundamental rights, while competence disputes require careful examination of legislative entries. Constituent Assembly debates may assist but cannot replace enacted text."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "maneka",
+              "kesavananda"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Harmonise provisions and distinguish constitutional interpretation from amendment of the Constitution."
+          }
+        ],
+        "wordCount": 154,
+        "source": "Generated revision question",
+        "topicIds": [
+          "constitutional"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Constitutional interpretation.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Constitutional interpretation differs from ordinary statutory interpretation because the Constitution is a supreme, enduring framework allocating powers and guaranteeing rights. Courts use text, structure, history, purpose, precedent and constitutional values."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a13",
+              "a21",
+              "a246"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A broad reading may be appropriate for fundamental rights, while competence disputes require careful examination of legislative entries. Constituent Assembly debates may assist but cannot replace enacted text."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "maneka",
+              "kesavananda",
+              "burah"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Harmonise provisions and distinguish constitutional interpretation from amendment of the Constitution."
+          }
+        ],
+        "wordCount": 236,
+        "source": "Generated revision question",
+        "topicIds": [
+          "constitutional"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "pith": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Pith and substance.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "The doctrine of pith and substance determines legislative competence by examining a law's true nature, object, scope and effect. Incidental encroachment into another legislative field does not invalidate an enactment if its dominant character falls within the enacting legislature's competence."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a246"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Read the legislative lists broadly and identify the principal subject rather than relying solely on the law's title. The doctrine differs from repugnancy, which generally concerns competing valid laws on a Concurrent List subject."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "prafulla",
+              "bombay"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A colourable attempt to legislate beyond competence remains invalid."
+          }
+        ],
+        "wordCount": 158,
+        "source": "Generated revision question",
+        "topicIds": [
+          "pith"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Pith and substance.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "The doctrine of pith and substance determines legislative competence by examining a law's true nature, object, scope and effect. Incidental encroachment into another legislative field does not invalidate an enactment if its dominant character falls within the enacting legislature's competence."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a246"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Read the legislative lists broadly and identify the principal subject rather than relying solely on the law's title. The doctrine differs from repugnancy, which generally concerns competing valid laws on a Concurrent List subject."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "prafulla",
+              "bombay"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "A colourable attempt to legislate beyond competence remains invalid."
+          }
+        ],
+        "wordCount": 191,
+        "source": "Generated revision question",
+        "topicIds": [
+          "pith"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "residuary": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Residuary legislative power.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Article 248 and Union List Entry 97 confer residuary legislative power on Parliament for matters not enumerated in the State or Concurrent Lists, subject to constitutional provisions including the special GST framework. Residuary power enables legislation on new or unallocated subjects."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a248",
+              "a246"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Before invoking it, determine whether the matter falls within an existing legislative entry read broadly. Distinguish the nature of a tax from the general subject of regulation."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "dhillon"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Residuary competence does not remove constitutional limitations or fundamental-rights requirements."
+          }
+        ],
+        "wordCount": 135,
+        "source": "Generated revision question",
+        "topicIds": [
+          "residuary"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Residuary legislative power.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Article 248 and Union List Entry 97 confer residuary legislative power on Parliament for matters not enumerated in the State or Concurrent Lists, subject to constitutional provisions including the special GST framework. Residuary power enables legislation on new or unallocated subjects."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a248",
+              "a246"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Before invoking it, determine whether the matter falls within an existing legislative entry read broadly. Distinguish the nature of a tax from the general subject of regulation."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "dhillon"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Residuary competence does not remove constitutional limitations or fundamental-rights requirements."
+          }
+        ],
+        "wordCount": 151,
+        "source": "Generated revision question",
+        "topicIds": [
+          "residuary"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "repugnancy": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Repugnancy and occupied field.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Article 254 governs inconsistency between State and Parliamentary laws on Concurrent List matters. Repugnancy may arise from direct conflict or where Parliament validly intends exhaustive occupation of the relevant field such that simultaneous operation is incompatible."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a254",
+              "a246"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Union law ordinarily prevails to the extent of inconsistency. A State law reserved for and receiving Presidential assent may prevail in that State under Article 254(2), subject to Parliament's later power to override."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "karunanidhi",
+              "tika"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish repugnancy from lack of legislative competence and mere overlapping subject matter."
+          }
+        ],
+        "wordCount": 163,
+        "source": "Generated revision question",
+        "topicIds": [
+          "repugnancy"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Repugnancy and occupied field.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Article 254 governs inconsistency between State and Parliamentary laws on Concurrent List matters. Repugnancy may arise from direct conflict or where Parliament validly intends exhaustive occupation of the relevant field such that simultaneous operation is incompatible."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a254",
+              "a246"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Union law ordinarily prevails to the extent of inconsistency. A State law reserved for and receiving Presidential assent may prevail in that State under Article 254(2), subject to Parliament's later power to override."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "karunanidhi",
+              "tika"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish repugnancy from lack of legislative competence and mere overlapping subject matter."
+          }
+        ],
+        "wordCount": 203,
+        "source": "Generated revision question",
+        "topicIds": [
+          "repugnancy"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "amendment": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Amending power and Directive Principles.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Article 368 provides the constitutional amendment procedure. Parliament's amending power is subject to the basic-structure doctrine; it cannot destroy essential features of the Constitution. Fundamental rights and Directive Principles must be interpreted in harmony."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a368",
+              "a37"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Directive Principles are non-justiciable under Article 37 but fundamental in governance. They guide interpretation without automatically overriding enforceable rights."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kesavananda",
+              "minerva"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish constitutional amendment from ordinary legislation and from judicial interpretation; different standards of review apply."
+          }
+        ],
+        "wordCount": 147,
+        "source": "Generated revision question",
+        "topicIds": [
+          "amendment"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Amending power and Directive Principles.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Article 368 provides the constitutional amendment procedure. Parliament's amending power is subject to the basic-structure doctrine; it cannot destroy essential features of the Constitution. Fundamental rights and Directive Principles must be interpreted in harmony."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a368",
+              "a37"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Directive Principles are non-justiciable under Article 37 but fundamental in governance. They guide interpretation without automatically overriding enforceable rights."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kesavananda",
+              "minerva"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish constitutional amendment from ordinary legislation and from judicial interpretation; different standards of review apply."
+          }
+        ],
+        "wordCount": 181,
+        "source": "Generated revision question",
+        "topicIds": [
+          "amendment"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "stare": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Stare decisis and overruling.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Stare decisis promotes consistency through binding precedent. Article 141 makes law declared by the Supreme Court binding on all courts in India; the binding element is the ratio decidendi, not every observation. Bench strength and hierarchy determine authority."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a141",
+              "a142",
+              "a143"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A case may be distinguished on material facts, and a competent larger bench may overrule a precedent. Prospective overruling may limit temporal consequences in appropriate cases."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "central",
+              "antulay"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Advisory opinions and obiter dicta have their own precedential significance; distinguish overruling from reversal on appeal."
+          }
+        ],
+        "wordCount": 175,
+        "source": "Generated revision question",
+        "topicIds": [
+          "stare"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Stare decisis and overruling.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Stare decisis promotes consistency through binding precedent. Article 141 makes law declared by the Supreme Court binding on all courts in India; the binding element is the ratio decidendi, not every observation. Bench strength and hierarchy determine authority."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a141",
+              "a142",
+              "a143"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A case may be distinguished on material facts, and a competent larger bench may overrule a precedent. Prospective overruling may limit temporal consequences in appropriate cases."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "central",
+              "antulay",
+              "golak",
+              "bengal"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Advisory opinions and obiter dicta have their own precedential significance; distinguish overruling from reversal on appeal."
+          }
+        ],
+        "wordCount": 308,
+        "source": "Generated revision question",
+        "topicIds": [
+          "stare"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "activism": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Judicial activism and creativity.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Judicial activism refers to an active judicial approach to protecting rights, enforcing public duties and providing effective remedies, particularly where ordinary mechanisms fail. Articles 32 and 226 enable rights enforcement, and Article 142 empowers the Supreme Court to do complete justice within constitutional limits."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a32",
+              "a142",
+              "a21"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Activism can advance constitutional values through PIL, interpretation and interim guidelines, but cannot authorise disregard of statute or assumption of legislative and executive functions. Evaluate both protection of rights and institutional competence."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "vishaka",
+              "maneka"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish purposive interpretation from judicial legislation."
+          }
+        ],
+        "wordCount": 166,
+        "source": "Generated revision question",
+        "topicIds": [
+          "activism"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Judicial activism and creativity.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Judicial activism refers to an active judicial approach to protecting rights, enforcing public duties and providing effective remedies, particularly where ordinary mechanisms fail. Articles 32 and 226 enable rights enforcement, and Article 142 empowers the Supreme Court to do complete justice within constitutional limits."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a32",
+              "a142",
+              "a21"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Activism can advance constitutional values through PIL, interpretation and interim guidelines, but cannot authorise disregard of statute or assumption of legislative and executive functions. Evaluate both protection of rights and institutional competence."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "vishaka",
+              "maneka",
+              "antulay"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish purposive interpretation from judicial legislation."
+          }
+        ],
+        "wordCount": 259,
+        "source": "Generated revision question",
+        "topicIds": [
+          "activism"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "restraint": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Judicial restraint and juristic approaches.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Judicial restraint emphasises respect for enacted text, precedent, separation of powers and institutional competence. Courts ordinarily avoid substituting policy choices for those of elected or specialised authorities unless constitutional or statutory limits are breached."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a141",
+              "a142"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Restraint is not abdication of judicial review. Legalism stresses text and established doctrine; purposive and creative approaches address context and practical consequences within law."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "asif",
+              "divmanager"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The proper approach balances effective rights enforcement with respect for legislative authority."
+          }
+        ],
+        "wordCount": 147,
+        "source": "Generated revision question",
+        "topicIds": [
+          "restraint"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Judicial restraint and juristic approaches.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Judicial restraint emphasises respect for enacted text, precedent, separation of powers and institutional competence. Courts ordinarily avoid substituting policy choices for those of elected or specialised authorities unless constitutional or statutory limits are breached."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a141",
+              "a142"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Restraint is not abdication of judicial review. Legalism stresses text and established doctrine; purposive and creative approaches address context and practical consequences within law."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "asif",
+              "divmanager",
+              "padma"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The proper approach balances effective rights enforcement with respect for legislative authority."
+          }
+        ],
+        "wordCount": 234,
+        "source": "Generated revision question",
+        "topicIds": [
+          "restraint"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "legislation": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Principles of legislation: civil code.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Principles of civil legislation include clarity, accessibility, predictability, consistency, fairness and enforceability. Civil law should define rights, duties, transactions and remedies in a way that promotes social order while protecting legitimate interests."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a14",
+              "a37"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Good legislation identifies the problem, selects proportionate means, considers consequences and provides workable enforcement and transitional rules. Utility and justice should be balanced against certainty and individual rights."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "sangram",
+              "rbi"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish substantive rights from procedural mechanisms and avoid unnecessary ambiguity."
+          }
+        ],
+        "wordCount": 150,
+        "source": "Generated revision question",
+        "topicIds": [
+          "legislation"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Principles of legislation: civil code.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Principles of civil legislation include clarity, accessibility, predictability, consistency, fairness and enforceability. Civil law should define rights, duties, transactions and remedies in a way that promotes social order while protecting legitimate interests."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a14",
+              "a37"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Good legislation identifies the problem, selects proportionate means, considers consequences and provides workable enforcement and transitional rules. Utility and justice should be balanced against certainty and individual rights."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "sangram",
+              "rbi"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish substantive rights from procedural mechanisms and avoid unnecessary ambiguity."
+          }
+        ],
+        "wordCount": 186,
+        "source": "Generated revision question",
+        "topicIds": [
+          "legislation"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "punishment": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Principles of penal legislation and punishments.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Penal legislation should satisfy legality, clarity, culpability, proportionality and fair procedure. Punishment may pursue deterrence, prevention, retribution, rehabilitation and protection of society; its severity should reflect the offence and lawful sentencing principles."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a20",
+              "a21",
+              "b4"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Articles 20 and 21 constrain penal power. Legislation should define offences and penalties clearly, avoid retrospective punishment and provide procedural safeguards."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "mithu",
+              "rattan"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Strict construction protects against punishment by implication but does not defeat clear statutory language."
+          }
+        ],
+        "wordCount": 149,
+        "source": "Generated revision question",
+        "topicIds": [
+          "punishment"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Principles of penal legislation and punishments.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Penal legislation should satisfy legality, clarity, culpability, proportionality and fair procedure. Punishment may pursue deterrence, prevention, retribution, rehabilitation and protection of society; its severity should reflect the offence and lawful sentencing principles."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "a20",
+              "a21",
+              "b4"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Articles 20 and 21 constrain penal power. Legislation should define offences and penalties clearly, avoid retrospective punishment and provide procedural safeguards."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "mithu",
+              "rattan",
+              "toll"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Strict construction protects against punishment by implication but does not defeat clear statutory language."
+          }
+        ],
+        "wordCount": 239,
+        "source": "Generated revision question",
+        "topicIds": [
+          "punishment"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "codifying": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Codifying, consolidating and amending statutes.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A codifying statute systematically states law on a subject; a consolidating statute brings existing enactments together; an amending statute changes specified provisions. The enacted text and scheme govern, while prior law may help identify the intended change where legally relevant."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g6",
+              "g8",
+              "g24"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Do not assume consolidation necessarily changes substantive rights or amendment necessarily clarifies earlier law. Repeal, commencement and saving provisions determine transition."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "mohar",
+              "zaver"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Read amended and unamended provisions as a coherent whole and distinguish substantive from procedural change."
+          }
+        ],
+        "wordCount": 161,
+        "source": "Generated revision question",
+        "topicIds": [
+          "codifying"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Codifying, consolidating and amending statutes.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A codifying statute systematically states law on a subject; a consolidating statute brings existing enactments together; an amending statute changes specified provisions. The enacted text and scheme govern, while prior law may help identify the intended change where legally relevant."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g6",
+              "g8",
+              "g24"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Do not assume consolidation necessarily changes substantive rights or amendment necessarily clarifies earlier law. Repeal, commencement and saving provisions determine transition."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "mohar",
+              "zaver"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Read amended and unamended provisions as a coherent whole and distinguish substantive from procedural change."
+          }
+        ],
+        "wordCount": 195,
+        "source": "Generated revision question",
+        "topicIds": [
+          "codifying"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "prevent": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Construction to prevent evasion and abuse.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Construction to prevent evasion or abuse seeks to give effective operation to a statute so that formal devices cannot defeat its lawful purpose. Courts may consider substance, context and consequences when choosing between permissible readings."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A person should not ordinarily gain advantage from their own wrong where the law supports that principle. However, anti-evasion interpretation cannot create an offence, tax or power absent statutory authority."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kpv",
+              "heydon"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish legitimate use of a legal option from a sham or prohibited evasion."
+          }
+        ],
+        "wordCount": 149,
+        "source": "Generated revision question",
+        "topicIds": [
+          "prevent"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Construction to prevent evasion and abuse.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Construction to prevent evasion or abuse seeks to give effective operation to a statute so that formal devices cannot defeat its lawful purpose. Courts may consider substance, context and consequences when choosing between permissible readings."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "g3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A person should not ordinarily gain advantage from their own wrong where the law supports that principle. However, anti-evasion interpretation cannot create an offence, tax or power absent statutory authority."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kpv",
+              "heydon",
+              "tirath"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish legitimate use of a legal option from a sham or prohibited evasion."
+          }
+        ],
+        "wordCount": 240,
+        "source": "Generated revision question",
+        "topicIds": [
+          "prevent"
+        ],
+        "kind": "compact model answer"
+      }
+    }
+  },
+  "questions": [
+    {
+      "part": "B",
+      "prompt": "Discuss the Mischief Rule and Golden Rule of Interpretation.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Heydon's Case identifies four questions: what was the prior law, what defect or mischief existed, what remedy the legislature provided, and the reason for that remedy. Courts adopt a construction suppressing the mischief and advancing the remedy within the statutory language."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "g3"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "The approach is useful where literal alternatives would undermine the reform intended by the enactment. Prior law and statutory history may assist. It does not permit courts to invent a new remedy beyond the text."
+        },
+        {
+          "heading": "Golden rule and avoidance of absurdity",
+          "text": "The golden rule modifies the ordinary meaning only so far as necessary to avoid absurdity, inconsistency or repugnance that the legislature cannot reasonably have intended. It preserves the enacted scheme rather than authorising free judicial amendment. First identify the ordinary reading and demonstrate the absurd consequence; then choose a permissible construction that avoids it. Distinguish the golden rule from the mischief rule, which concentrates on the defect in prior law and statutory remedy. Mere hardship does not justify rewriting clear text."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "heydon",
+            "smith",
+            "bengal",
+            "grey"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish the mischief rule from the broader purposive approach."
+        }
+      ],
+      "wordCount": 385,
+      "source": "Assignment I",
+      "topicIds": [
+        "mischief",
+        "golden"
+      ],
+      "kind": "compact model answer",
+      "id": "q01",
+      "topic": "mischief"
+    },
+    {
+      "part": "B",
+      "prompt": "Explain the different internal and external aids to construction of statutes.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Internal aids are materials contained within the statute: long and short titles, preamble, definitions, headings, marginal notes where appropriate, provisos, explanations, illustrations, schedules and punctuation. They help identify scope, purpose and contextual meaning."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "g3",
+            "a51"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "A definition may be exhaustive or inclusive; a proviso ordinarily qualifies the main provision; an explanation clarifies rather than automatically enlarges it. Schedules may form part of the enactment."
+        },
+        {
+          "heading": "External aids to interpretation",
+          "text": "External aids include prior law, historical background, legislative history, statements of objects and reasons, reports, dictionaries, international instruments and contemporaneous practice. They may help identify the mischief, technical meaning or purpose where legitimate. The weight of each aid depends on its nature and relevance. Legislative speeches or reports cannot override enacted words; dictionaries must be used in context. International obligations may guide compatible construction but cannot automatically displace contrary domestic law. Distinguish internal aids contained in the enactment."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "aswini",
+            "rbi",
+            "gramin",
+            "kpv"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Internal aids must be reconciled with substantive text; a heading cannot normally override clear operative words."
+        }
+      ],
+      "wordCount": 365,
+      "source": "Assignment I",
+      "topicIds": [
+        "internal",
+        "external"
+      ],
+      "kind": "compact model answer",
+      "id": "q02",
+      "topic": "internal"
+    },
+    {
+      "part": "A",
+      "prompt": "Mischief Rule",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Heydon's Case identifies four questions: what was the prior law, what defect or mischief existed, what remedy the legislature provided, and the reason for that remedy. Courts adopt a construction suppressing the mischief and advancing the remedy within the statutory language."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "g3"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "The approach is useful where literal alternatives would undermine the reform intended by the enactment. Prior law and statutory history may assist. It does not permit courts to invent a new remedy beyond the text."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "heydon",
+            "smith"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish the mischief rule from the broader purposive approach."
+        }
+      ],
+      "wordCount": 159,
+      "source": "Assignment I",
+      "topicIds": [
+        "mischief"
+      ],
+      "kind": "compact model answer",
+      "id": "q03",
+      "topic": "mischief"
+    },
+    {
+      "part": "A",
+      "prompt": "Literal Construction",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "The literal or primary rule gives statutory words their ordinary grammatical meaning, or their technical meaning where the context requires it. Clear language read in its statutory context ordinarily governs even if a different rule might appear more convenient."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "g3"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Read the whole provision, definitions and related sections before declaring a word plain. Avoid adding or deleting words; resort to other interpretive principles where ambiguity, absurdity or conflicting provisions genuinely arise."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "sussex",
+            "kanai"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Literal construction is not isolated dictionary reading."
+        }
+      ],
+      "wordCount": 147,
+      "source": "Assignment I",
+      "topicIds": [
+        "literal"
+      ],
+      "kind": "compact model answer",
+      "id": "q04",
+      "topic": "literal"
+    },
+    {
+      "part": "A",
+      "prompt": "Judicial Activism",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Judicial activism refers to an active judicial approach to protecting rights, enforcing public duties and providing effective remedies, particularly where ordinary mechanisms fail. Articles 32 and 226 enable rights enforcement, and Article 142 empowers the Supreme Court to do complete justice within constitutional limits."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "a32",
+            "a142",
+            "a21"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Activism can advance constitutional values through PIL, interpretation and interim guidelines, but cannot authorise disregard of statute or assumption of legislative and executive functions. Evaluate both protection of rights and institutional competence."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "vishaka",
+            "maneka"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish purposive interpretation from judicial legislation."
+        }
+      ],
+      "wordCount": 166,
+      "source": "Assignment I",
+      "topicIds": [
+        "activism"
+      ],
+      "kind": "compact model answer",
+      "id": "q05",
+      "topic": "activism"
+    },
+    {
+      "part": "A",
+      "prompt": "Stare decisis",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Stare decisis promotes consistency through binding precedent. Article 141 makes law declared by the Supreme Court binding on all courts in India; the binding element is the ratio decidendi, not every observation. Bench strength and hierarchy determine authority."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "a141",
+            "a142",
+            "a143"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "A case may be distinguished on material facts, and a competent larger bench may overrule a precedent. Prospective overruling may limit temporal consequences in appropriate cases."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "central",
+            "antulay"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Advisory opinions and obiter dicta have their own precedential significance; distinguish overruling from reversal on appeal."
+        }
+      ],
+      "wordCount": 175,
+      "source": "Assignment I",
+      "topicIds": [
+        "stare"
+      ],
+      "kind": "compact model answer",
+      "id": "q06",
+      "topic": "stare"
+    },
+    {
+      "part": "B",
+      "prompt": "Explain the concept of Judicial Activism with reference cases.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Judicial activism refers to an active judicial approach to protecting rights, enforcing public duties and providing effective remedies, particularly where ordinary mechanisms fail. Articles 32 and 226 enable rights enforcement, and Article 142 empowers the Supreme Court to do complete justice within constitutional limits."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "a32",
+            "a142",
+            "a21"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Activism can advance constitutional values through PIL, interpretation and interim guidelines, but cannot authorise disregard of statute or assumption of legislative and executive functions. Evaluate both protection of rights and institutional competence."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "vishaka",
+            "maneka",
+            "antulay"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish purposive interpretation from judicial legislation."
+        }
+      ],
+      "wordCount": 259,
+      "source": "Assignment II",
+      "topicIds": [
+        "activism"
+      ],
+      "kind": "compact model answer",
+      "id": "q07",
+      "topic": "activism"
+    },
+    {
+      "part": "B",
+      "prompt": "Beneficial construction is a tendency rather than rule — Discuss.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Beneficial construction gives welfare, remedial and protective statutes a liberal interpretation that advances their intended benefits. Restrictive construction limits a provision to its proper scope, particularly where a broader reading would impose burdens without legal authority."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "g3"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Beneficial construction is a tendency rather than an absolute rule. Courts cannot extend benefits to persons plainly excluded by statute or disregard conditions imposed by legislature."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "workmen",
+            "bshah",
+            "regional"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Compare competing readings, identify the protected class and choose a legally permissible interpretation advancing the remedy."
+        }
+      ],
+      "wordCount": 242,
+      "source": "Assignment II",
+      "topicIds": [
+        "beneficial"
+      ],
+      "kind": "compact model answer",
+      "id": "q08",
+      "topic": "beneficial"
+    },
+    {
+      "part": "A",
+      "prompt": "Judicial Restraint",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Judicial restraint emphasises respect for enacted text, precedent, separation of powers and institutional competence. Courts ordinarily avoid substituting policy choices for those of elected or specialised authorities unless constitutional or statutory limits are breached."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "a141",
+            "a142"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Restraint is not abdication of judicial review. Legalism stresses text and established doctrine; purposive and creative approaches address context and practical consequences within law."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "asif",
+            "divmanager"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The proper approach balances effective rights enforcement with respect for legislative authority."
+        }
+      ],
+      "wordCount": 147,
+      "source": "Assignment II",
+      "topicIds": [
+        "restraint"
+      ],
+      "kind": "compact model answer",
+      "id": "q09",
+      "topic": "restraint"
+    },
+    {
+      "part": "A",
+      "prompt": "Judicial activism",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Judicial activism refers to an active judicial approach to protecting rights, enforcing public duties and providing effective remedies, particularly where ordinary mechanisms fail. Articles 32 and 226 enable rights enforcement, and Article 142 empowers the Supreme Court to do complete justice within constitutional limits."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "a32",
+            "a142",
+            "a21"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Activism can advance constitutional values through PIL, interpretation and interim guidelines, but cannot authorise disregard of statute or assumption of legislative and executive functions. Evaluate both protection of rights and institutional competence."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "vishaka",
+            "maneka"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish purposive interpretation from judicial legislation."
+        }
+      ],
+      "wordCount": 166,
+      "source": "Assignment II",
+      "topicIds": [
+        "activism"
+      ],
+      "kind": "compact model answer",
+      "id": "q10",
+      "topic": "activism"
+    },
+    {
+      "part": "A",
+      "prompt": "Retrospective operation of Statutes",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "A statute is presumed prospective where it creates new liabilities, burdens or impairs vested rights, unless retrospective operation is expressed or necessarily implied. Procedural changes may apply to pending matters depending on their nature, context and savings."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "g6",
+            "a20"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Article 20(1) prohibits retrospective criminalisation and greater punishment. Distinguish true retrospectivity from application of new law to future consequences of past facts, and substantive rights from procedure."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "vatika",
+            "garikapati"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Examine commencement, transitional and saving provisions before applying an amendment."
+        }
+      ],
+      "wordCount": 153,
+      "source": "Assignment II",
+      "topicIds": [
+        "retrospective"
+      ],
+      "kind": "compact model answer",
+      "id": "q11",
+      "topic": "retrospective"
+    },
+    {
+      "part": "A",
+      "prompt": "Mens rea in Statutory Offences",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Mens rea is the guilty mental element of an offence. Courts ordinarily presume that a statutory offence requires an appropriate mental element unless express language or necessary implication excludes it. The wording, object, penalty and regulatory context help determine legislative intention."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "b14"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Strict-liability offences may be justified by statutory policy, but exclusion is not presumed merely because an Act is regulatory. Identify the prohibited act, specified mental state and available exceptions."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "nathulal",
+            "mayor"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish absence of knowledge, mistake of fact and statutory defences from ignorance of law."
+        }
+      ],
+      "wordCount": 157,
+      "source": "Assignment II",
+      "topicIds": [
+        "mensrea"
+      ],
+      "kind": "compact model answer",
+      "id": "q12",
+      "topic": "mensrea"
+    },
+    {
+      "part": "A",
+      "prompt": "Common Law",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "The presumption against alteration of common law assumes that established legal rights and principles are not displaced by ambiguous language without sufficient indication. It promotes continuity and legal certainty."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "g6"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Clear statutory text, necessary implication and legislative purpose can rebut the presumption. Indian law must be interpreted in its own statutory and constitutional setting rather than blindly importing English common-law rules."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "garikapati",
+            "padma"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish repeal of legislation from modification of judge-made principles."
+        }
+      ],
+      "wordCount": 141,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "commonlaw"
+      ],
+      "kind": "compact model answer",
+      "id": "q13",
+      "topic": "commonlaw"
+    },
+    {
+      "part": "A",
+      "prompt": "Basic structure",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Article 368 provides the constitutional amendment procedure. Parliament's amending power is subject to the basic-structure doctrine; it cannot destroy essential features of the Constitution. Fundamental rights and Directive Principles must be interpreted in harmony."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "a368",
+            "a37"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Directive Principles are non-justiciable under Article 37 but fundamental in governance. They guide interpretation without automatically overriding enforceable rights."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "kesavananda",
+            "minerva"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish constitutional amendment from ordinary legislation and from judicial interpretation; different standards of review apply."
+        }
+      ],
+      "wordCount": 147,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "amendment"
+      ],
+      "kind": "compact model answer",
+      "id": "q14",
+      "topic": "amendment"
+    },
+    {
+      "part": "A",
+      "prompt": "Mens Rea",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Mens rea is the guilty mental element of an offence. Courts ordinarily presume that a statutory offence requires an appropriate mental element unless express language or necessary implication excludes it. The wording, object, penalty and regulatory context help determine legislative intention."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "b14"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Strict-liability offences may be justified by statutory policy, but exclusion is not presumed merely because an Act is regulatory. Identify the prohibited act, specified mental state and available exceptions."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "nathulal",
+            "mayor"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish absence of knowledge, mistake of fact and statutory defences from ignorance of law."
+        }
+      ],
+      "wordCount": 157,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "mensrea"
+      ],
+      "kind": "compact model answer",
+      "id": "q15",
+      "topic": "mensrea"
+    },
+    {
+      "part": "A",
+      "prompt": "Literal Construction",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "The literal or primary rule gives statutory words their ordinary grammatical meaning, or their technical meaning where the context requires it. Clear language read in its statutory context ordinarily governs even if a different rule might appear more convenient."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "g3"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Read the whole provision, definitions and related sections before declaring a word plain. Avoid adding or deleting words; resort to other interpretive principles where ambiguity, absurdity or conflicting provisions genuinely arise."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "sussex",
+            "kanai"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Literal construction is not isolated dictionary reading."
+        }
+      ],
+      "wordCount": 147,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "literal"
+      ],
+      "kind": "compact model answer",
+      "id": "q16",
+      "topic": "literal"
+    },
+    {
+      "part": "A",
+      "prompt": "Repugnancy",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Article 254 governs inconsistency between State and Parliamentary laws on Concurrent List matters. Repugnancy may arise from direct conflict or where Parliament validly intends exhaustive occupation of the relevant field such that simultaneous operation is incompatible."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "a254",
+            "a246"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Union law ordinarily prevails to the extent of inconsistency. A State law reserved for and receiving Presidential assent may prevail in that State under Article 254(2), subject to Parliament's later power to override."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "karunanidhi",
+            "tika"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish repugnancy from lack of legislative competence and mere overlapping subject matter."
+        }
+      ],
+      "wordCount": 163,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "repugnancy"
+      ],
+      "kind": "compact model answer",
+      "id": "q17",
+      "topic": "repugnancy"
+    },
+    {
+      "part": "B",
+      "prompt": "Strict Construction of Penal Statutes.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Penal statutes must define prohibited conduct with sufficient certainty; no person should be punished by extending an offence through doubtful implication. Courts first apply ordinary meaning, context and legislative purpose. If two genuinely reasonable interpretations remain, the one favouring the accused is ordinarily preferred."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "a20",
+            "b14"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Strict construction does not mean artificially narrowing plain words or defeating the statutory object. Article 20(1) prohibits retrospective criminalisation and greater retrospective punishment."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "toll",
+            "nathulal",
+            "sweet",
+            "mayor"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish substantive offences and penalties from procedural provisions and legally recognised general exceptions."
+        }
+      ],
+      "wordCount": 291,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "penal"
+      ],
+      "kind": "compact model answer",
+      "id": "q18",
+      "topic": "penal"
+    },
+    {
+      "part": "B",
+      "prompt": "How can Mens rea be presumed in Statutory offences? Give illustrations.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Mens rea is the guilty mental element of an offence. Courts ordinarily presume that a statutory offence requires an appropriate mental element unless express language or necessary implication excludes it. The wording, object, penalty and regulatory context help determine legislative intention."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "b14"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Strict-liability offences may be justified by statutory policy, but exclusion is not presumed merely because an Act is regulatory. Identify the prohibited act, specified mental state and available exceptions."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "nathulal",
+            "mayor",
+            "sherras",
+            "sweet"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish absence of knowledge, mistake of fact and statutory defences from ignorance of law."
+        }
+      ],
+      "wordCount": 288,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "mensrea"
+      ],
+      "kind": "compact model answer",
+      "id": "q19",
+      "topic": "mensrea"
+    },
+    {
+      "part": "A",
+      "prompt": "Construction",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Interpretation ascertains the meaning of enacted words; construction determines their legal effect when applied to facts or when implications must be drawn. The terms frequently overlap in judicial practice. The task is to ascertain legislative intention through text, context, purpose and established rules."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "g3"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Begin with enacted language, definitions and statutory scheme. Courts may resolve ambiguity or harmonise provisions but do not ordinarily legislate by supplying omissions."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "kanai",
+            "rbi"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish identifying meaning from determining consequences in a particular case."
+        }
+      ],
+      "wordCount": 153,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "intro"
+      ],
+      "kind": "compact model answer",
+      "id": "q20",
+      "topic": "intro"
+    },
+    {
+      "part": "A",
+      "prompt": "Judicial Restraint",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Judicial restraint emphasises respect for enacted text, precedent, separation of powers and institutional competence. Courts ordinarily avoid substituting policy choices for those of elected or specialised authorities unless constitutional or statutory limits are breached."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "a141",
+            "a142"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Restraint is not abdication of judicial review. Legalism stresses text and established doctrine; purposive and creative approaches address context and practical consequences within law."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "asif",
+            "divmanager"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The proper approach balances effective rights enforcement with respect for legislative authority."
+        }
+      ],
+      "wordCount": 147,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "restraint"
+      ],
+      "kind": "compact model answer",
+      "id": "q21",
+      "topic": "restraint"
+    },
+    {
+      "part": "A",
+      "prompt": "Statute",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "A statute is a law enacted by a competent legislature in accordance with constitutional procedure. It may be public or private, substantive or procedural, codifying, consolidating, amending, remedial or penal. Statutes differ from judge-made common law and subordinate legislation made under delegated authority. Their binding force depends on legislative competence, constitutional validity, commencement and applicability. Interpretation determines meaning through text, definitions, context, purpose and recognised interpretive principles. A statute must be read as a whole, with amendments and saving provisions where relevant."
+        },
+        {
+          "heading": "Statutory foundation",
+          "sections": [
+            "a13",
+            "a245",
+            "g6"
+          ]
+        }
+      ],
+      "wordCount": 101,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "intro"
+      ],
+      "kind": "compact model answer",
+      "id": "q22",
+      "topic": "intro"
+    },
+    {
+      "part": "A",
+      "prompt": "Ejusdem generis",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Ejusdem generis means of the same kind. Where specific words form an identifiable class and are followed by general words, the general expression may be confined to that class if the context and legislative intention support it."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "g3"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "The rule requires an enumeration, a genuine genus, general words and absence of contrary intention. It does not apply where the specific items exhaust the class or are too heterogeneous to form a genus."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "amar",
+            "siddeshwari"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "It is a contextual aid, not a rigid restriction on every general phrase."
+        }
+      ],
+      "wordCount": 173,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "ejusdem"
+      ],
+      "kind": "compact model answer",
+      "id": "q23",
+      "topic": "ejusdem"
+    },
+    {
+      "part": "A",
+      "prompt": "Primary Rule",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "The literal or primary rule gives statutory words their ordinary grammatical meaning, or their technical meaning where the context requires it. Clear language read in its statutory context ordinarily governs even if a different rule might appear more convenient."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "g3"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Read the whole provision, definitions and related sections before declaring a word plain. Avoid adding or deleting words; resort to other interpretive principles where ambiguity, absurdity or conflicting provisions genuinely arise."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "sussex",
+            "kanai"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Literal construction is not isolated dictionary reading."
+        }
+      ],
+      "wordCount": 147,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "literal"
+      ],
+      "kind": "compact model answer",
+      "id": "q24",
+      "topic": "literal"
+    },
+    {
+      "part": "B",
+      "prompt": "Examine the scope and various kinds of presumptions adopted by the Judiciary.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Courts presume ordinary civil jurisdiction is not excluded unless express words or necessary implication indicate exclusion. Section 9 CPC embodies general civil jurisdiction subject to statutory bars. Special statutory forums may have exclusive jurisdiction within their assigned field."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "c9",
+            "a32",
+            "g6",
+            "a51",
+            "a20",
+            "g9",
+            "g10"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Examine the scheme, adequacy of remedies, nature of finality clauses and whether the authority complied with fundamental statutory requirements. Constitutional judicial review cannot be eliminated by ordinary legislation."
+        },
+        {
+          "heading": "Presumption against change in common law",
+          "text": "The presumption against alteration of common law assumes that established legal rights and principles are not displaced by ambiguous language without sufficient indication. It promotes continuity and legal certainty."
+        },
+        {
+          "heading": "Presumption against violation of international law",
+          "text": "Courts prefer a construction consistent with international law where domestic language reasonably permits. Article 51 encourages respect for international law; treaties and conventions may inform interpretation, particularly in rights-related gaps."
+        },
+        {
+          "heading": "Retrospective operation and accrued rights",
+          "text": "A statute is presumed prospective where it creates new liabilities, burdens or impairs vested rights, unless retrospective operation is expressed or necessarily implied. Procedural changes may apply to pending matters depending on their nature, context and savings."
+        },
+        {
+          "heading": "Mandatory and directory provisions",
+          "text": "A mandatory requirement must be complied with for the legal consequence intended by the legislature; a directory requirement guides procedure without necessarily invalidating every departure. Shall and may are relevant but not conclusive."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "dhulabhai",
+            "secretary",
+            "lchandra",
+            "garikapati"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "A new jurisdiction must rest on legal authority; courts cannot enlarge it merely for convenience."
+        }
+      ],
+      "wordCount": 466,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "jurisdiction",
+        "commonlaw",
+        "international",
+        "retrospective",
+        "mandatory"
+      ],
+      "kind": "compact model answer",
+      "id": "q25",
+      "topic": "jurisdiction"
+    },
+    {
+      "part": "B",
+      "prompt": "What are the differences between Construction and Interpretation?",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Interpretation ascertains the meaning of enacted words; construction determines their legal effect when applied to facts or when implications must be drawn. The terms frequently overlap in judicial practice. The task is to ascertain legislative intention through text, context, purpose and established rules."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "g3"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Begin with enacted language, definitions and statutory scheme. Courts may resolve ambiguity or harmonise provisions but do not ordinarily legislate by supplying omissions."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "kanai",
+            "rbi",
+            "padma"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish identifying meaning from determining consequences in a particular case."
+        }
+      ],
+      "wordCount": 243,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "intro"
+      ],
+      "kind": "compact model answer",
+      "id": "q26",
+      "topic": "intro"
+    }
+  ],
+  "problemAnswers": {
+    "vehicle": {
+      "part": "C",
+      "prompt": "No vehicles in park",
+      "source": "Mid-semester problem (paraphrased)",
+      "topicIds": [
+        "literal"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Statute prohibits vehicles in park; cyclist argues only motor vehicles count."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Literal rule and primary rule and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "The literal or primary rule gives statutory words their ordinary grammatical meaning, or their technical meaning where the context requires it. Clear language read in its statutory context ordinarily governs even if a different rule might appear more convenient.",
+          "sections": [
+            "g3"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "kanai",
+            "sussex"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "A bicycle can fall within the ordinary meaning of vehicle. The statute may, however, define the word or indicate through context that only motor vehicles are covered. The cyclist's preferred meaning does not by itself establish legislative intention."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Apply the statutory definition and context; absent narrowing language, the ordinary reading may justify exclusion of the bicycle."
+        }
+      ],
+      "wordCount": 227,
+      "kind": "IRAC model answer"
+    },
+    "selfdefence": {
+      "part": "C",
+      "prompt": "Literal homicide provision and lawful defence",
+      "source": "Mid-semester problem (paraphrased)",
+      "topicIds": [
+        "harmonious"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A statutory prohibition on causing death is invoked against a person acting in lawful self-defence."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Harmonious construction and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Harmonious construction seeks to reconcile apparently conflicting provisions so that each has meaningful operation. A statute is read as a whole and one provision should not normally be interpreted to render another redundant.",
+          "sections": [
+            "b14",
+            "g3",
+            "a13"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "rajkrushna",
+            "venter"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The facts expressly state lawful self-defence, so the offence provision must be read with the applicable general exceptions. An isolated literal reading would nullify a legally recognised justification. Harmonious construction preserves both provisions."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "X should not be punished for the stated lawful self-defence merely because the offence's wording is broad."
+        }
+      ],
+      "wordCount": 223,
+      "kind": "IRAC model answer"
+    },
+    "safeguards": {
+      "part": "C",
+      "prompt": "General power and specific safeguards",
+      "source": "Mid-semester problem (paraphrased)",
+      "topicIds": [
+        "harmonious"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Section 10 grants broad regulation power; Section 20 safeguards affected persons. Authority claims Section 10 overrides Section 20."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Harmonious construction and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Harmonious construction seeks to reconcile apparently conflicting provisions so that each has meaningful operation. A statute is read as a whole and one provision should not normally be interpreted to render another redundant.",
+          "sections": [
+            "g3",
+            "a13"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "rajkrushna",
+            "venter"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Section 10 gives a general regulatory power and Section 20 protects affected persons. They can operate together if the power is exercised subject to safeguards. The government has shown no express overriding language in the facts."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Ordinarily both provisions must be given effect; Section 10 does not automatically override Section 20."
+        }
+      ],
+      "wordCount": 223,
+      "kind": "IRAC model answer"
+    },
+    "time": {
+      "part": "C",
+      "prompt": "Application filed on day 35",
+      "source": "Mid-semester problem (paraphrased)",
+      "topicIds": [
+        "mandatory"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Provision says application shall be filed within 30 days; authority rejects day 35 filing."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Mandatory and directory provisions and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "A mandatory requirement must be complied with for the legal consequence intended by the legislature; a directory requirement guides procedure without necessarily invalidating every departure. Shall and may are relevant but not conclusive.",
+          "sections": [
+            "g9",
+            "g10"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "sharif",
+            "khub"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The word shall suggests obligation but is not conclusive. Examine the purpose of the deadline, consequences of delay, any extension power and whether strict compliance protects an important statutory interest. The facts do not supply the full scheme."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "If the limit is mandatory and no condonation exists, rejection may be valid; if directory or valid extension is available, the authority must consider the relevant law."
+        }
+      ],
+      "wordCount": 246,
+      "kind": "IRAC model answer"
+    },
+    "genus": {
+      "part": "C",
+      "prompt": "General words after specific list",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "ejusdem"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Statute regulates cars, buses, trucks and other vehicles; authority includes a wheelchair."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Ejusdem generis and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Ejusdem generis means of the same kind. Where specific words form an identifiable class and are followed by general words, the general expression may be confined to that class if the context and legislative intention support it.",
+          "sections": [
+            "g3"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "amar",
+            "siddeshwari"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Cars, buses and trucks may form a genus of motor vehicles; a wheelchair differs in character and purpose. Determine whether the general words are meant to cover all means of conveyance or only that class. A safety-oriented statute may indicate a broader intention."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "A wheelchair is excluded if the genus and context justify restriction; the result changes if contrary legislative intention appears."
+        }
+      ],
+      "wordCount": 250,
+      "kind": "IRAC model answer"
+    },
+    "penalty": {
+      "part": "C",
+      "prompt": "Ambiguous penal language",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "penal"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Two equally reasonable meanings of penal provision remain after applying context and purpose."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Strict construction of penal statutes and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Penal statutes must define prohibited conduct with sufficient certainty; no person should be punished by extending an offence through doubtful implication. Courts first apply ordinary meaning, context and legislative purpose. If two genuinely reasonable interpretations remain, the one favouring the accused is ordinarily preferred.",
+          "sections": [
+            "a20",
+            "b14"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "toll",
+            "nathulal"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The facts specify that two genuinely reasonable readings remain after use of ordinary interpretive tools. Extending criminal liability by selecting the harsher doubtful reading would undermine legality."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The interpretation favouring the accused should ordinarily be adopted; courts must not create an offence by strained implication."
+        }
+      ],
+      "wordCount": 238,
+      "kind": "IRAC model answer"
+    },
+    "tax": {
+      "part": "C",
+      "prompt": "Tax without clear charging provision",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "fiscal"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Authority relies on policy intent despite ambiguous charging words."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Fiscal statutes and exemptions and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Article 265 requires authority of law for taxation. A charging provision must clearly identify the taxable event, liable person, measure and rate or lawful mechanism. Tax cannot be imposed merely by equitable analogy or perceived legislative intention.",
+          "sections": [
+            "a265"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "mathuram",
+            "dilip"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The charging language is ambiguous and the authority relies on policy intent alone. Tax requires an enacted charging basis; policy cannot supply an absent essential element. Distinguish the different approach applicable to exemptions."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "No tax may be imposed without a clear lawful charge; the authority's argument is insufficient on the stated facts."
+        }
+      ],
+      "wordCount": 232,
+      "kind": "IRAC model answer"
+    },
+    "retro": {
+      "part": "C",
+      "prompt": "New levy applied to earlier year",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "retrospective"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Amendment creates new monetary burden and is silent on past periods."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Retrospective operation and accrued rights and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "A statute is presumed prospective where it creates new liabilities, burdens or impairs vested rights, unless retrospective operation is expressed or necessarily implied. Procedural changes may apply to pending matters depending on their nature, context and savings.",
+          "sections": [
+            "g6",
+            "a20"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "vatika",
+            "garikapati"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The amendment creates a new monetary burden and contains no stated retrospective direction. Applying it to completed past periods would affect substantive liabilities. Check the statute for necessary implication or transitional provisions."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Presume prospective operation unless sufficient legislative intention to operate retrospectively is established."
+        }
+      ],
+      "wordCount": 226,
+      "kind": "IRAC model answer"
+    },
+    "tribunal": {
+      "part": "C",
+      "prompt": "Statute excludes all court review",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "jurisdiction"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Special law declares tribunal decisions final and excludes High Court review."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Presumptions concerning jurisdiction and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Courts presume ordinary civil jurisdiction is not excluded unless express words or necessary implication indicate exclusion. Section 9 CPC embodies general civil jurisdiction subject to statutory bars. Special statutory forums may have exclusive jurisdiction within their assigned field.",
+          "sections": [
+            "a32",
+            "c9"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "lchandra",
+            "dhulabhai"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "A finality clause may exclude ordinary appeal or civil jurisdiction within statutory limits. It cannot eliminate the constitutionally protected supervisory review of High Courts. The tribunal remains subject to jurisdiction and fairness requirements."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The attempt to exclude constitutional judicial review cannot stand; an appropriate challenge under Articles 226 and 227 remains available."
+        }
+      ],
+      "wordCount": 230,
+      "kind": "IRAC model answer"
+    },
+    "conflict": {
+      "part": "C",
+      "prompt": "State and Union law conflict",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "repugnancy"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Competent State and Parliamentary laws on Concurrent subject impose incompatible obligations."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Repugnancy and occupied field and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Article 254 governs inconsistency between State and Parliamentary laws on Concurrent List matters. Repugnancy may arise from direct conflict or where Parliament validly intends exhaustive occupation of the relevant field such that simultaneous operation is incompatible.",
+          "sections": [
+            "a254",
+            "a246"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "karunanidhi",
+            "tika"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Both laws are competent and relate to a Concurrent List subject. Incompatible obligations indicate actual conflict, but the precise extent and Presidential assent history must be examined. Mere overlap would not by itself establish repugnancy."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Union law ordinarily prevails to the extent of inconsistency, subject to Article 254(2) and Parliament's subsequent overriding power."
+        }
+      ],
+      "wordCount": 235,
+      "kind": "IRAC model answer"
+    },
+    "welfare-scope": {
+      "part": "C",
+      "prompt": "Welfare benefit claimed outside wording",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "beneficial"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A welfare statute expressly covers a defined class. A person plainly outside that class seeks benefit solely by invoking beneficial construction."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Beneficial and restrictive construction and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Beneficial construction gives welfare, remedial and protective statutes a liberal interpretation that advances their intended benefits. Restrictive construction limits a provision to its proper scope, particularly where a broader reading would impose burdens without legal authority.",
+          "sections": [
+            "g3"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "workmen",
+            "bshah"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Beneficial construction advances protection within the permissible language. It does not authorise deleting an express eligibility condition; examine the actual definition and statutory purpose."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "If the claimant is plainly excluded by valid statutory language, beneficial construction alone cannot create eligibility."
+        }
+      ],
+      "wordCount": 226,
+      "kind": "IRAC model answer"
+    },
+    "practice-text": {
+      "part": "C",
+      "prompt": "Longstanding practice conflicts with clear statute",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "contemporanea"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "An authority invokes an old administrative practice inconsistent with the unambiguous words of a statute."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Contemporanea expositio and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Contemporanea expositio permits reliance on contemporaneous interpretation or long-standing official practice as an aid to understanding ambiguous legislation, particularly older statutes. It may indicate how the provision was understood near its enactment.",
+          "sections": [
+            "g3"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "desh"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Contemporaneous practice can assist in resolving ambiguity but is not superior to enacted law. No ambiguity is stated, and the practice conflicts with clear text."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The statute prevails; contemporanea expositio cannot validate the contrary practice."
+        }
+      ],
+      "wordCount": 160,
+      "kind": "IRAC model answer"
+    },
+    "treaty-conflict": {
+      "part": "C",
+      "prompt": "Treaty cited against express statute",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "international"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A litigant asks a court to disregard an express domestic statutory requirement because of an unincorporated international convention."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Presumption against violation of international law and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Courts prefer a construction consistent with international law where domestic language reasonably permits. Article 51 encourages respect for international law; treaties and conventions may inform interpretation, particularly in rights-related gaps.",
+          "sections": [
+            "a51"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "jolly",
+            "vishaka"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "International law may guide a compatible reading where the statutory language permits it. An unincorporated convention does not automatically displace an express conflicting domestic law."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The court should apply valid domestic law unless a legally recognised constitutional or implementing basis changes the result."
+        }
+      ],
+      "wordCount": 230,
+      "kind": "IRAC model answer"
+    }
+  },
+  "relatedProblems": {
+    "intro": {
+      "direct": [],
+      "related": [
+        "vehicle"
+      ]
+    },
+    "literal": {
+      "direct": [
+        "vehicle"
+      ],
+      "related": [
+        "genus"
+      ]
+    },
+    "golden": {
+      "direct": [],
+      "related": [
+        "vehicle",
+        "selfdefence",
+        "safeguards"
+      ]
+    },
+    "mischief": {
+      "direct": [],
+      "related": [
+        "vehicle"
+      ]
+    },
+    "purposive": {
+      "direct": [],
+      "related": [
+        "vehicle",
+        "genus"
+      ]
+    },
+    "harmonious": {
+      "direct": [
+        "selfdefence",
+        "safeguards"
+      ],
+      "related": []
+    },
+    "beneficial": {
+      "direct": [
+        "welfare-scope"
+      ],
+      "related": []
+    },
+    "penal": {
+      "direct": [
+        "penalty"
+      ],
+      "related": [
+        "tax"
+      ]
+    },
+    "mensrea": {
+      "direct": [],
+      "related": [
+        "penalty",
+        "tax"
+      ]
+    },
+    "fiscal": {
+      "direct": [
+        "tax"
+      ],
+      "related": [
+        "penalty"
+      ]
+    },
+    "internal": {
+      "direct": [],
+      "related": [
+        "vehicle"
+      ]
+    },
+    "external": {
+      "direct": [],
+      "related": [
+        "vehicle"
+      ]
+    },
+    "ejusdem": {
+      "direct": [
+        "genus"
+      ],
+      "related": [
+        "vehicle"
+      ]
+    },
+    "noscitur": {
+      "direct": [],
+      "related": [
+        "vehicle",
+        "genus"
+      ]
+    },
+    "special": {
+      "direct": [],
+      "related": [
+        "selfdefence",
+        "safeguards"
+      ]
+    },
+    "mandatory": {
+      "direct": [
+        "time"
+      ],
+      "related": [
+        "tribunal"
+      ]
+    },
+    "waiver": {
+      "direct": [],
+      "related": [
+        "time",
+        "tribunal"
+      ]
+    },
+    "casus": {
+      "direct": [],
+      "related": [
+        "vehicle"
+      ]
+    },
+    "retrospective": {
+      "direct": [
+        "retro"
+      ],
+      "related": []
+    },
+    "repeal": {
+      "direct": [],
+      "related": [
+        "retro"
+      ]
+    },
+    "commonlaw": {
+      "direct": [],
+      "related": [
+        "retro"
+      ]
+    },
+    "jurisdiction": {
+      "direct": [
+        "tribunal"
+      ],
+      "related": [
+        "time"
+      ]
+    },
+    "contemporanea": {
+      "direct": [
+        "practice-text"
+      ],
+      "related": []
+    },
+    "territorial": {
+      "direct": [],
+      "related": [
+        "conflict"
+      ]
+    },
+    "international": {
+      "direct": [
+        "treaty-conflict"
+      ],
+      "related": []
+    },
+    "constitutional": {
+      "direct": [],
+      "related": [
+        "tribunal",
+        "conflict"
+      ]
+    },
+    "pith": {
+      "direct": [],
+      "related": [
+        "conflict"
+      ]
+    },
+    "residuary": {
+      "direct": [],
+      "related": [
+        "conflict"
+      ]
+    },
+    "repugnancy": {
+      "direct": [
+        "conflict"
+      ],
+      "related": []
+    },
+    "amendment": {
+      "direct": [],
+      "related": [
+        "conflict"
+      ]
+    },
+    "stare": {
+      "direct": [],
+      "related": [
+        "tribunal"
+      ]
+    },
+    "activism": {
+      "direct": [],
+      "related": [
+        "tribunal"
+      ]
+    },
+    "restraint": {
+      "direct": [],
+      "related": [
+        "tribunal"
+      ]
+    },
+    "legislation": {
+      "direct": [],
+      "related": []
+    },
+    "punishment": {
+      "direct": [],
+      "related": [
+        "penalty",
+        "tax"
+      ]
+    },
+    "codifying": {
+      "direct": [],
+      "related": [
+        "retro"
+      ]
+    },
+    "prevent": {
+      "direct": [],
+      "related": [
+        "vehicle",
+        "selfdefence",
+        "safeguards"
+      ]
+    }
+  }
+}

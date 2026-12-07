@@ -7,41 +7,50 @@
       "number": 1,
       "title": "Property Law",
       "description": "Transfer of Property Act and Easements Act",
-      "file": "data/subjects/property.json"
+      "file": "data/subjects/property.json",
+      "answersFile": "data/answers/property.json"
     },
     {
       "id": "labour",
       "number": 2,
       "title": "Labour & Industrial Law-I",
       "description": "Trade unions, industrial relations and disputes",
-      "file": "data/subjects/labour.json"
+      "file": "data/subjects/labour.json",
+      "answersFile": "data/answers/labour.json"
     },
     {
       "id": "company",
       "number": 3,
       "title": "Company Law",
       "description": "Incorporation, corporate authority and governance",
-      "file": "data/subjects/company.json"
+      "file": "data/subjects/company.json",
+      "answersFile": "data/answers/company.json"
     },
     {
       "id": "administrative",
       "number": 4,
       "title": "Administrative Law",
       "description": "Scoring-oriented doctrines, case law and problem patterns",
-      "file": "data/subjects/administrative.json"
+      "file": "data/subjects/administrative.json",
+      "answersFile": "data/answers/administrative.json"
     },
     {
       "id": "interpretation",
       "number": 5,
       "title": "Interpretation of Statutes & Principles of Legislation",
       "description": "Rules of interpretation, aids and presumptions",
-      "file": "data/subjects/interpretation.json"
+      "file": "data/subjects/interpretation.json",
+      "answersFile": "data/answers/interpretation.json"
     }
   ],
   "menus": [
     {
       "label": "Home",
       "route": "#/"
+    },
+    {
+      "label": "Answer bank",
+      "route": "#/answers/source"
     },
     {
       "label": "All cases",
@@ -105,5 +114,6 @@
       "body": "Memorise starred cases first: name, reported year and one-line ratio. Then read facts and judgment. Revisit within 24 hours and 7 days. Save difficult cases for revision."
     }
   ],
-  "sourceNote": "Topic coverage: Andhra University 2024–25 syllabus pp. 46–60; Sem III assignments pp. 1–5; mid-semester papers pp. 1–10. Case notes are supplementary revision summaries, not official headnotes; not all full judgments individually verified. Historical statutes and current-law transitions are labelled in subject notes. Priorities are study recommendations, not predicted questions."
+  "sourceNote": "Topic coverage: Andhra University 2024–25 syllabus pp. 46–60; Sem III assignments pp. 1–5; mid-semester papers pp. 1–10. Case notes are supplementary revision summaries, not official headnotes; not all full judgments individually verified. Historical statutes and current-law transitions are labelled in subject notes. Priorities are study recommendations, not predicted questions.",
+  "version": "3.0"
 }

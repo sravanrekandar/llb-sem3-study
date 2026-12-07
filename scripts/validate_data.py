@@ -11,6 +11,6 @@ for m in cat['subjects']:
  for c in s.get('cases',[]):
   assert all(c.get(k) for k in ('title','year','court','facts','foundation','judgment','ratio','relevance','otherDescription','verification','sourceQuery')),c['id']; assert set(c['relatedSections'])<=ids['sections'],c['id']
  for p in s.get('problems',[]):
-  assert p['topic'] in ids['topics'] and p['case'] in ids['cases'] and p['section'] in ids['sections'],p['id']
+  assert p['topic'] in ids['topics'] and (p['case'] is None or p['case'] in ids['cases']) and p['section'] in ids['sections'],p['id']
  print(s['id'],{k:len(v) for k,v in ids.items()})
 print('Data validation passed.')

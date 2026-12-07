@@ -1,0 +1,4722 @@
+{
+  "schemaVersion": 1,
+  "subject": "company",
+  "note": "Compact model answers supplement the AU questions and existing revision data. Not official answer keys or individually verified legal opinions. Word counts are approximate; linked provisions may be contextual. Historical labour-law and company-law procedures are identified in the subject notes. Source questions are lightly edited for readability.",
+  "topicAnswers": {
+    "company": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Company: meaning, characteristics and incorporation.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A company is an incorporated association recognised as a distinct legal person. Registration creates perpetual succession, capacity to own property, contract and sue or be sued. Limited liability depends on company type; shareholders generally risk only their agreed liability."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s2",
+              "s3",
+              "s9"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A company acts through human agents and its constitutional organs. Its separate identity continues despite changes in membership."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "salomon",
+              "lee"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish the company from a partnership and from its shareholders; statutory exceptions may impose personal liability."
+          }
+        ],
+        "wordCount": 158,
+        "source": "Generated revision question",
+        "topicIds": [
+          "company"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Company: meaning, characteristics and incorporation.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A company is an incorporated association recognised as a distinct legal person. Registration creates perpetual succession, capacity to own property, contract and sue or be sued. Limited liability depends on company type; shareholders generally risk only their agreed liability."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s2",
+              "s3",
+              "s9"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A company acts through human agents and its constitutional organs. Its separate identity continues despite changes in membership."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "salomon",
+              "lee",
+              "bacha",
+              "macaura"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish the company from a partnership and from its shareholders; statutory exceptions may impose personal liability."
+          }
+        ],
+        "wordCount": 299,
+        "source": "Generated revision question",
+        "topicIds": [
+          "company"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "personality": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Corporate personality and perpetual succession.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Incorporation gives the company a separate legal identity distinct from members, even where one shareholder exercises substantial control. Company property belongs to the company; its debts are normally its own. A shareholder owns shares, not a proportionate legal interest in each company asset."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s9"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The principle supports perpetual succession, contractual capacity and limited liability where applicable. Courts may disregard separate personality only on recognised grounds, not merely because ownership is concentrated."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "salomon",
+              "macaura"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The distinction governs creditor claims, insurance and employment relationships."
+          }
+        ],
+        "wordCount": 159,
+        "source": "Generated revision question",
+        "topicIds": [
+          "personality"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Corporate personality and perpetual succession.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Incorporation gives the company a separate legal identity distinct from members, even where one shareholder exercises substantial control. Company property belongs to the company; its debts are normally its own. A shareholder owns shares, not a proportionate legal interest in each company asset."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s9"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The principle supports perpetual succession, contractual capacity and limited liability where applicable. Courts may disregard separate personality only on recognised grounds, not merely because ownership is concentrated."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "salomon",
+              "macaura",
+              "lee",
+              "bacha"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The distinction governs creditor claims, insurance and employment relationships."
+          }
+        ],
+        "wordCount": 296,
+        "source": "Generated revision question",
+        "topicIds": [
+          "personality"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "veil": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Lifting corporate veil.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Lifting the corporate veil means looking behind separate personality to identify the persons controlling or using the company where law permits. Grounds include statutory liability, fraud, sham arrangements and deliberate evasion of an existing legal obligation."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s9",
+              "s447"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Mere control or membership does not justify lifting the veil. Identify the legal obligation, how the corporate form was used to evade it and the remedy authorised by law."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "gilford",
+              "jones"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The exception should not swallow the rule of separate corporate identity."
+          }
+        ],
+        "wordCount": 154,
+        "source": "Generated revision question",
+        "topicIds": [
+          "veil"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Lifting corporate veil.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Lifting the corporate veil means looking behind separate personality to identify the persons controlling or using the company where law permits. Grounds include statutory liability, fraud, sham arrangements and deliberate evasion of an existing legal obligation."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s9",
+              "s447"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Mere control or membership does not justify lifting the veil. Identify the legal obligation, how the corporate form was used to evade it and the remedy authorised by law."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "gilford",
+              "jones",
+              "dda",
+              "lic"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The exception should not swallow the rule of separate corporate identity."
+          }
+        ],
+        "wordCount": 286,
+        "source": "Generated revision question",
+        "topicIds": [
+          "veil"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "forms": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Private, public, government, holding and subsidiary companies.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "The Companies Act distinguishes private, public, one-person, government and other companies according to statutory criteria. A private company restricts share transfer and public invitation, subject to its statutory definition; a public company is governed by different membership and capital-market rules."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s2",
+              "s3"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Government companies are defined by prescribed government shareholding; holding and subsidiary status turns on statutory control. Partnerships ordinarily have different legal characteristics."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "salomon",
+              "lic"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Choose the organisational form by liability, management, capital raising, continuity and statutory compliance."
+          }
+        ],
+        "wordCount": 163,
+        "source": "Generated revision question",
+        "topicIds": [
+          "forms"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Private, public, government, holding and subsidiary companies.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "The Companies Act distinguishes private, public, one-person, government and other companies according to statutory criteria. A private company restricts share transfer and public invitation, subject to its statutory definition; a public company is governed by different membership and capital-market rules."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s2",
+              "s3"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Government companies are defined by prescribed government shareholding; holding and subsidiary status turns on statutory control. Partnerships ordinarily have different legal characteristics."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "salomon",
+              "lic"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Choose the organisational form by liability, management, capital raising, continuity and statutory compliance."
+          }
+        ],
+        "wordCount": 211,
+        "source": "Generated revision question",
+        "topicIds": [
+          "forms"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "moa": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Memorandum and alteration.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "The memorandum is the foundational charter specifying the name, registered-office state, objects, liability and capital clauses as applicable. Objects identify the sphere of corporate activity; the memorandum binds the company and members through the statutory scheme."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s4",
+              "s13"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Alteration requires the applicable resolution and statutory registration or approval; some changes have special safeguards. A power in the articles cannot expand the memorandum beyond lawful objects."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ashbury",
+              "lakh"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish an act beyond corporate capacity from an internal irregularity."
+          }
+        ],
+        "wordCount": 158,
+        "source": "Generated revision question",
+        "topicIds": [
+          "moa"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Memorandum and alteration.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "The memorandum is the foundational charter specifying the name, registered-office state, objects, liability and capital clauses as applicable. Objects identify the sphere of corporate activity; the memorandum binds the company and members through the statutory scheme."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s4",
+              "s13"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Alteration requires the applicable resolution and statutory registration or approval; some changes have special safeguards. A power in the articles cannot expand the memorandum beyond lawful objects."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ashbury",
+              "lakh",
+              "attorney"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish an act beyond corporate capacity from an internal irregularity."
+          }
+        ],
+        "wordCount": 237,
+        "source": "Generated revision question",
+        "topicIds": [
+          "moa"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "aoa": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Articles and binding force.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Articles of association regulate the internal management of a company, including share calls, transfer, meetings, directors and voting. They form a statutory contract between company and members in their capacity as members, not an independent contract with every outsider."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s5",
+              "s10",
+              "s13"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Articles may be altered by special resolution subject to the Act, memorandum and lawful limitations. Alteration must be bona fide for the benefit of the company as a whole and cannot validate illegality."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "hickman",
+              "eley"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "An outsider's protection may arise through agency and indoor management principles."
+          }
+        ],
+        "wordCount": 170,
+        "source": "Generated revision question",
+        "topicIds": [
+          "aoa"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Articles and binding force.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Articles of association regulate the internal management of a company, including share calls, transfer, meetings, directors and voting. They form a statutory contract between company and members in their capacity as members, not an independent contract with every outsider."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s5",
+              "s10",
+              "s13"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Articles may be altered by special resolution subject to the Act, memorandum and lawful limitations. Alteration must be bona fide for the benefit of the company as a whole and cannot validate illegality."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "hickman",
+              "eley",
+              "allen"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "An outsider's protection may arise through agency and indoor management principles."
+          }
+        ],
+        "wordCount": 252,
+        "source": "Generated revision question",
+        "topicIds": [
+          "aoa"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "compare": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on MOA versus AOA.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "The memorandum defines the company's fundamental constitution and objects; the articles provide rules for internal administration. Both bind company and members under statute, but articles are subordinate to the memorandum and both are subordinate to the Act."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s4",
+              "s5",
+              "s6"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The memorandum determines the permitted sphere of action, whereas articles regulate how authorised action is carried out. Alteration procedures and restrictions differ."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ashbury",
+              "hickman"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "An ultra vires object cannot be validated merely by changing articles or by unanimous approval."
+          }
+        ],
+        "wordCount": 162,
+        "source": "Generated revision question",
+        "topicIds": [
+          "compare"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain MOA versus AOA.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "The memorandum defines the company's fundamental constitution and objects; the articles provide rules for internal administration. Both bind company and members under statute, but articles are subordinate to the memorandum and both are subordinate to the Act."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s4",
+              "s5",
+              "s6",
+              "s10"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The memorandum determines the permitted sphere of action, whereas articles regulate how authorised action is carried out. Alteration procedures and restrictions differ."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ashbury",
+              "hickman"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "An ultra vires object cannot be validated merely by changing articles or by unanimous approval."
+          }
+        ],
+        "wordCount": 199,
+        "source": "Generated revision question",
+        "topicIds": [
+          "compare"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "ultra": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Doctrine of ultra vires.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "An act beyond the company's lawful objects or capacity is ultra vires the company under the classic doctrine and cannot be ratified simply by unanimous member consent. An act within corporate capacity but beyond directors' authority is different and may be capable of ratification by the proper organ."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s4",
+              "s6"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Distinguish ultra vires the Act, memorandum, articles and directors. Remedies may include injunction, recovery of misapplied funds or tracing where legally available."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ashbury",
+              "lakh"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Read the Companies Act 2013 and the actual objects clause; classic cases are historical authorities, not a substitute for the modern text."
+          }
+        ],
+        "wordCount": 177,
+        "source": "Generated revision question",
+        "topicIds": [
+          "ultra"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Doctrine of ultra vires.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "An act beyond the company's lawful objects or capacity is ultra vires the company under the classic doctrine and cannot be ratified simply by unanimous member consent. An act within corporate capacity but beyond directors' authority is different and may be capable of ratification by the proper organ."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s4",
+              "s6"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Distinguish ultra vires the Act, memorandum, articles and directors. Remedies may include injunction, recovery of misapplied funds or tracing where legally available."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ashbury",
+              "lakh",
+              "attorney"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Read the Companies Act 2013 and the actual objects clause; classic cases are historical authorities, not a substitute for the modern text."
+          }
+        ],
+        "wordCount": 256,
+        "source": "Generated revision question",
+        "topicIds": [
+          "ultra"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "notice": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Constructive notice.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Constructive notice treats persons dealing with a company as knowing its publicly available constitutional documents. It prevents outsiders from claiming ignorance of externally ascertainable limitations in the memorandum or articles."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s4",
+              "s5",
+              "s10"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The doctrine does not require outsiders to verify every internal resolution; indoor management is its counterbalance. Where a document itself shows a mandatory signature or authority requirement has not been met, constructive notice may defeat the claim."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kotla",
+              "turq"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish public limits from internal procedural irregularity."
+          }
+        ],
+        "wordCount": 153,
+        "source": "Generated revision question",
+        "topicIds": [
+          "notice"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Constructive notice.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Constructive notice treats persons dealing with a company as knowing its publicly available constitutional documents. It prevents outsiders from claiming ignorance of externally ascertainable limitations in the memorandum or articles."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s4",
+              "s5",
+              "s10"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The doctrine does not require outsiders to verify every internal resolution; indoor management is its counterbalance. Where a document itself shows a mandatory signature or authority requirement has not been met, constructive notice may defeat the claim."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kotla",
+              "turq"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish public limits from internal procedural irregularity."
+          }
+        ],
+        "wordCount": 191,
+        "source": "Generated revision question",
+        "topicIds": [
+          "notice"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "indoor": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Indoor management and exceptions.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "The rule in Turquand protects an outsider dealing in good faith with a company whose transaction is within apparent authority, by permitting the assumption that internal formalities have been complied with. It balances constructive notice of public documents."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s5",
+              "s179"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Exceptions include actual knowledge of irregularity, suspicious circumstances requiring inquiry, forgery and transactions outside apparent authority. It does not validate an act beyond corporate capacity."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "turq",
+              "mahony"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Test the outsider's good faith, the apparent authority and the nature of the defect."
+          }
+        ],
+        "wordCount": 152,
+        "source": "Generated revision question",
+        "topicIds": [
+          "indoor"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Indoor management and exceptions.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "The rule in Turquand protects an outsider dealing in good faith with a company whose transaction is within apparent authority, by permitting the assumption that internal formalities have been complied with. It balances constructive notice of public documents."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s5",
+              "s179"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Exceptions include actual knowledge of irregularity, suspicious circumstances requiring inquiry, forgery and transactions outside apparent authority. It does not validate an act beyond corporate capacity."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "turq",
+              "mahony",
+              "ruben",
+              "howard"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Test the outsider's good faith, the apparent authority and the nature of the defect."
+          }
+        ],
+        "wordCount": 270,
+        "source": "Generated revision question",
+        "topicIds": [
+          "indoor"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "promoters": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Promoters: status, duties and liability.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A promoter undertakes to form a company and bring it into existence. Promoters occupy a fiduciary position concerning the company being formed; they must disclose material interests and secret profits to an independent board or informed members as appropriate."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s3",
+              "sra"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A company may seek rescission or recovery of undisclosed profit subject to legal conditions. Promoters may incur personal liability under pre-incorporation contracts or statutory prospectus provisions."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "erlanger",
+              "gluck"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish promoter from a professional acting only in a professional capacity."
+          }
+        ],
+        "wordCount": 157,
+        "source": "Generated revision question",
+        "topicIds": [
+          "promoters"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Promoters: status, duties and liability.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A promoter undertakes to form a company and bring it into existence. Promoters occupy a fiduciary position concerning the company being formed; they must disclose material interests and secret profits to an independent board or informed members as appropriate."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s3",
+              "sra"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A company may seek rescission or recovery of undisclosed profit subject to legal conditions. Promoters may incur personal liability under pre-incorporation contracts or statutory prospectus provisions."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "erlanger",
+              "gluck",
+              "kelner"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish promoter from a professional acting only in a professional capacity."
+          }
+        ],
+        "wordCount": 239,
+        "source": "Generated revision question",
+        "topicIds": [
+          "promoters"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "preinc": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Pre-incorporation contracts.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A company cannot at common law authorise or ratify a contract made before its existence. A promoter purporting to contract on behalf of a proposed company may incur personal liability depending on the terms and governing law."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "sra",
+              "s9"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Indian Specific Relief Act Sections 15(h) and 19(e) permit enforcement in qualifying circumstances where the contract is warranted by the terms of incorporation and accepted by the company with communication of acceptance."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kelner"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish statutory enforcement, fresh contract or novation from automatic ratification."
+          }
+        ],
+        "wordCount": 133,
+        "source": "Generated revision question",
+        "topicIds": [
+          "preinc"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Pre-incorporation contracts.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A company cannot at common law authorise or ratify a contract made before its existence. A promoter purporting to contract on behalf of a proposed company may incur personal liability depending on the terms and governing law."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "sra",
+              "s9"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Indian Specific Relief Act Sections 15(h) and 19(e) permit enforcement in qualifying circumstances where the contract is warranted by the terms of incorporation and accepted by the company with communication of acceptance."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "kelner"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish statutory enforcement, fresh contract or novation from automatic ratification."
+          }
+        ],
+        "wordCount": 152,
+        "source": "Generated revision question",
+        "topicIds": [
+          "preinc"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "prospectus": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Prospectus: issue, contents and misstatement.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A prospectus is a document inviting the public to subscribe for or purchase securities, subject to the statutory definition and disclosure rules. It should disclose material information concerning the issuer, offer, risks, financial position and prescribed matters accurately."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s23",
+              "s34"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Material false statements or misleading omissions can attract civil and criminal liability under Sections 34–36 and related remedies. Derry concerns common-law fraud, which differs from statutory liability."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "derry",
+              "edg"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish public offer from private placement; do not treat the historical statement in lieu of prospectus as current procedure."
+          }
+        ],
+        "wordCount": 165,
+        "source": "Generated revision question",
+        "topicIds": [
+          "prospectus"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Prospectus: issue, contents and misstatement.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A prospectus is a document inviting the public to subscribe for or purchase securities, subject to the statutory definition and disclosure rules. It should disclose material information concerning the issuer, offer, risks, financial position and prescribed matters accurately."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s23",
+              "s34"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Material false statements or misleading omissions can attract civil and criminal liability under Sections 34–36 and related remedies. Derry concerns common-law fraud, which differs from statutory liability."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "derry",
+              "edg",
+              "reese"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish public offer from private placement; do not treat the historical statement in lieu of prospectus as current procedure."
+          }
+        ],
+        "wordCount": 241,
+        "source": "Generated revision question",
+        "topicIds": [
+          "prospectus"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "allotment": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Allotment and private placement.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Allotment appropriates a specified number of securities to an applicant under a valid issue. The company must comply with applicable offer, minimum subscription, application-money, return of allotment and other statutory requirements. Private placements have separate restrictions."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s39",
+              "s42",
+              "s61"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "An allotment must be within authority and for a proper purpose. Directors cannot issue shares merely to manipulate voting control."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "dale",
+              "howard-smith"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Examine statutory compliance, the application and acceptance, and whether irregular allotment gives rise to refund or other relief."
+          }
+        ],
+        "wordCount": 159,
+        "source": "Generated revision question",
+        "topicIds": [
+          "allotment"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Allotment and private placement.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Allotment appropriates a specified number of securities to an applicant under a valid issue. The company must comply with applicable offer, minimum subscription, application-money, return of allotment and other statutory requirements. Private placements have separate restrictions."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s39",
+              "s42",
+              "s61"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "An allotment must be within authority and for a proper purpose. Directors cannot issue shares merely to manipulate voting control."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "dale",
+              "howard-smith"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Examine statutory compliance, the application and acceptance, and whether irregular allotment gives rise to refund or other relief."
+          }
+        ],
+        "wordCount": 192,
+        "source": "Generated revision question",
+        "topicIds": [
+          "allotment"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "shares": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Shares, share capital and share certificate.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A share is a unit of interest in share capital carrying rights and obligations according to its class. Equity shares ordinarily carry voting and residual economic rights; preference shares have preferential rights concerning dividend and repayment of capital as provided by terms and statute."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s43",
+              "s55",
+              "s88"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A share certificate is prima facie evidence of title, not ownership of company assets. Membership, voting, transfer and liability depend on the Act, articles and issue terms."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "macaura",
+              "bacha"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish share capital from debt and shareholders from creditors."
+          }
+        ],
+        "wordCount": 163,
+        "source": "Generated revision question",
+        "topicIds": [
+          "shares"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Shares, share capital and share certificate.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A share is a unit of interest in share capital carrying rights and obligations according to its class. Equity shares ordinarily carry voting and residual economic rights; preference shares have preferential rights concerning dividend and repayment of capital as provided by terms and statute."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s43",
+              "s55",
+              "s88"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A share certificate is prima facie evidence of title, not ownership of company assets. Membership, voting, transfer and liability depend on the Act, articles and issue terms."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "macaura",
+              "bacha"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish share capital from debt and shareholders from creditors."
+          }
+        ],
+        "wordCount": 202,
+        "source": "Generated revision question",
+        "topicIds": [
+          "shares"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "transfer": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Transfer and transmission of shares.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Transfer of securities is governed by the Act, applicable depository rules and articles. Private-company articles may restrict transfer lawfully; a public company's securities are generally freely transferable subject to law. Transmission by operation of law differs from voluntary transfer."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s56",
+              "s5"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Where registration is refused, notice, reasons and statutory appeal or rectification remedies may be available. A restriction must be consistent with the Act and applicable constitutional documents."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "bajaj",
+              "rangaraj"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish legal title recorded by the company from contractual rights between transferor and transferee."
+          }
+        ],
+        "wordCount": 162,
+        "source": "Generated revision question",
+        "topicIds": [
+          "transfer"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Transfer and transmission of shares.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Transfer of securities is governed by the Act, applicable depository rules and articles. Private-company articles may restrict transfer lawfully; a public company's securities are generally freely transferable subject to law. Transmission by operation of law differs from voluntary transfer."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s56",
+              "s5"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Where registration is refused, notice, reasons and statutory appeal or rectification remedies may be available. A restriction must be consistent with the Act and applicable constitutional documents."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "bajaj",
+              "rangaraj"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish legal title recorded by the company from contractual rights between transferor and transferee."
+          }
+        ],
+        "wordCount": 202,
+        "source": "Generated revision question",
+        "topicIds": [
+          "transfer"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "calls": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Calls, forfeiture, surrender and lien.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A call requires payment of unpaid share capital in accordance with issue terms, articles and a valid decision by the competent organ. A shareholder is liable to pay a valid call. Uniformity requirements apply where the statute requires calls on shares of the same class on a uniform basis."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s49",
+              "s5"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Forfeiture for non-payment must comply strictly with articles, including prescribed notice and opportunity to pay. Lien is a security right distinct from forfeiture; surrender cannot be used to evade capital-maintenance rules."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "allen"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Verify the call, notice and remedies before imposing liability."
+          }
+        ],
+        "wordCount": 147,
+        "source": "Generated revision question",
+        "topicIds": [
+          "calls"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Calls, forfeiture, surrender and lien.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A call requires payment of unpaid share capital in accordance with issue terms, articles and a valid decision by the competent organ. A shareholder is liable to pay a valid call. Uniformity requirements apply where the statute requires calls on shares of the same class on a uniform basis."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s49",
+              "s5"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Forfeiture for non-payment must comply strictly with articles, including prescribed notice and opportunity to pay. Lien is a security right distinct from forfeiture; surrender cannot be used to evade capital-maintenance rules."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "allen"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Verify the call, notice and remedies before imposing liability."
+          }
+        ],
+        "wordCount": 164,
+        "source": "Generated revision question",
+        "topicIds": [
+          "calls"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "premium": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Issue at premium, discount and sweat equity.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Shares issued above nominal value carry securities premium. Section 52 regulates the premium account and permits specified uses, such as qualifying bonus issues, issue expenses or redemption premium, subject to the statutory provisions applicable to the company."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s52"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Section 53 generally prohibits issue of shares at discount, subject to express statutory exceptions including sweat equity and qualifying debt conversion. The rules protect capital and creditors."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish issue price from subsequent market price."
+          }
+        ],
+        "wordCount": 91,
+        "source": "Generated revision question",
+        "topicIds": [
+          "premium"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Issue at premium, discount and sweat equity.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Shares issued above nominal value carry securities premium. Section 52 regulates the premium account and permits specified uses, such as qualifying bonus issues, issue expenses or redemption premium, subject to the statutory provisions applicable to the company."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s52"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Section 53 generally prohibits issue of shares at discount, subject to express statutory exceptions including sweat equity and qualifying debt conversion. The rules protect capital and creditors."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish issue price from subsequent market price."
+          }
+        ],
+        "wordCount": 92,
+        "source": "Generated revision question",
+        "topicIds": [
+          "premium"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "capital": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Alteration, reduction, rights issue and buy-back.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Share capital may be authorised, issued, subscribed, called-up and paid-up. Alteration, further issues, rights offers and reduction follow distinct statutory procedures. Reduction of capital generally requires special resolution and Tribunal confirmation with creditor safeguards, subject to statutory exceptions."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s61",
+              "s66",
+              "s68"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A company must not use capital transactions to defeat creditors or manipulate control. Directors must act for proper purpose and comply with issue and voting requirements."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "dale",
+              "howard-smith"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish alteration of authorised capital from reduction of paid-up capital and from buy-back."
+          }
+        ],
+        "wordCount": 163,
+        "source": "Generated revision question",
+        "topicIds": [
+          "capital"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Alteration, reduction, rights issue and buy-back.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Share capital may be authorised, issued, subscribed, called-up and paid-up. Alteration, further issues, rights offers and reduction follow distinct statutory procedures. Reduction of capital generally requires special resolution and Tribunal confirmation with creditor safeguards, subject to statutory exceptions."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s61",
+              "s66",
+              "s68"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A company must not use capital transactions to defeat creditors or manipulate control. Directors must act for proper purpose and comply with issue and voting requirements."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "dale",
+              "howard-smith"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish alteration of authorised capital from reduction of paid-up capital and from buy-back."
+          }
+        ],
+        "wordCount": 196,
+        "source": "Generated revision question",
+        "topicIds": [
+          "capital"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "directors": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Directors: appointment, powers, duties and liability.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Directors manage the company's affairs through the board within the Act, memorandum and articles. Section 166 requires good faith, due care, skill, diligence, independent judgment, avoidance of conflicts and undue gain. Appointment, qualification, disclosure and removal are governed by statute."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s149",
+              "s164",
+              "s179"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Directors are fiduciaries of the company and must exercise powers for proper purposes, not personal benefit or control manipulation. Breach may lead to restitution, civil or statutory liability; mere office does not make every director personally liable for every company debt."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "regal",
+              "aberdeen"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Examine role, knowledge and statutory basis."
+          }
+        ],
+        "wordCount": 177,
+        "source": "Generated revision question",
+        "topicIds": [
+          "directors"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Directors: appointment, powers, duties and liability.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Directors manage the company's affairs through the board within the Act, memorandum and articles. Section 166 requires good faith, due care, skill, diligence, independent judgment, avoidance of conflicts and undue gain. Appointment, qualification, disclosure and removal are governed by statute."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s149",
+              "s164",
+              "s179",
+              "s184"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Directors are fiduciaries of the company and must exercise powers for proper purposes, not personal benefit or control manipulation. Breach may lead to restitution, civil or statutory liability; mere office does not make every director personally liable for every company debt."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "regal",
+              "aberdeen",
+              "dale",
+              "howard-smith"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Examine role, knowledge and statutory basis."
+          }
+        ],
+        "wordCount": 303,
+        "source": "Generated revision question",
+        "topicIds": [
+          "directors"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "meetings": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Company meetings, quorum, proxy and voting.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Company meetings include annual and extraordinary general meetings and board meetings. Valid decision-making requires appropriate notice, agenda, quorum, voting and recording of resolutions. Ordinary and special resolutions have different voting requirements."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s96",
+              "s101",
+              "s107"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Members may appoint proxies subject to statutory rules. Quorum safeguards representative decision-making; absence of quorum may require adjournment or other prescribed consequence."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish general meeting powers from board powers, and comply with provisions for electronic participation and voting where applicable."
+          }
+        ],
+        "wordCount": 97,
+        "source": "Generated revision question",
+        "topicIds": [
+          "meetings"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Company meetings, quorum, proxy and voting.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Company meetings include annual and extraordinary general meetings and board meetings. Valid decision-making requires appropriate notice, agenda, quorum, voting and recording of resolutions. Ordinary and special resolutions have different voting requirements."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s96",
+              "s101",
+              "s107",
+              "s114",
+              "s173"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Members may appoint proxies subject to statutory rules. Quorum safeguards representative decision-making; absence of quorum may require adjournment or other prescribed consequence."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish general meeting powers from board powers, and comply with provisions for electronic participation and voting where applicable."
+          }
+        ],
+        "wordCount": 107,
+        "source": "Generated revision question",
+        "topicIds": [
+          "meetings"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "managerial": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Managing director, remuneration and committees.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Managing directors, whole-time directors, managers and key managerial personnel perform executive functions under statutory and board authority. Appointment, eligibility, terms and remuneration are governed by the Companies Act and applicable schedules or rules."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s196",
+              "s177",
+              "s149"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The board retains oversight and must manage conflicts, delegation and performance. Remuneration and related-party arrangements require prescribed approvals."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish managerial office from ordinary directorship and nominee appointment from a duty owed solely to the nominator."
+          }
+        ],
+        "wordCount": 96,
+        "source": "Generated revision question",
+        "topicIds": [
+          "managerial"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Managing director, remuneration and committees.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Managing directors, whole-time directors, managers and key managerial personnel perform executive functions under statutory and board authority. Appointment, eligibility, terms and remuneration are governed by the Companies Act and applicable schedules or rules."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s196",
+              "s177",
+              "s149"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The board retains oversight and must manage conflicts, delegation and performance. Remuneration and related-party arrangements require prescribed approvals."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish managerial office from ordinary directorship and nominee appointment from a duty owed solely to the nominator."
+          }
+        ],
+        "wordCount": 97,
+        "source": "Generated revision question",
+        "topicIds": [
+          "managerial"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "dividend": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Dividends and bonus shares.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Dividend is distribution of permissible profits to shareholders according to their rights. Section 123 regulates sources, declaration and payment, including depreciation and statutory conditions. Interim dividend is declared by the board under applicable rules."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s123",
+              "s61"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Unpaid dividends must be transferred to the unpaid dividend account and ultimately to the Investor Education and Protection Fund where statutory conditions are met. Bonus shares capitalise permitted reserves rather than distribute cash."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "bacha"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The company cannot distribute capital as dividend contrary to law."
+          }
+        ],
+        "wordCount": 126,
+        "source": "Generated revision question",
+        "topicIds": [
+          "dividend"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Dividends and bonus shares.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Dividend is distribution of permissible profits to shareholders according to their rights. Section 123 regulates sources, declaration and payment, including depreciation and statutory conditions. Interim dividend is declared by the board under applicable rules."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s123",
+              "s61"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Unpaid dividends must be transferred to the unpaid dividend account and ultimately to the Investor Education and Protection Fund where statutory conditions are met. Bonus shares capitalise permitted reserves rather than distribute cash."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "bacha"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The company cannot distribute capital as dividend contrary to law."
+          }
+        ],
+        "wordCount": 144,
+        "source": "Generated revision question",
+        "topicIds": [
+          "dividend"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "audit": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Accounts and auditors.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Companies must maintain books and prepare financial statements giving a true and fair view in accordance with applicable standards. Auditors are appointed under statutory procedure and must meet independence, eligibility and disqualification requirements."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s128",
+              "s139"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Auditors examine records, report to members and discharge statutory reporting duties, including applicable fraud-reporting requirements. Directors remain responsible for accounts; audit is not a guarantee against all fraud."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish statutory audit, internal audit and audit committee functions."
+          }
+        ],
+        "wordCount": 92,
+        "source": "Generated revision question",
+        "topicIds": [
+          "audit"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Accounts and auditors.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Companies must maintain books and prepare financial statements giving a true and fair view in accordance with applicable standards. Auditors are appointed under statutory procedure and must meet independence, eligibility and disqualification requirements."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s128",
+              "s139"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Auditors examine records, report to members and discharge statutory reporting duties, including applicable fraud-reporting requirements. Directors remain responsible for accounts; audit is not a guarantee against all fraud."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish statutory audit, internal audit and audit committee functions."
+          }
+        ],
+        "wordCount": 93,
+        "source": "Generated revision question",
+        "topicIds": [
+          "audit"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "borrow": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Borrowing powers, charges and mortgages.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "The board may exercise borrowing powers within corporate capacity and statutory restrictions. Certain borrowings require shareholder approval; security interests may require registration as charges. Unauthorised borrowing may raise capacity, agency, ratification and restitution issues."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s179",
+              "s77"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Distinguish borrowing beyond corporate objects from borrowing within capacity but irregularly authorised. An outsider may rely on indoor management when conditions are satisfied, but not on forgery or lack of apparent authority."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "turq",
+              "howard"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Registration protects notice and priority consequences under the Act."
+          }
+        ],
+        "wordCount": 154,
+        "source": "Generated revision question",
+        "topicIds": [
+          "borrow"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Borrowing powers, charges and mortgages.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "The board may exercise borrowing powers within corporate capacity and statutory restrictions. Certain borrowings require shareholder approval; security interests may require registration as charges. Unauthorised borrowing may raise capacity, agency, ratification and restitution issues."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s179",
+              "s77"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Distinguish borrowing beyond corporate objects from borrowing within capacity but irregularly authorised. An outsider may rely on indoor management when conditions are satisfied, but not on forgery or lack of apparent authority."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "turq",
+              "howard"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Registration protects notice and priority consequences under the Act."
+          }
+        ],
+        "wordCount": 191,
+        "source": "Generated revision question",
+        "topicIds": [
+          "borrow"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "debentures": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Debentures and floating charge.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A debenture is a debt instrument acknowledging or creating company indebtedness, whether secured or unsecured, subject to the statutory definition. Holders are creditors rather than members merely by holding debentures. Terms may provide interest, redemption and security."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s71",
+              "s77"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "A floating charge may attach to a changing class of assets until crystallisation; a fixed charge attaches to specified assets. Issue, trustee and security requirements depend on the Act and rules."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "salomon"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish repayment priority and contractual interest from shareholder dividend and residual rights."
+          }
+        ],
+        "wordCount": 136,
+        "source": "Generated revision question",
+        "topicIds": [
+          "debentures"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Debentures and floating charge.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A debenture is a debt instrument acknowledging or creating company indebtedness, whether secured or unsecured, subject to the statutory definition. Holders are creditors rather than members merely by holding debentures. Terms may provide interest, redemption and security."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s71",
+              "s77"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "A floating charge may attach to a changing class of assets until crystallisation; a fixed charge attaches to specified assets. Issue, trustee and security requirements depend on the Act and rules."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "salomon"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish repayment priority and contractual interest from shareholder dividend and residual rights."
+          }
+        ],
+        "wordCount": 165,
+        "source": "Generated revision question",
+        "topicIds": [
+          "debentures"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "majority": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Majority rule and minority protection.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "The rule in Foss v. Harbottle treats the company as the proper plaintiff for wrongs done to it and generally respects majority decisions on ratifiable internal matters. This promotes corporate autonomy and avoids multiple actions."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s241",
+              "s245"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Exceptions include acts beyond capacity or illegal, infringement of personal member rights, failure to obtain required special majority and fraud on minority where wrongdoers control the company."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "foss",
+              "edwards"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Statutory oppression, mismanagement and class-action remedies supplement common-law principles."
+          }
+        ],
+        "wordCount": 151,
+        "source": "Generated revision question",
+        "topicIds": [
+          "majority"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Majority rule and minority protection.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "The rule in Foss v. Harbottle treats the company as the proper plaintiff for wrongs done to it and generally respects majority decisions on ratifiable internal matters. This promotes corporate autonomy and avoids multiple actions."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s241",
+              "s245"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Exceptions include acts beyond capacity or illegal, infringement of personal member rights, failure to obtain required special majority and fraud on minority where wrongdoers control the company."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "foss",
+              "edwards",
+              "needle"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Statutory oppression, mismanagement and class-action remedies supplement common-law principles."
+          }
+        ],
+        "wordCount": 233,
+        "source": "Generated revision question",
+        "topicIds": [
+          "majority"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "oppression": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Oppression and mismanagement.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Sections 241–242 allow qualifying members to seek Tribunal relief for oppressive or prejudicial conduct and specified mismanagement. Oppression involves conduct that is burdensome, harsh or wrongful in the relevant corporate relationship; mere dissatisfaction is not enough."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s241"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Section 244 governs eligibility and possible waiver. The Tribunal may regulate future affairs, order purchase of shares or grant other statutory relief where requirements are met."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "shanti",
+              "needle"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish oppression from an isolated irregularity or ordinary commercial disagreement, and explain the statutory test."
+          }
+        ],
+        "wordCount": 160,
+        "source": "Generated revision question",
+        "topicIds": [
+          "oppression"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Oppression and mismanagement.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Sections 241–242 allow qualifying members to seek Tribunal relief for oppressive or prejudicial conduct and specified mismanagement. Oppression involves conduct that is burdensome, harsh or wrongful in the relevant corporate relationship; mere dissatisfaction is not enough."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s241"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Section 244 governs eligibility and possible waiver. The Tribunal may regulate future affairs, order purchase of shares or grant other statutory relief where requirements are met."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "shanti",
+              "needle",
+              "tata",
+              "dale"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish oppression from an isolated irregularity or ordinary commercial disagreement, and explain the statutory test."
+          }
+        ],
+        "wordCount": 289,
+        "source": "Generated revision question",
+        "topicIds": [
+          "oppression"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "merger": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Reconstruction and amalgamation.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Compromises, arrangements and amalgamations reorganise company rights, assets and liabilities through the statutory scheme. Sections 230–232 provide for disclosure, meetings of affected classes, prescribed approvals and Tribunal sanction; fast-track and other specialised regimes may apply."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s230",
+              "s233"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "The Tribunal examines statutory compliance, class representation and fairness without ordinarily substituting its commercial wisdom for informed majority decisions. Distinguish merger from mere acquisition of shares, winding up and insolvency resolution."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "miheer",
+              "hindustan"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Protect creditors and dissenting members according to law."
+          }
+        ],
+        "wordCount": 160,
+        "source": "Generated revision question",
+        "topicIds": [
+          "merger"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Reconstruction and amalgamation.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Compromises, arrangements and amalgamations reorganise company rights, assets and liabilities through the statutory scheme. Sections 230–232 provide for disclosure, meetings of affected classes, prescribed approvals and Tribunal sanction; fast-track and other specialised regimes may apply."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s230",
+              "s233"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "The Tribunal examines statutory compliance, class representation and fairness without ordinarily substituting its commercial wisdom for informed majority decisions. Distinguish merger from mere acquisition of shares, winding up and insolvency resolution."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "miheer",
+              "hindustan"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Protect creditors and dissenting members according to law."
+          }
+        ],
+        "wordCount": 186,
+        "source": "Generated revision question",
+        "topicIds": [
+          "merger"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "foreign": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Foreign companies and multinationals.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A foreign company within the statutory definition has a place of business in India, physically or through electronic mode, and conducts business activity in India. It must comply with prescribed filing, accounts and other requirements. Multinational enterprise is a broader economic description."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s379",
+              "s2"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Technology collaboration, foreign investment and taxation may involve FEMA, sectoral regulation and tax law in addition to company law."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish foreign company from an Indian-incorporated subsidiary of a foreign parent; separate legal personality continues to apply."
+          }
+        ],
+        "wordCount": 99,
+        "source": "Generated revision question",
+        "topicIds": [
+          "foreign"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Foreign companies and multinationals.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A foreign company within the statutory definition has a place of business in India, physically or through electronic mode, and conducts business activity in India. It must comply with prescribed filing, accounts and other requirements. Multinational enterprise is a broader economic description."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s379",
+              "s2"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Technology collaboration, foreign investment and taxation may involve FEMA, sectoral regulation and tax law in addition to company law."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish foreign company from an Indian-incorporated subsidiary of a foreign parent; separate legal personality continues to apply."
+          }
+        ],
+        "wordCount": 100,
+        "source": "Generated revision question",
+        "topicIds": [
+          "foreign"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "investigation": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Investigation, defunct companies and strike-off.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "The Companies Act provides for inspection, inquiry and investigation into company affairs, including investigation by the Serious Fraud Investigation Office in specified circumstances. Authorities may require information and records and proceed according to statutory powers and safeguards."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s206",
+              "s248",
+              "s447"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Investigation determines facts; it does not itself establish guilt. Strike-off of a defunct company is distinct from fraud investigation and liquidation and requires prescribed notice and conditions."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "dda"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Remedies and liabilities depend on the statutory finding and procedure."
+          }
+        ],
+        "wordCount": 125,
+        "source": "Generated revision question",
+        "topicIds": [
+          "investigation"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Investigation, defunct companies and strike-off.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "The Companies Act provides for inspection, inquiry and investigation into company affairs, including investigation by the Serious Fraud Investigation Office in specified circumstances. Authorities may require information and records and proceed according to statutory powers and safeguards."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s206",
+              "s248",
+              "s447"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Investigation determines facts; it does not itself establish guilt. Strike-off of a defunct company is distinct from fraud investigation and liquidation and requires prescribed notice and conditions."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "dda"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Remedies and liabilities depend on the statutory finding and procedure."
+          }
+        ],
+        "wordCount": 144,
+        "source": "Generated revision question",
+        "topicIds": [
+          "investigation"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "tribunals": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on NCLT and NCLAT.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "The National Company Law Tribunal exercises company-law and assigned insolvency jurisdiction; the NCLAT hears statutory appeals. The Companies Act establishes their constitution, jurisdiction and procedural powers."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s408"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Tribunals are specialised bodies but must preserve independence, natural justice and jurisdictional limits. Further statutory appeal and constitutional judicial review are distinct."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "nclt"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Identify the particular remedy and enabling provision before approaching a forum."
+          }
+        ],
+        "wordCount": 108,
+        "source": "Generated revision question",
+        "topicIds": [
+          "tribunals"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain NCLT and NCLAT.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "The National Company Law Tribunal exercises company-law and assigned insolvency jurisdiction; the NCLAT hears statutory appeals. The Companies Act establishes their constitution, jurisdiction and procedural powers."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s408"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Tribunals are specialised bodies but must preserve independence, natural justice and jurisdictional limits. Further statutory appeal and constitutional judicial review are distinct."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "nclt"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Identify the particular remedy and enabling provision before approaching a forum."
+          }
+        ],
+        "wordCount": 124,
+        "source": "Generated revision question",
+        "topicIds": [
+          "tribunals"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "winding": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Winding up: grounds and modes.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "Winding up is the statutory process of realising assets, settling liabilities and ultimately dissolving a company. Under the amended Companies Act, Tribunal winding up occurs on the grounds in Section 271, such as special resolution, specified unlawful conduct, persistent default in filings or just and equitable grounds."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s270",
+              "ibc",
+              "ibc59"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Insolvency resolution and liquidation for debt default are generally governed by the IBC; voluntary liquidation of eligible solvent corporate persons is under Section 59 IBC. Historical members' and creditors' voluntary winding up are syllabus history, not current Companies Act procedures."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ebrahimi",
+              "hindover"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish winding up from dissolution and strike-off."
+          }
+        ],
+        "wordCount": 181,
+        "source": "Generated revision question",
+        "topicIds": [
+          "winding"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Winding up: grounds and modes.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "Winding up is the statutory process of realising assets, settling liabilities and ultimately dissolving a company. Under the amended Companies Act, Tribunal winding up occurs on the grounds in Section 271, such as special resolution, specified unlawful conduct, persistent default in filings or just and equitable grounds."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s270",
+              "ibc",
+              "ibc59"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Insolvency resolution and liquidation for debt default are generally governed by the IBC; voluntary liquidation of eligible solvent corporate persons is under Section 59 IBC. Historical members' and creditors' voluntary winding up are syllabus history, not current Companies Act procedures."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "ebrahimi",
+              "hindover",
+              "swiss"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish winding up from dissolution and strike-off."
+          }
+        ],
+        "wordCount": 265,
+        "source": "Generated revision question",
+        "topicIds": [
+          "winding"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "liquidator": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Liquidator, contributories and preferential payments.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "A company liquidator takes custody and control of assets, collects claims, realises property, maintains accounts and distributes proceeds under the governing process. Tribunal supervision and statutory duties protect creditors, members and the integrity of liquidation."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s275",
+              "s326",
+              "ibc33"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Companies Act winding up and IBC liquidation have different appointment, procedure and priority rules. Under the IBC, Section 53 establishes the statutory distribution waterfall."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "swiss"
+            ],
+            "detail": false
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Do not combine the historical preferential payment rules with the IBC distribution order."
+          }
+        ],
+        "wordCount": 132,
+        "source": "Generated revision question",
+        "topicIds": [
+          "liquidator"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Liquidator, contributories and preferential payments.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "A company liquidator takes custody and control of assets, collects claims, realises property, maintains accounts and distributes proceeds under the governing process. Tribunal supervision and statutory duties protect creditors, members and the integrity of liquidation."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s275",
+              "s326",
+              "ibc33"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Companies Act winding up and IBC liquidation have different appointment, procedure and priority rules. Under the IBC, Section 53 establishes the statutory distribution waterfall."
+          },
+          {
+            "heading": "Case laws",
+            "cases": [
+              "swiss"
+            ],
+            "detail": true
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Do not combine the historical preferential payment rules with the IBC distribution order."
+          }
+        ],
+        "wordCount": 146,
+        "source": "Generated revision question",
+        "topicIds": [
+          "liquidator"
+        ],
+        "kind": "compact model answer"
+      }
+    },
+    "unregistered": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Winding up unregistered companies.",
+        "blocks": [
+          {
+            "heading": "Meaning and essentials",
+            "text": "The Companies Act permits winding up of qualifying unregistered companies under specified circumstances and procedure. The statutory definition excludes certain bodies and ordinary registered companies. The remedy enables collective resolution of liabilities where the conditions are met."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s375"
+            ]
+          },
+          {
+            "heading": "Legal rule and limitations",
+            "text": "Identify whether the body falls within the statutory category, establish a recognised ground and use the appropriate Tribunal procedure. The mere absence of incorporation does not automatically create jurisdiction."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish unregistered-company winding up from strike-off of a registered company."
+          }
+        ],
+        "wordCount": 93,
+        "source": "Generated revision question",
+        "topicIds": [
+          "unregistered"
+        ],
+        "kind": "compact model answer"
+      },
+      "B": {
+        "part": "B",
+        "prompt": "Explain Winding up unregistered companies.",
+        "blocks": [
+          {
+            "heading": "Introduction and legal principles",
+            "text": "The Companies Act permits winding up of qualifying unregistered companies under specified circumstances and procedure. The statutory definition excludes certain bodies and ordinary registered companies. The remedy enables collective resolution of liabilities where the conditions are met."
+          },
+          {
+            "heading": "Statutory foundation / related provisions",
+            "sections": [
+              "s375"
+            ]
+          },
+          {
+            "heading": "Scope, exceptions and application",
+            "text": "Identify whether the body falls within the statutory category, establish a recognised ground and use the appropriate Tribunal procedure. The mere absence of incorporation does not automatically create jurisdiction."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Distinguish unregistered-company winding up from strike-off of a registered company."
+          }
+        ],
+        "wordCount": 94,
+        "source": "Generated revision question",
+        "topicIds": [
+          "unregistered"
+        ],
+        "kind": "compact model answer"
+      }
+    }
+  },
+  "questions": [
+    {
+      "part": "B",
+      "prompt": "Explain the Doctrine of Ultra-vires with relevant case laws.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "An act beyond the company's lawful objects or capacity is ultra vires the company under the classic doctrine and cannot be ratified simply by unanimous member consent. An act within corporate capacity but beyond directors' authority is different and may be capable of ratification by the proper organ."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s4",
+            "s6"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Distinguish ultra vires the Act, memorandum, articles and directors. Remedies may include injunction, recovery of misapplied funds or tracing where legally available."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "ashbury",
+            "lakh",
+            "attorney"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Read the Companies Act 2013 and the actual objects clause; classic cases are historical authorities, not a substitute for the modern text."
+        }
+      ],
+      "wordCount": 256,
+      "source": "Assignment I",
+      "topicIds": [
+        "ultra"
+      ],
+      "kind": "compact model answer",
+      "id": "q01",
+      "topic": "ultra"
+    },
+    {
+      "part": "B",
+      "prompt": "Explain the Doctrine of Constructive Notice with relevant cases.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Constructive notice treats persons dealing with a company as knowing its publicly available constitutional documents. It prevents outsiders from claiming ignorance of externally ascertainable limitations in the memorandum or articles."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s4",
+            "s5",
+            "s10"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "The doctrine does not require outsiders to verify every internal resolution; indoor management is its counterbalance. Where a document itself shows a mandatory signature or authority requirement has not been met, constructive notice may defeat the claim."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "kotla",
+            "turq"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish public limits from internal procedural irregularity."
+        }
+      ],
+      "wordCount": 191,
+      "source": "Assignment I",
+      "topicIds": [
+        "notice"
+      ],
+      "kind": "compact model answer",
+      "id": "q02",
+      "topic": "notice"
+    },
+    {
+      "part": "A",
+      "prompt": "Debentures",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "A debenture is a debt instrument acknowledging or creating company indebtedness, whether secured or unsecured, subject to the statutory definition. Holders are creditors rather than members merely by holding debentures. Terms may provide interest, redemption and security."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s71",
+            "s77"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "A floating charge may attach to a changing class of assets until crystallisation; a fixed charge attaches to specified assets. Issue, trustee and security requirements depend on the Act and rules."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "salomon"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish repayment priority and contractual interest from shareholder dividend and residual rights."
+        }
+      ],
+      "wordCount": 136,
+      "source": "Assignment I",
+      "topicIds": [
+        "debentures"
+      ],
+      "kind": "compact model answer",
+      "id": "q03",
+      "topic": "debentures"
+    },
+    {
+      "part": "A",
+      "prompt": "Reconstruction and Amalgamation",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Compromises, arrangements and amalgamations reorganise company rights, assets and liabilities through the statutory scheme. Sections 230–232 provide for disclosure, meetings of affected classes, prescribed approvals and Tribunal sanction; fast-track and other specialised regimes may apply."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s230",
+            "s233"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "The Tribunal examines statutory compliance, class representation and fairness without ordinarily substituting its commercial wisdom for informed majority decisions. Distinguish merger from mere acquisition of shares, winding up and insolvency resolution."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "miheer",
+            "hindustan"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Protect creditors and dissenting members according to law."
+        }
+      ],
+      "wordCount": 160,
+      "source": "Assignment I",
+      "topicIds": [
+        "merger"
+      ],
+      "kind": "compact model answer",
+      "id": "q04",
+      "topic": "merger"
+    },
+    {
+      "part": "A",
+      "prompt": "Quorum",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "Quorum is the minimum number of members required to be personally present for a valid general meeting, subject to Section 103 of the Companies Act, 2013 and the articles. Unless the articles require a larger number, a private company ordinarily requires two members personally present; public companies ordinarily require five, fifteen or thirty depending on membership size. Failure to achieve quorum within the prescribed period leads to the statutory adjournment or cancellation consequences. A proxy is ordinarily not counted as a member personally present merely by acting as proxy. Board meeting quorum is separately governed by Section 174."
+        },
+        {
+          "heading": "Statutory foundation",
+          "sections": [
+            "s101",
+            "s173"
+          ]
+        }
+      ],
+      "wordCount": 111,
+      "source": "Assignment I",
+      "topicIds": [
+        "meetings"
+      ],
+      "kind": "compact model answer",
+      "id": "q05",
+      "topic": "meetings"
+    },
+    {
+      "part": "A",
+      "prompt": "Dividends",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Dividend is distribution of permissible profits to shareholders according to their rights. Section 123 regulates sources, declaration and payment, including depreciation and statutory conditions. Interim dividend is declared by the board under applicable rules."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s123",
+            "s61"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Unpaid dividends must be transferred to the unpaid dividend account and ultimately to the Investor Education and Protection Fund where statutory conditions are met. Bonus shares capitalise permitted reserves rather than distribute cash."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "bacha"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The company cannot distribute capital as dividend contrary to law."
+        }
+      ],
+      "wordCount": 126,
+      "source": "Assignment I",
+      "topicIds": [
+        "dividend"
+      ],
+      "kind": "compact model answer",
+      "id": "q06",
+      "topic": "dividend"
+    },
+    {
+      "part": "B",
+      "prompt": "What is prospectus? Which precautions should be taken in drafting prospectus?",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "A prospectus is a document inviting the public to subscribe for or purchase securities, subject to the statutory definition and disclosure rules. It should disclose material information concerning the issuer, offer, risks, financial position and prescribed matters accurately."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s23",
+            "s34"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Material false statements or misleading omissions can attract civil and criminal liability under Sections 34–36 and related remedies. Derry concerns common-law fraud, which differs from statutory liability."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "derry",
+            "edg",
+            "reese"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish public offer from private placement; do not treat the historical statement in lieu of prospectus as current procedure."
+        }
+      ],
+      "wordCount": 241,
+      "source": "Assignment II",
+      "topicIds": [
+        "prospectus"
+      ],
+      "kind": "compact model answer",
+      "id": "q07",
+      "topic": "prospectus"
+    },
+    {
+      "part": "B",
+      "prompt": "Explain the different kinds of winding up of the companies.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Winding up is the statutory process of realising assets, settling liabilities and ultimately dissolving a company. Under the amended Companies Act, Tribunal winding up occurs on the grounds in Section 271, such as special resolution, specified unlawful conduct, persistent default in filings or just and equitable grounds."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s270",
+            "ibc",
+            "ibc59",
+            "s275",
+            "s326",
+            "ibc33"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Insolvency resolution and liquidation for debt default are generally governed by the IBC; voluntary liquidation of eligible solvent corporate persons is under Section 59 IBC. Historical members' and creditors' voluntary winding up are syllabus history, not current Companies Act procedures."
+        },
+        {
+          "heading": "Liquidator, contributories and preferential payments",
+          "text": "A company liquidator takes custody and control of assets, collects claims, realises property, maintains accounts and distributes proceeds under the governing process. Tribunal supervision and statutory duties protect creditors, members and the integrity of liquidation. Companies Act winding up and IBC liquidation have different appointment, procedure and priority rules. Under the IBC, Section 53 establishes the statutory distribution waterfall. Do not combine the historical preferential payment rules with the IBC distribution order."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "ebrahimi",
+            "hindover",
+            "swiss"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish winding up from dissolution and strike-off."
+        }
+      ],
+      "wordCount": 356,
+      "source": "Assignment II",
+      "topicIds": [
+        "winding",
+        "liquidator"
+      ],
+      "kind": "compact model answer",
+      "id": "q08",
+      "topic": "winding"
+    },
+    {
+      "part": "A",
+      "prompt": "Corporate Personality",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Incorporation gives the company a separate legal identity distinct from members, even where one shareholder exercises substantial control. Company property belongs to the company; its debts are normally its own. A shareholder owns shares, not a proportionate legal interest in each company asset."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s9"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "The principle supports perpetual succession, contractual capacity and limited liability where applicable. Courts may disregard separate personality only on recognised grounds, not merely because ownership is concentrated."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "salomon",
+            "macaura"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The distinction governs creditor claims, insurance and employment relationships."
+        }
+      ],
+      "wordCount": 159,
+      "source": "Assignment II",
+      "topicIds": [
+        "personality"
+      ],
+      "kind": "compact model answer",
+      "id": "q09",
+      "topic": "personality"
+    },
+    {
+      "part": "A",
+      "prompt": "Share Certificate",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "Section 46 of the Companies Act, 2013 treats a share certificate issued under the prescribed procedure as prima facie evidence of title to the shares. It identifies the shareholder and shares held and facilitates proof of membership or transfer. Depository records govern securities held in dematerialised form. The certificate is not a conveyance of the company’s assets and does not by itself validate an unlawful or forged issue. Issue, duplicate certificates and transfer must comply with the Act and rules. Shareholders own shares, while company property belongs to the separate corporate entity."
+        },
+        {
+          "heading": "Statutory foundation",
+          "sections": [
+            "s43",
+            "s56"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "macaura"
+          ],
+          "detail": false
+        }
+      ],
+      "wordCount": 136,
+      "source": "Assignment II",
+      "topicIds": [
+        "shares"
+      ],
+      "kind": "compact model answer",
+      "id": "q10",
+      "topic": "shares"
+    },
+    {
+      "part": "A",
+      "prompt": "Promoters",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "A promoter undertakes to form a company and bring it into existence. Promoters occupy a fiduciary position concerning the company being formed; they must disclose material interests and secret profits to an independent board or informed members as appropriate."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s3",
+            "sra"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "A company may seek rescission or recovery of undisclosed profit subject to legal conditions. Promoters may incur personal liability under pre-incorporation contracts or statutory prospectus provisions."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "erlanger",
+            "gluck"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish promoter from a professional acting only in a professional capacity."
+        }
+      ],
+      "wordCount": 157,
+      "source": "Assignment II",
+      "topicIds": [
+        "promoters"
+      ],
+      "kind": "compact model answer",
+      "id": "q11",
+      "topic": "promoters"
+    },
+    {
+      "part": "A",
+      "prompt": "Constructive Notice",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Constructive notice treats persons dealing with a company as knowing its publicly available constitutional documents. It prevents outsiders from claiming ignorance of externally ascertainable limitations in the memorandum or articles."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s4",
+            "s5",
+            "s10"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "The doctrine does not require outsiders to verify every internal resolution; indoor management is its counterbalance. Where a document itself shows a mandatory signature or authority requirement has not been met, constructive notice may defeat the claim."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "kotla",
+            "turq"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish public limits from internal procedural irregularity."
+        }
+      ],
+      "wordCount": 153,
+      "source": "Assignment II",
+      "topicIds": [
+        "notice"
+      ],
+      "kind": "compact model answer",
+      "id": "q12",
+      "topic": "notice"
+    },
+    {
+      "part": "A",
+      "prompt": "Government Company",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "Section 2(45) of the Companies Act, 2013 defines a government company as a company in which not less than 51% of the paid-up share capital is held by the Central Government, one or more State Governments, or jointly by them, and includes a subsidiary of such a government company. It retains separate corporate personality and is governed by the Act, subject to special statutory provisions. Government ownership does not automatically make every debt a government debt. Audit, reporting and public accountability requirements may apply. Distinguish a government company from a statutory corporation and a departmental undertaking."
+        },
+        {
+          "heading": "Statutory foundation",
+          "sections": [
+            "s2",
+            "s9",
+            "s139"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "salomon"
+          ],
+          "detail": false
+        }
+      ],
+      "wordCount": 146,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "forms"
+      ],
+      "kind": "compact model answer",
+      "id": "q13",
+      "topic": "forms"
+    },
+    {
+      "part": "A",
+      "prompt": "Restriction of Transfer of shares",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Transfer of securities is governed by the Act, applicable depository rules and articles. Private-company articles may restrict transfer lawfully; a public company's securities are generally freely transferable subject to law. Transmission by operation of law differs from voluntary transfer."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s56",
+            "s5"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Where registration is refused, notice, reasons and statutory appeal or rectification remedies may be available. A restriction must be consistent with the Act and applicable constitutional documents."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "bajaj",
+            "rangaraj"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish legal title recorded by the company from contractual rights between transferor and transferee."
+        }
+      ],
+      "wordCount": 162,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "transfer"
+      ],
+      "kind": "compact model answer",
+      "id": "q14",
+      "topic": "transfer"
+    },
+    {
+      "part": "A",
+      "prompt": "Share Capital",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Share capital may be authorised, issued, subscribed, called-up and paid-up. Alteration, further issues, rights offers and reduction follow distinct statutory procedures. Reduction of capital generally requires special resolution and Tribunal confirmation with creditor safeguards, subject to statutory exceptions."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s61",
+            "s66",
+            "s68"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "A company must not use capital transactions to defeat creditors or manipulate control. Directors must act for proper purpose and comply with issue and voting requirements."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "dale",
+            "howard-smith"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish alteration of authorised capital from reduction of paid-up capital and from buy-back."
+        }
+      ],
+      "wordCount": 163,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "capital"
+      ],
+      "kind": "compact model answer",
+      "id": "q15",
+      "topic": "capital"
+    },
+    {
+      "part": "A",
+      "prompt": "Foreign Companies",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "A foreign company within the statutory definition has a place of business in India, physically or through electronic mode, and conducts business activity in India. It must comply with prescribed filing, accounts and other requirements. Multinational enterprise is a broader economic description."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s379",
+            "s2"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Technology collaboration, foreign investment and taxation may involve FEMA, sectoral regulation and tax law in addition to company law."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish foreign company from an Indian-incorporated subsidiary of a foreign parent; separate legal personality continues to apply."
+        }
+      ],
+      "wordCount": 99,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "foreign"
+      ],
+      "kind": "compact model answer",
+      "id": "q16",
+      "topic": "foreign"
+    },
+    {
+      "part": "A",
+      "prompt": "Dividends",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Dividend is distribution of permissible profits to shareholders according to their rights. Section 123 regulates sources, declaration and payment, including depreciation and statutory conditions. Interim dividend is declared by the board under applicable rules."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s123",
+            "s61"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Unpaid dividends must be transferred to the unpaid dividend account and ultimately to the Investor Education and Protection Fund where statutory conditions are met. Bonus shares capitalise permitted reserves rather than distribute cash."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "bacha"
+          ],
+          "detail": false
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The company cannot distribute capital as dividend contrary to law."
+        }
+      ],
+      "wordCount": 126,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "dividend"
+      ],
+      "kind": "compact model answer",
+      "id": "q17",
+      "topic": "dividend"
+    },
+    {
+      "part": "B",
+      "prompt": "Explain the Doctrine of indoor management.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "The rule in Turquand protects an outsider dealing in good faith with a company whose transaction is within apparent authority, by permitting the assumption that internal formalities have been complied with. It balances constructive notice of public documents."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s5",
+            "s179"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Exceptions include actual knowledge of irregularity, suspicious circumstances requiring inquiry, forgery and transactions outside apparent authority. It does not validate an act beyond corporate capacity."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "turq",
+            "mahony",
+            "ruben",
+            "howard"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Test the outsider's good faith, the apparent authority and the nature of the defect."
+        }
+      ],
+      "wordCount": 270,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "indoor"
+      ],
+      "kind": "compact model answer",
+      "id": "q18",
+      "topic": "indoor"
+    },
+    {
+      "part": "B",
+      "prompt": "Explain the meaning and characteristics of the company.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "A company is an incorporated association recognised as a distinct legal person. Registration creates perpetual succession, capacity to own property, contract and sue or be sued. Limited liability depends on company type; shareholders generally risk only their agreed liability."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s2",
+            "s3",
+            "s9"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "A company acts through human agents and its constitutional organs. Its separate identity continues despite changes in membership."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "salomon",
+            "lee",
+            "bacha",
+            "macaura"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish the company from a partnership and from its shareholders; statutory exceptions may impose personal liability."
+        }
+      ],
+      "wordCount": 299,
+      "source": "Mid-sem I",
+      "topicIds": [
+        "company"
+      ],
+      "kind": "compact model answer",
+      "id": "q19",
+      "topic": "company"
+    },
+    {
+      "part": "A",
+      "prompt": "Auditors",
+      "blocks": [
+        {
+          "heading": "Meaning and essentials",
+          "text": "Companies must maintain books and prepare financial statements giving a true and fair view in accordance with applicable standards. Auditors are appointed under statutory procedure and must meet independence, eligibility and disqualification requirements."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s128",
+            "s139"
+          ]
+        },
+        {
+          "heading": "Legal rule and limitations",
+          "text": "Auditors examine records, report to members and discharge statutory reporting duties, including applicable fraud-reporting requirements. Directors remain responsible for accounts; audit is not a guarantee against all fraud."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Distinguish statutory audit, internal audit and audit committee functions."
+        }
+      ],
+      "wordCount": 92,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "audit"
+      ],
+      "kind": "compact model answer",
+      "id": "q20",
+      "topic": "audit"
+    },
+    {
+      "part": "A",
+      "prompt": "Lien on Shares (paper wording: Lie on Share)",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "A lien on shares is a right, ordinarily created by the articles, to retain or enforce security over shares for specified sums due to the company. It is distinct from forfeiture, which terminates membership rights in shares under the prescribed procedure. The company must establish that the articles confer a lien and comply with any notice and sale requirements. Whether a lien extends to fully paid shares or to particular debts depends on lawful articles and governing rules. A lien cannot be used to evade statutory capital-maintenance or transfer protections."
+        },
+        {
+          "heading": "Statutory foundation",
+          "sections": [
+            "s49",
+            "s5"
+          ]
+        }
+      ],
+      "wordCount": 104,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "calls"
+      ],
+      "kind": "compact model answer",
+      "id": "q21",
+      "topic": "calls"
+    },
+    {
+      "part": "A",
+      "prompt": "Proxy",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "Section 105 of the Companies Act, 2013 permits a member entitled to attend and vote at a meeting to appoint another person as proxy, subject to statutory requirements. A proxy need not ordinarily be a member, but has no right to speak and generally votes only on a poll unless applicable law provides otherwise. The prescribed instrument and deposit requirements must be observed. A proxy is distinct from an authorised corporate representative and does not ordinarily count towards personally present member quorum. Proxy voting enables participation despite absence while preserving lawful meeting procedure."
+        },
+        {
+          "heading": "Statutory foundation",
+          "sections": [
+            "s101"
+          ]
+        }
+      ],
+      "wordCount": 102,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "meetings"
+      ],
+      "kind": "compact model answer",
+      "id": "q22",
+      "topic": "meetings"
+    },
+    {
+      "part": "A",
+      "prompt": "Perpetual Succession",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "Perpetual succession means that a company continues as a legal person despite changes, death, insolvency or retirement of its members. Under Section 9 of the Companies Act, 2013 registration creates a body corporate with perpetual succession. Its property, contracts and debts remain its own rather than passing automatically to changing shareholders. Membership can change by transfer or transmission without dissolving the company. The company ceases to exist only through lawful dissolution, strike-off or another statutory process. This is a consequence of separate corporate personality, not an exemption from winding-up law."
+        },
+        {
+          "heading": "Statutory foundation",
+          "sections": [
+            "s9",
+            "s248"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "salomon"
+          ],
+          "detail": false
+        }
+      ],
+      "wordCount": 136,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "company"
+      ],
+      "kind": "compact model answer",
+      "id": "q23",
+      "topic": "company"
+    },
+    {
+      "part": "A",
+      "prompt": "Charge",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "A charge under Section 2(16) of the Companies Act, 2013 includes an interest or lien created on company property or assets or undertakings as security, and includes a mortgage. A fixed charge attaches to specified assets; a floating charge may cover a changing class of assets until crystallisation. Section 77 regulates registration of charges, with statutory consequences for non-registration against liquidators and creditors. The underlying repayment obligation is distinct from enforceability of security. Charges protect lenders while registration promotes transparency and priority certainty."
+        },
+        {
+          "heading": "Statutory foundation",
+          "sections": [
+            "s2",
+            "s77"
+          ]
+        }
+      ],
+      "wordCount": 95,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "borrow"
+      ],
+      "kind": "compact model answer",
+      "id": "q24",
+      "topic": "borrow"
+    },
+    {
+      "part": "B",
+      "prompt": "Differences between Memorandum of association and Article of Association.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "The memorandum defines the company's fundamental constitution and objects; the articles provide rules for internal administration. Both bind company and members under statute, but articles are subordinate to the memorandum and both are subordinate to the Act."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s4",
+            "s5",
+            "s6",
+            "s10"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "The memorandum determines the permitted sphere of action, whereas articles regulate how authorised action is carried out. Alteration procedures and restrictions differ."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "ashbury",
+            "hickman"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "An ultra vires object cannot be validated merely by changing articles or by unanimous approval."
+        }
+      ],
+      "wordCount": 199,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "compare"
+      ],
+      "kind": "compact model answer",
+      "id": "q25",
+      "topic": "compare"
+    },
+    {
+      "part": "B",
+      "prompt": "Discuss the Duties and Liabilities of Directors.",
+      "blocks": [
+        {
+          "heading": "Introduction and legal principles",
+          "text": "Directors manage the company's affairs through the board within the Act, memorandum and articles. Section 166 requires good faith, due care, skill, diligence, independent judgment, avoidance of conflicts and undue gain. Appointment, qualification, disclosure and removal are governed by statute."
+        },
+        {
+          "heading": "Statutory foundation / related provisions",
+          "sections": [
+            "s149",
+            "s164",
+            "s179",
+            "s184"
+          ]
+        },
+        {
+          "heading": "Scope, exceptions and application",
+          "text": "Directors are fiduciaries of the company and must exercise powers for proper purposes, not personal benefit or control manipulation. Breach may lead to restitution, civil or statutory liability; mere office does not make every director personally liable for every company debt."
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "regal",
+            "aberdeen",
+            "dale",
+            "howard-smith"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Examine role, knowledge and statutory basis."
+        }
+      ],
+      "wordCount": 303,
+      "source": "Mid-sem II",
+      "topicIds": [
+        "directors"
+      ],
+      "kind": "compact model answer",
+      "id": "q26",
+      "topic": "directors"
+    }
+  ],
+  "problemAnswers": {
+    "majority-debt": {
+      "part": "C",
+      "prompt": "Majority shareholder sued personally",
+      "source": "Mid-semester problem (paraphrased)",
+      "topicIds": [
+        "personality"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A holds 60% of a validly incorporated company; company incurs debt; creditor sues A personally merely because A controls it."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Corporate personality and perpetual succession and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Incorporation gives the company a separate legal identity distinct from members, even where one shareholder exercises substantial control. Company property belongs to the company; its debts are normally its own. A shareholder owns shares, not a proportionate legal interest in each company asset.",
+          "sections": [
+            "s9"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "salomon",
+            "macaura"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The company validly exists and incurred its own debt. A's 60% shareholding does not make A the owner of the company's assets or personally responsible for its obligations. No personal guarantee, statutory exception or misuse is stated."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The creditor's claim lies against the company; A is not personally liable merely because A controls it."
+        }
+      ],
+      "wordCount": 261,
+      "kind": "IRAC model answer"
+    },
+    "veil-prob": {
+      "part": "C",
+      "prompt": "Company used to evade restriction",
+      "source": "Mid-semester problem (paraphrased)",
+      "topicIds": [
+        "veil"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A controls a company used as device to evade a statutory restriction applying to A."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Lifting corporate veil and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Lifting the corporate veil means looking behind separate personality to identify the persons controlling or using the company where law permits. Grounds include statutory liability, fraud, sham arrangements and deliberate evasion of an existing legal obligation.",
+          "sections": [
+            "s9",
+            "s447"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "gilford",
+            "jones"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The stated purpose is evasion of a statutory restriction applicable to A, not simply concentration of shareholding. The court should identify the restriction and whether the company is a sham or device defeating its operation."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "If the misuse is proved and the law permits the remedy, the court may look behind the corporate veil; control alone would not suffice."
+        }
+      ],
+      "wordCount": 239,
+      "kind": "IRAC model answer"
+    },
+    "pre-contract": {
+      "part": "C",
+      "prompt": "Promoter contracts before incorporation",
+      "source": "Mid-semester problem (paraphrased)",
+      "topicIds": [
+        "preinc"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A signs for proposed company; after incorporation company refuses to perform."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Pre-incorporation contracts and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "A company cannot at common law authorise or ratify a contract made before its existence. A promoter purporting to contract on behalf of a proposed company may incur personal liability depending on the terms and governing law.",
+          "sections": [
+            "sra",
+            "s9"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "kelner"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The company did not exist when A signed and therefore could not authorise an agent. Its later incorporation alone does not bind it. Examine the contract terms, promoter liability and whether the statutory specific-relief conditions, including communicated acceptance, were fulfilled."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Absent a fresh contract or qualifying statutory enforcement, the company is not automatically bound. A's liability depends on the agreement and applicable law."
+        }
+      ],
+      "wordCount": 195,
+      "kind": "IRAC model answer"
+    },
+    "call-prob": {
+      "part": "C",
+      "prompt": "Unpaid call",
+      "source": "Mid-semester problem (paraphrased)",
+      "topicIds": [
+        "calls"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Shareholder paid Rs 6 on Rs 10 share and refuses valid Rs 4 call."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Calls, forfeiture, surrender and lien and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "A call requires payment of unpaid share capital in accordance with issue terms, articles and a valid decision by the competent organ. A shareholder is liable to pay a valid call. Uniformity requirements apply where the statute requires calls on shares of the same class on a uniform basis.",
+          "sections": [
+            "s49",
+            "s5"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "allen"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Four rupees remain unpaid per share and the call is stated to be valid. The shareholder's obligation arises from the issue terms and articles. Any forfeiture must follow the prescribed notice and procedural safeguards."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The company can enforce the valid unpaid call and, where authorised, use lawful forfeiture procedures."
+        }
+      ],
+      "wordCount": 201,
+      "kind": "IRAC model answer"
+    },
+    "loan-prob": {
+      "part": "C",
+      "prompt": "Missing internal borrowing resolution",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "indoor"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Lender deals with board acting within apparent authority, but required internal resolution was not passed."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Indoor management and exceptions and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "The rule in Turquand protects an outsider dealing in good faith with a company whose transaction is within apparent authority, by permitting the assumption that internal formalities have been complied with. It balances constructive notice of public documents.",
+          "sections": [
+            "s179",
+            "s5"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "turq",
+            "mahony"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The board appears to have authority externally and the defect is a missing internal resolution. If the lender acted in good faith without knowledge or suspicious circumstances, the rule in Turquand protects reliance on internal regularity."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The company may be bound unless an exception such as forgery, knowledge or an external statutory restriction is established."
+        }
+      ],
+      "wordCount": 236,
+      "kind": "IRAC model answer"
+    },
+    "forged": {
+      "part": "C",
+      "prompt": "Forged certificate",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "indoor"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Secretary issues certificate bearing forged signatures."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Indoor management and exceptions and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "The rule in Turquand protects an outsider dealing in good faith with a company whose transaction is within apparent authority, by permitting the assumption that internal formalities have been complied with. It balances constructive notice of public documents.",
+          "sections": [
+            "s43",
+            "s5",
+            "s179"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "ruben",
+            "turq"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Forged signatures are not a genuine internal act performed irregularly. The rule of indoor management assumes authentic corporate acts with internal compliance; it does not ordinarily create authority from a forged document."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The outsider cannot enforce the certificate merely by invoking indoor management. Separate facts supporting estoppel would need proof."
+        }
+      ],
+      "wordCount": 224,
+      "kind": "IRAC model answer"
+    },
+    "object": {
+      "part": "C",
+      "prompt": "Contract outside objects",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "ultra"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Company enters transaction wholly outside stated objects and shareholders unanimously approve."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Doctrine of ultra vires and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "An act beyond the company's lawful objects or capacity is ultra vires the company under the classic doctrine and cannot be ratified simply by unanimous member consent. An act within corporate capacity but beyond directors' authority is different and may be capable of ratification by the proper organ.",
+          "sections": [
+            "s4",
+            "s6"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "ashbury",
+            "lakh"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The facts state the transaction is wholly beyond the company's objects, not merely outside a director's authority. Unanimity cannot confer corporate capacity where the act is truly ultra vires under the applicable doctrine."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Member approval alone cannot validate the act; lawful alteration may permit future acts but does not automatically ratify a past ultra vires transaction."
+        }
+      ],
+      "wordCount": 252,
+      "kind": "IRAC model answer"
+    },
+    "control": {
+      "part": "C",
+      "prompt": "Director issues shares to himself",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "directors"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Director allots new shares primarily to acquire majority control."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Directors: appointment, powers, duties and liability and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Directors manage the company's affairs through the board within the Act, memorandum and articles. Section 166 requires good faith, due care, skill, diligence, independent judgment, avoidance of conflicts and undue gain. Appointment, qualification, disclosure and removal are governed by statute.",
+          "sections": [
+            "s164",
+            "s149",
+            "s179",
+            "s184"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "dale",
+            "regal"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The allotment power exists to serve lawful corporate purposes, including raising capital where needed. Using it principally to secure a director's own control is an improper purpose. Examine the board's reasons and the circumstances of the issue."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The allotment is vulnerable to challenge, with statutory or equitable remedies depending on the facts and eligibility."
+        }
+      ],
+      "wordCount": 249,
+      "kind": "IRAC model answer"
+    },
+    "misstate": {
+      "part": "C",
+      "prompt": "False prospectus",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "prospectus"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Promoter/directors issue material false statement inducing subscription."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Prospectus: issue, contents and misstatement and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "A prospectus is a document inviting the public to subscribe for or purchase securities, subject to the statutory definition and disclosure rules. It should disclose material information concerning the issuer, offer, risks, financial position and prescribed matters accurately.",
+          "sections": [
+            "s34",
+            "s23"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "edg",
+            "derry"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "A material false statement allegedly induced subscription. Identify the statement, defendants responsible for the prospectus, applicable statutory liability and available defences. A civil compensation claim and criminal prosecution have distinct legal requirements."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The subscriber may have statutory and other remedies if the requirements are proved; criminal liability must be established under the applicable provision."
+        }
+      ],
+      "wordCount": 233,
+      "kind": "IRAC model answer"
+    },
+    "minority": {
+      "part": "C",
+      "prompt": "Minority challenges oppressive allotment",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "oppression"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Majority arranges allotment allegedly to dilute minority and retain control."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Oppression and mismanagement and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Sections 241–242 allow qualifying members to seek Tribunal relief for oppressive or prejudicial conduct and specified mismanagement. Oppression involves conduct that is burdensome, harsh or wrongful in the relevant corporate relationship; mere dissatisfaction is not enough.",
+          "sections": [
+            "s241"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "needle",
+            "shanti"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Dilution alone does not prove oppression: a genuine capital requirement may justify a properly authorised issue. If the dominant purpose is to perpetuate control unfairly, the conduct may prejudice minority interests. The petitioner must meet Section 244 or obtain waiver."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The Tribunal may grant Section 242 relief if the statutory oppression or prejudice test is satisfied."
+        }
+      ],
+      "wordCount": 228,
+      "kind": "IRAC model answer"
+    },
+    "dividend-capital": {
+      "part": "C",
+      "prompt": "Dividend out of capital",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "dividend"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Directors propose a dividend out of capital despite no permissible profits or other lawful source."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Dividends and bonus shares and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Dividend is distribution of permissible profits to shareholders according to their rights. Section 123 regulates sources, declaration and payment, including depreciation and statutory conditions. Interim dividend is declared by the board under applicable rules.",
+          "sections": [
+            "s123",
+            "s61"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "bacha"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Dividend must come from a source permitted by Section 123 and comply with its conditions. The stated lack of lawful source cannot be cured simply by unanimous approval."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The proposed distribution is not lawful on the stated facts."
+        }
+      ],
+      "wordCount": 167,
+      "kind": "IRAC model answer"
+    },
+    "audit-conflict": {
+      "part": "C",
+      "prompt": "Auditor's conflicting interest",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "audit"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A company proposes to appoint an auditor who has a disqualifying financial interest under Section 141."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Accounts and auditors and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Companies must maintain books and prepare financial statements giving a true and fair view in accordance with applicable standards. Auditors are appointed under statutory procedure and must meet independence, eligibility and disqualification requirements.",
+          "sections": [
+            "s139",
+            "s128"
+          ]
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Appointment is subject to statutory eligibility and independence. The board and members cannot waive a disqualification simply by approving the auditor."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The company must appoint an eligible independent auditor in accordance with the Act."
+        }
+      ],
+      "wordCount": 118,
+      "kind": "IRAC model answer"
+    },
+    "charge-registration": {
+      "part": "C",
+      "prompt": "Unregistered secured debentures",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "debentures"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A company issues secured debentures and fails to register the required charge. It later enters liquidation."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Debentures and floating charge and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "A debenture is a debt instrument acknowledging or creating company indebtedness, whether secured or unsecured, subject to the statutory definition. Holders are creditors rather than members merely by holding debentures. Terms may provide interest, redemption and security.",
+          "sections": [
+            "s77",
+            "s71"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "salomon"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The debt and security must be distinguished. Failure to register a charge may prevent the liquidator and creditors from taking it into account under Section 77, subject to applicable statutory exceptions or relief."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The underlying repayment obligation may survive, but the holder cannot assume enforceability of the unregistered security in liquidation."
+        }
+      ],
+      "wordCount": 202,
+      "kind": "IRAC model answer"
+    },
+    "merger-objection": {
+      "part": "C",
+      "prompt": "Minority objects to merger",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "merger"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "The required classes approve a merger scheme after full disclosure. A dissenting member argues that another commercial deal would be better."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Reconstruction and amalgamation and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Compromises, arrangements and amalgamations reorganise company rights, assets and liabilities through the statutory scheme. Sections 230–232 provide for disclosure, meetings of affected classes, prescribed approvals and Tribunal sanction; fast-track and other specialised regimes may apply.",
+          "sections": [
+            "s230",
+            "s233"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "miheer",
+            "hindustan"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The Tribunal examines statutory procedure, proper class representation, fairness and legality. It ordinarily does not substitute its commercial judgment for an informed statutory majority merely because a dissenter prefers another deal."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "If the statutory requirements and fairness standards are satisfied, the objection alone need not prevent sanction."
+        }
+      ],
+      "wordCount": 227,
+      "kind": "IRAC model answer"
+    },
+    "strike-off-notice": {
+      "part": "C",
+      "prompt": "Strike-off without notice",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "investigation"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "The Registrar proposes to strike off a company without the notice and opportunity required by the applicable statutory procedure."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Investigation, defunct companies and strike-off and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "The Companies Act provides for inspection, inquiry and investigation into company affairs, including investigation by the Serious Fraud Investigation Office in specified circumstances. Authorities may require information and records and proceed according to statutory powers and safeguards.",
+          "sections": [
+            "s248",
+            "s206",
+            "s447"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "dda"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Strike-off requires the statutory grounds and prescribed notice process. Administrative convenience does not dispense with a mandatory safeguard."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The proposed action is open to challenge for procedural non-compliance; the Registrar must follow the statutory procedure."
+        }
+      ],
+      "wordCount": 175,
+      "kind": "IRAC model answer"
+    },
+    "winding-debt": {
+      "part": "C",
+      "prompt": "Creditor seeks winding up for debt default",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "winding"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A corporate debtor defaults on a debt. A creditor invokes the old Companies Act winding-up ground of inability to pay debts for a new proceeding."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Winding up: grounds and modes and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Winding up is the statutory process of realising assets, settling liabilities and ultimately dissolving a company. Under the amended Companies Act, Tribunal winding up occurs on the grounds in Section 271, such as special resolution, specified unlawful conduct, persistent default in filings or just and equitable grounds.",
+          "sections": [
+            "s270",
+            "ibc",
+            "ibc59"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "swiss",
+            "ebrahimi"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The amended Companies Act Tribunal winding-up grounds must be distinguished from the insolvency framework. For a contemporary debt-default proceeding, assess the IBC route, eligibility, threshold and applicable limitations, rather than automatically importing the old winding-up ground."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The creditor must use the legally applicable current procedure; legacy winding-up grounds are not automatically available."
+        }
+      ],
+      "wordCount": 256,
+      "kind": "IRAC model answer"
+    },
+    "liquidation-priority": {
+      "part": "C",
+      "prompt": "Distribution contrary to priority",
+      "source": "Supplementary practice problem",
+      "topicIds": [
+        "liquidator"
+      ],
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "In an IBC liquidation, the liquidator proposes to pay shareholders before creditors entitled to priority under Section 53."
+        },
+        {
+          "heading": "Issue",
+          "text": "Whether the stated facts satisfy the legal requirements of Liquidator, contributories and preferential payments and what legal consequence follows."
+        },
+        {
+          "heading": "Applicable law",
+          "text": "A company liquidator takes custody and control of assets, collects claims, realises property, maintains accounts and distributes proceeds under the governing process. Tribunal supervision and statutory duties protect creditors, members and the integrity of liquidation.",
+          "sections": [
+            "ibc33",
+            "s275",
+            "s326"
+          ]
+        },
+        {
+          "heading": "Case laws",
+          "cases": [
+            "swiss"
+          ],
+          "detail": true
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The statutory waterfall governs distribution. Shareholders receive residual distributions only in their proper rank; the liquidator cannot substitute personal preferences for the statutory order."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The proposed distribution must be corrected to comply with Section 53."
+        }
+      ],
+      "wordCount": 176,
+      "kind": "IRAC model answer"
+    }
+  },
+  "relatedProblems": {
+    "company": {
+      "direct": [],
+      "related": [
+        "majority-debt",
+        "veil-prob"
+      ]
+    },
+    "personality": {
+      "direct": [
+        "majority-debt"
+      ],
+      "related": [
+        "veil-prob"
+      ]
+    },
+    "veil": {
+      "direct": [
+        "veil-prob"
+      ],
+      "related": [
+        "majority-debt"
+      ]
+    },
+    "forms": {
+      "direct": [],
+      "related": [
+        "majority-debt",
+        "veil-prob"
+      ]
+    },
+    "moa": {
+      "direct": [],
+      "related": [
+        "loan-prob",
+        "forged",
+        "object"
+      ]
+    },
+    "aoa": {
+      "direct": [],
+      "related": [
+        "loan-prob",
+        "forged",
+        "object"
+      ]
+    },
+    "compare": {
+      "direct": [],
+      "related": [
+        "loan-prob",
+        "forged",
+        "object"
+      ]
+    },
+    "ultra": {
+      "direct": [
+        "object"
+      ],
+      "related": [
+        "loan-prob",
+        "forged"
+      ]
+    },
+    "notice": {
+      "direct": [],
+      "related": [
+        "loan-prob",
+        "forged",
+        "object"
+      ]
+    },
+    "indoor": {
+      "direct": [
+        "loan-prob",
+        "forged"
+      ],
+      "related": [
+        "object"
+      ]
+    },
+    "promoters": {
+      "direct": [],
+      "related": [
+        "pre-contract",
+        "misstate"
+      ]
+    },
+    "preinc": {
+      "direct": [
+        "pre-contract"
+      ],
+      "related": [
+        "misstate"
+      ]
+    },
+    "prospectus": {
+      "direct": [
+        "misstate"
+      ],
+      "related": [
+        "pre-contract"
+      ]
+    },
+    "allotment": {
+      "direct": [],
+      "related": [
+        "pre-contract",
+        "call-prob",
+        "misstate"
+      ]
+    },
+    "shares": {
+      "direct": [],
+      "related": [
+        "call-prob"
+      ]
+    },
+    "transfer": {
+      "direct": [],
+      "related": [
+        "call-prob"
+      ]
+    },
+    "calls": {
+      "direct": [
+        "call-prob"
+      ],
+      "related": []
+    },
+    "premium": {
+      "direct": [],
+      "related": [
+        "call-prob"
+      ]
+    },
+    "capital": {
+      "direct": [],
+      "related": [
+        "call-prob",
+        "control",
+        "minority"
+      ]
+    },
+    "directors": {
+      "direct": [
+        "control"
+      ],
+      "related": [
+        "minority"
+      ]
+    },
+    "meetings": {
+      "direct": [],
+      "related": [
+        "control",
+        "minority"
+      ]
+    },
+    "managerial": {
+      "direct": [],
+      "related": [
+        "control",
+        "minority"
+      ]
+    },
+    "dividend": {
+      "direct": [
+        "dividend-capital"
+      ],
+      "related": []
+    },
+    "audit": {
+      "direct": [
+        "audit-conflict"
+      ],
+      "related": []
+    },
+    "borrow": {
+      "direct": [],
+      "related": [
+        "loan-prob",
+        "forged",
+        "object",
+        "charge-registration",
+        "winding-debt",
+        "liquidation-priority"
+      ]
+    },
+    "debentures": {
+      "direct": [
+        "charge-registration"
+      ],
+      "related": [
+        "winding-debt",
+        "liquidation-priority"
+      ]
+    },
+    "majority": {
+      "direct": [],
+      "related": [
+        "control",
+        "minority"
+      ]
+    },
+    "oppression": {
+      "direct": [
+        "minority"
+      ],
+      "related": [
+        "control"
+      ]
+    },
+    "merger": {
+      "direct": [
+        "merger-objection"
+      ],
+      "related": []
+    },
+    "foreign": {
+      "direct": [],
+      "related": [
+        "majority-debt",
+        "veil-prob"
+      ]
+    },
+    "investigation": {
+      "direct": [
+        "strike-off-notice"
+      ],
+      "related": []
+    },
+    "tribunals": {
+      "direct": [],
+      "related": []
+    },
+    "winding": {
+      "direct": [
+        "winding-debt"
+      ],
+      "related": [
+        "charge-registration",
+        "liquidation-priority"
+      ]
+    },
+    "liquidator": {
+      "direct": [
+        "liquidation-priority"
+      ],
+      "related": [
+        "charge-registration",
+        "winding-debt"
+      ]
+    },
+    "unregistered": {
+      "direct": [],
+      "related": [
+        "charge-registration",
+        "winding-debt",
+        "liquidation-priority"
+      ]
+    }
+  }
+}

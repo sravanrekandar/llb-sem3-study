@@ -1,6 +1,21 @@
-# Sem3 Study — quick revision library
+# Sem3 Study v3.0 — quick revision and exam answer library
 
 A mobile-first, dark-mode static study app for Andhra University, 3-year LL.B., Semester III. It uses standard HTML, CSS, JavaScript and JSON, with no package manager, framework, backend, account, external font or CDN. The site is designed for GitHub Pages, including project sites served from a repository subpath.
+
+## Version 3: exam answer bank
+
+Every existing topic has an authored compact Part A short answer and Part B essay draft, not just a case list. Start from a subject's topic card, tap **Part A · Short**, **Part B · Essay** or **Part C · Problems**. The topic overview also lists relevant questions from the uploaded assignments and mid-semester papers. The global **Answer bank** menu offers four tabs: internal questions, short answers, essay answers and problems. Filter by keyword, priority, Part A/B and internal source. The global search additionally indexes answer text and internal-question prompts, with a result-type selector.
+
+- 194 topic-based short-answer drafts and 194 essay drafts (388 total).
+- 130 source-question entries: 90 short and 40 essay prompts from both assignments and both mid-semester papers, lightly edited for readability; several repeat a topic and several combine topics.
+- 76 worked IRAC problem answers, including 20 paraphrased mid-semester problems and 56 supplementary practice questions. This release adds 26 practice problems to v2's 50.
+- 185 topics link to at least one direct or related problem. Nine mainly conceptual or institutional topics currently have no indexed related hypothetical; the screen explicitly says so and links to the subject problem index. Direct and related problem links are distinguished rather than implying every question tests the same doctrine.
+- In an answer, tap any indexed case or provision to open its detail and use **Return to the answer you were reading**. Related case/provision pages link to A/B/C topic answers. Use breadcrumbs and browser back/forward. A copy button copies the rendered answer, and a topic-level studied toggle retains the same progress key as earlier releases. Resume study also opens the last answer or problem viewed.
+- Part A drafts are within the 250-word maximum and Part B drafts within 530 words, using approximate word counts. These are intentionally compact revision drafts, not padded four-page essays. Part C answers use facts, issue, law, applicable cases where available, specific application and conclusion. Expand concise model drafts in handwriting where an examiner requires more detail. Historical statutory treatments remain distinguished in the subject notes. The answer text is supplementary study material, not an official university answer key; individual judgments and every statutory proposition have not been independently full-text verified.
+
+### Upgrading an existing v2 deployment
+
+Back up progress via **Study guide → Export progress JSON**. Extract the v3 ZIP and replace the repository's site files with the contents of `sem3-study/`, including `index.html`, both JavaScript files, CSS, `data/catalog.json`, all `data/subjects/` files and the new `data/answers/` folder. Commit and allow GitHub Pages to deploy. Keep the existing published origin and browser profile. Topic, case and statutory identifiers and the `sem3-study:v1` localStorage key are unchanged; only new supplementary problem IDs have been added. Do not clear browser data. If you deploy to a different origin, use the exported progress JSON to restore study status.
 
 ## Quick start
 
@@ -24,15 +39,15 @@ Then visit `http://localhost:8000/`. Do not rely on double-clicking `index.html`
 ## What is included
 
 - All five Semester III papers are populated and available from the home screen and menus. This release preserves Administrative Law record IDs and the original browser progress storage format.
-- Across the five papers: 194 topics, 330 subject-specific case records, 230 provision entries and 50 Part C problem patterns. A case used across multiple subjects can appear in each relevant subject. Within a subject, shared cases are stored once and cross-linked.
+- Across the five papers: 194 topics, 330 subject-specific case records, 230 provision entries and 76 worked Part C problems. A case used across multiple subjects can appear in each relevant subject. Within a subject, shared cases are stored once and cross-linked.
 
 | Subject | Topics | Cases | Provisions | Problems |
 |---|---:|---:|---:|---:|
-| Property | 39 | 39 | 54 | 9 |
+| Property | 39 | 39 | 54 | 15 |
 | Labour | 29 | 38 | 48 | 9 |
-| Company | 35 | 44 | 55 | 10 |
-| Administrative | 54 | 142 | 46 | 12 |
-| Interpretation | 37 | 67 | 27 | 10 |
+| Company | 35 | 44 | 55 | 17 |
+| Administrative | 54 | 142 | 46 | 22 |
+| Interpretation | 37 | 67 | 27 | 13 |
 - Priority groups: Must prepare, Important, Backup. Starred cases are the recommended first-round recall set.
 - Every topic links to case records, relevant provisions, related problems and topic-specific practice. Cases show facts, statutory foundation, judgment, ratio, exam relevance, related topics and provisions. Provision pages link to related topics and cases. The links between provisions and cases are contextual revision links, not claims that every provision was interpreted in every judgment.
 - Global search searches topic titles, case names, years, facts, ratios, statutes, sections, provisions and problem text. Type and press Enter or tap the search button. Case and statutory indexes also have live filters.
@@ -49,6 +64,7 @@ sem3-study/
   assets/
     style.css                    Responsive dark-mode styles
     app.js                       Generic router, views, search, progress, practice
+    answers.js                   Answer pages, question index and return links
   data/
     catalog.json                 Subject menu, priority labels, exam pattern, guide
     subjects/
@@ -57,7 +73,14 @@ sem3-study/
       labour.json                Labour Law content
       company.json               Company Law content
       interpretation.json        Interpretation content
+  data/answers/                  One answer-bank JSON per subject
   scripts/
+    answer_notes.txt             Curated topic-specific answer prose
+    question_aliases.txt         Internal questions and topic mappings
+    problem_guidance.txt         Worked application and conclusion notes
+    extra_problems.txt           New supplementary problem records
+    build_answers.py             Regenerate answer banks and append new problems
+    validate_answers.py          Answer coverage and reference/word-budget validation
     build_data.py                Optional initial Administrative Law data generator
     expand_subjects.py           Optional generator for the other four subjects
     validate_data.py             Data integrity validator
@@ -65,6 +88,51 @@ sem3-study/
 ```
 
 `data/subjects/*.json` is the runtime source of truth. `build_data.py` is provided for the initial dataset only; running it again overwrites `administrative.json` with the original seed, so **do not run it after manually editing that JSON** unless you intend to reset the seed. `expand_subjects.py` similarly overwrites the other four subject JSON files. Back up custom edits before running either generator. GitHub Pages serves the app directly; no Python script runs in the browser or is required for deployment.
+
+## Answer data schema and maintenance
+
+Each catalog subject has `answersFile`, such as `data/answers/property.json`. A subject answer-bank file contains:
+
+```json
+{
+  "schemaVersion": 1,
+  "subject": "property",
+  "topicAnswers": {
+    "election": {
+      "A": {
+        "part": "A",
+        "prompt": "Write a short note on Doctrine of election.",
+        "topicIds": ["election"],
+        "source": "Generated revision question",
+        "kind": "compact model answer",
+        "wordCount": 175,
+        "blocks": [
+          {"heading": "Meaning and essentials", "text": "Answer prose goes here."},
+          {"heading": "Statutory foundation", "sections": ["s35"]},
+          {"heading": "Case laws", "cases": ["codrington"], "detail": false}
+        ]
+      },
+      "B": {"part": "B", "prompt": "Explain Doctrine of election.", "topicIds": ["election"], "source": "Generated revision question", "kind": "compact model answer", "wordCount": 300, "blocks": [{"heading": "Introduction", "text": "Essay prose goes here."}]}
+    }
+  },
+  "questions": [],
+  "problemAnswers": {},
+  "relatedProblems": {"election": {"direct": ["elect"], "related": ["accepted-gift"]}}
+}
+```
+
+The example is abbreviated; real records are complete. `blocks` are ordered reading sections. `text` is plain prose, `sections` references provision IDs, `cases` references case IDs and `detail` determines whether facts and judgment are displayed in addition to ratio. `questions` contains the same answer fields plus a stable `id` and primary `topic`; `problemAnswers` uses the problem ID as key. `relatedProblems` holds explicit direct and related IDs. Problem `case` may be null for purely statutory scenarios; do not invent an authority. Add both A/B entries when adding a topic; maintain all reference IDs. To edit content, either modify runtime JSON directly or update the curated text files and rerun `python scripts/build_answers.py`; the latter overwrites generated answer JSON, so back up manual edits first. The legacy seed generators reset the original subject datasets; if deliberately regenerating those, run `build_answers.py` afterwards to restore the supplementary problems and answers. For custom topics, extend `answer_notes.txt` before regenerating.
+
+Validate changes locally:
+
+```sh
+python scripts/validate_data.py
+python scripts/validate_answers.py
+node --check assets/app.js
+node --check assets/answers.js
+```
+
+The application has no runtime build requirement. The validators check record coverage, case/section/topic references, duplicate identifiers and approximate A/B length ceilings. They do not certify the legal accuracy of the content.
 
 ## Add or revise content without touching HTML or JavaScript
 
@@ -192,3 +260,10 @@ Replace the existing four subject JSON files and `data/catalog.json` with the ne
 - Company: old winding-up modes and statement in lieu of prospectus belong to historical syllabus terminology. Current Companies Act winding up by Tribunal is distinguished from IBC insolvency/liquidation and voluntary liquidation (IBC s59). See https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf .
 - Interpretation: the general rules are primarily judge-made; linked statutory provisions are study context and not necessarily the provisions construed by each judgment.
 - This is a revision bank, not exhaustive verified legal research. Some minor topics are statute-focused and have no case, rather than attaching irrelevant authority.
+
+
+## v3 validation record
+
+- Data integrity and all answer references passed; all 194 topics have both answer types, all 130 internal question entries and all 76 problem records have answer content. Approximate A and B word counts satisfy the maximum budgets.
+- JavaScript syntax checks passed. A 390px Chromium test verified answer navigation, explicit return-to-answer links from cases and sections, filtering, global search, both topic and worked problem views, all five subject indexes, flashcard interactions, and serialization of the original local-storage progress key using mocked fetch and local storage. Screens were inspected at mobile width.
+- Actual HTTP navigation was blocked in the test environment (ERR_BLOCKED_BY_ADMINISTRATOR), even with intercepted routing. Therefore a real published GitHub Pages load and persistence across a real browser reload were not tested. Deployment should be smoke-tested on your actual device.
