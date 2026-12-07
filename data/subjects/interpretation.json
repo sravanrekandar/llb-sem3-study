@@ -1,0 +1,2284 @@
+{
+  "id": "interpretation",
+  "status": "ready",
+  "topics": [
+    {
+      "id": "intro",
+      "title": "Interpretation versus construction",
+      "priority": "must",
+      "summary": "Interpretation as ascertaining meaning; construction as determining legal effect where language needs application or inference; terms often overlap.",
+      "sections": [
+        "g3"
+      ],
+      "coreCases": [
+        "kanai",
+        "rbi"
+      ],
+      "additionalCases": [
+        "padma"
+      ],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "literal",
+      "title": "Literal rule and primary rule",
+      "priority": "must",
+      "summary": "Ordinary grammatical meaning in context; courts do not rewrite clear law.",
+      "sections": [
+        "g3"
+      ],
+      "coreCases": [
+        "sussex",
+        "kanai",
+        "keshavji"
+      ],
+      "additionalCases": [
+        "rbi"
+      ],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "golden",
+      "title": "Golden rule and avoidance of absurdity",
+      "priority": "must",
+      "summary": "Depart narrowly from literal meaning to avoid absurdity or repugnance where intent permits.",
+      "sections": [
+        "g3"
+      ],
+      "coreCases": [
+        "grey",
+        "tirath",
+        "adler"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "mischief",
+      "title": "Mischief rule",
+      "priority": "must",
+      "summary": "Prior law, mischief, remedy, reason; suppress mischief and advance remedy.",
+      "sections": [
+        "g3"
+      ],
+      "coreCases": [
+        "heydon",
+        "smith",
+        "bengal"
+      ],
+      "additionalCases": [
+        "kpv"
+      ],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "purposive",
+      "title": "Purposive interpretation and context",
+      "priority": "must",
+      "summary": "Read text in statutory scheme and object; do not replace enacted words with preference.",
+      "sections": [
+        "g3"
+      ],
+      "coreCases": [
+        "rbi",
+        "kpv",
+        "kanai"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "harmonious",
+      "title": "Harmonious construction",
+      "priority": "must",
+      "summary": "Reconcile provisions to give effect to all and avoid collision or redundancy.",
+      "sections": [
+        "g3",
+        "a13"
+      ],
+      "coreCases": [
+        "rajkrushna",
+        "venter",
+        "bhavnagar"
+      ],
+      "additionalCases": [
+        "gramin"
+      ],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "beneficial",
+      "title": "Beneficial and restrictive construction",
+      "priority": "must",
+      "summary": "Welfare statute interpreted to advance protection within permissible language.",
+      "sections": [
+        "g3"
+      ],
+      "coreCases": [
+        "workmen",
+        "bshah",
+        "regional"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "penal",
+      "title": "Strict construction of penal statutes",
+      "priority": "must",
+      "summary": "No penal liability by strained implication; resolve genuine ambiguity appropriately.",
+      "sections": [
+        "a20",
+        "b14"
+      ],
+      "coreCases": [
+        "toll",
+        "nathulal",
+        "sweet"
+      ],
+      "additionalCases": [
+        "mayor"
+      ],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "mensrea",
+      "title": "Mens rea in statutory offences",
+      "priority": "must",
+      "summary": "Presumption of guilty mind unless language, purpose or necessary implication excludes it.",
+      "sections": [
+        "b14"
+      ],
+      "coreCases": [
+        "nathulal",
+        "mayor",
+        "sherras"
+      ],
+      "additionalCases": [
+        "sweet"
+      ],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "fiscal",
+      "title": "Fiscal statutes and exemptions",
+      "priority": "must",
+      "summary": "Charging provisions require clear authority; distinguish exemption eligibility and purposive reading.",
+      "sections": [
+        "a265"
+      ],
+      "coreCases": [
+        "mathuram",
+        "dilip",
+        "kpv"
+      ],
+      "additionalCases": [
+        "amba"
+      ],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "internal",
+      "title": "Internal aids to interpretation",
+      "priority": "must",
+      "summary": "Title, preamble, definitions, headings, provisos, explanations, schedules and punctuation.",
+      "sections": [
+        "g3"
+      ],
+      "coreCases": [
+        "aswini",
+        "rbi",
+        "gramin"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "external",
+      "title": "External aids to interpretation",
+      "priority": "must",
+      "summary": "Historical context, legislative history, reports, dictionaries, prior law and international instruments.",
+      "sections": [
+        "a51"
+      ],
+      "coreCases": [
+        "kpv",
+        "pepper",
+        "desh"
+      ],
+      "additionalCases": [
+        "vishaka"
+      ],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "ejusdem",
+      "title": "Ejusdem generis",
+      "priority": "must",
+      "summary": "General words following specific words may be restricted to their identifiable genus.",
+      "sections": [
+        "g3"
+      ],
+      "coreCases": [
+        "amar",
+        "siddeshwari"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "noscitur",
+      "title": "Noscitur a sociis",
+      "priority": "must",
+      "summary": "Meaning of ambiguous word informed by associated words; not a rigid rule.",
+      "sections": [
+        "g3"
+      ],
+      "coreCases": [
+        "rohit",
+        "hospital"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "special",
+      "title": "Generalia specialibus non derogant",
+      "priority": "important",
+      "summary": "Special provisions normally prevail in their field over irreconcilable general provisions.",
+      "sections": [
+        "g3"
+      ],
+      "coreCases": [
+        "jk",
+        "nagar"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "mandatory",
+      "title": "Mandatory and directory provisions",
+      "priority": "must",
+      "summary": "Determine legislative intent using wording, purpose, consequences and statutory scheme.",
+      "sections": [
+        "g9",
+        "g10"
+      ],
+      "coreCases": [
+        "sharif",
+        "khub",
+        "naz"
+      ],
+      "additionalCases": [
+        "bhikraj"
+      ],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "waiver",
+      "title": "Absolute and qualified duties, waiver and impossibility",
+      "priority": "important",
+      "summary": "Public-interest mandatory duties generally cannot be waived; impossibility and procedural consequences depend on statute.",
+      "sections": [
+        "g10"
+      ],
+      "coreCases": [
+        "naz",
+        "bhikraj",
+        "sangram"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "casus",
+      "title": "Casus omissus and exceptional construction",
+      "priority": "must",
+      "summary": "Courts cannot add omitted words except narrow necessity within statute's own scheme.",
+      "sections": [
+        "g3"
+      ],
+      "coreCases": [
+        "padma",
+        "bhavnagar"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "retrospective",
+      "title": "Retrospective operation and accrued rights",
+      "priority": "must",
+      "summary": "Presumption against new burdens or impairment of vested rights; distinguish procedural changes and express intent.",
+      "sections": [
+        "g6",
+        "a20"
+      ],
+      "coreCases": [
+        "vatika",
+        "garikapati",
+        "rattan"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "repeal",
+      "title": "Express and implied repeal, savings",
+      "priority": "must",
+      "summary": "Avoid implied repeal; preserve accrued rights and compatible instruments absent contrary intention.",
+      "sections": [
+        "g6",
+        "g8",
+        "g24"
+      ],
+      "coreCases": [
+        "mohar",
+        "zaver"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "commonlaw",
+      "title": "Presumption against change in common law",
+      "priority": "important",
+      "summary": "Avoid assuming displacement of established rights without statutory indication; text and purpose prevail.",
+      "sections": [
+        "g6"
+      ],
+      "coreCases": [
+        "garikapati",
+        "padma"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "jurisdiction",
+      "title": "Presumptions concerning jurisdiction",
+      "priority": "must",
+      "summary": "Civil jurisdiction presumed unless excluded; distinguish constitutional review and new statutory jurisdiction.",
+      "sections": [
+        "c9",
+        "a32"
+      ],
+      "coreCases": [
+        "dhulabhai",
+        "secretary",
+        "lchandra"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "contemporanea",
+      "title": "Contemporanea expositio",
+      "priority": "important",
+      "summary": "Contemporary official understanding may assist ambiguous older provisions, not override clear words.",
+      "sections": [
+        "g3"
+      ],
+      "coreCases": [
+        "desh"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A"
+      ]
+    },
+    {
+      "id": "territorial",
+      "title": "Territorial operation, Crown and foreign rights",
+      "priority": "important",
+      "summary": "Territorial competence and nexus; historical Crown presumption context-specific and not automatically applicable to India.",
+      "sections": [
+        "a245"
+      ],
+      "coreCases": [
+        "gvk"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "international",
+      "title": "Presumption against violation of international law",
+      "priority": "important",
+      "summary": "Prefer compatible interpretation where possible; treaty does not override contrary statute without legal basis.",
+      "sections": [
+        "a51"
+      ],
+      "coreCases": [
+        "jolly",
+        "vishaka"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "constitutional",
+      "title": "Constitutional interpretation",
+      "priority": "must",
+      "summary": "Broad, structural, purposive reading; constitutional supremacy, rights and competence.",
+      "sections": [
+        "a13",
+        "a21",
+        "a246"
+      ],
+      "coreCases": [
+        "maneka",
+        "kesavananda",
+        "burah"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "pith",
+      "title": "Pith and substance",
+      "priority": "must",
+      "summary": "True nature and character determines legislative competence despite incidental encroachment.",
+      "sections": [
+        "a246"
+      ],
+      "coreCases": [
+        "prafulla",
+        "bombay"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "residuary",
+      "title": "Residuary legislative power",
+      "priority": "important",
+      "summary": "Parliament's residual power under Article 248 and Entry 97, subject to constitutional distribution.",
+      "sections": [
+        "a248",
+        "a246"
+      ],
+      "coreCases": [
+        "dhillon"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "repugnancy",
+      "title": "Repugnancy and occupied field",
+      "priority": "must",
+      "summary": "Concurrent legislation conflict, exhaustive coverage and Article 254 priority and exceptions.",
+      "sections": [
+        "a254",
+        "a246"
+      ],
+      "coreCases": [
+        "karunanidhi",
+        "tika"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "amendment",
+      "title": "Amending power and Directive Principles",
+      "priority": "must",
+      "summary": "Constitutional amendments limited by basic structure; harmonise rights and directive principles.",
+      "sections": [
+        "a368",
+        "a37"
+      ],
+      "coreCases": [
+        "kesavananda",
+        "minerva"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "stare",
+      "title": "Stare decisis and overruling",
+      "priority": "must",
+      "summary": "Binding ratio, bench strength, distinguishing, overruling and prospective overruling.",
+      "sections": [
+        "a141",
+        "a142",
+        "a143"
+      ],
+      "coreCases": [
+        "central",
+        "antulay",
+        "golak"
+      ],
+      "additionalCases": [
+        "bengal"
+      ],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "activism",
+      "title": "Judicial activism and creativity",
+      "priority": "must",
+      "summary": "Rights-protective interpretation and remedies in gaps, within constitutional authority.",
+      "sections": [
+        "a32",
+        "a142",
+        "a21"
+      ],
+      "coreCases": [
+        "vishaka",
+        "maneka"
+      ],
+      "additionalCases": [
+        "antulay"
+      ],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "restraint",
+      "title": "Judicial restraint and juristic approaches",
+      "priority": "must",
+      "summary": "Respect enacted text and institutional competence; distinguish legalism, purposivism and policy preferences.",
+      "sections": [
+        "a141",
+        "a142"
+      ],
+      "coreCases": [
+        "asif",
+        "divmanager",
+        "padma"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "legislation",
+      "title": "Principles of legislation: civil code",
+      "priority": "important",
+      "summary": "Clarity, predictability, utility, fairness, enforceability, protection of rights and coherent civil remedies.",
+      "sections": [
+        "a14",
+        "a37"
+      ],
+      "coreCases": [
+        "sangram",
+        "rbi"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "punishment",
+      "title": "Principles of penal legislation and punishments",
+      "priority": "important",
+      "summary": "Legality, proportionality, deterrence, prevention, reform and fair sentencing.",
+      "sections": [
+        "a20",
+        "a21",
+        "b4"
+      ],
+      "coreCases": [
+        "mithu",
+        "rattan",
+        "toll"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "codifying",
+      "title": "Codifying, consolidating and amending statutes",
+      "priority": "important",
+      "summary": "Read new text and purpose; use prior law where permitted; repeal and saving provisions govern transition.",
+      "sections": [
+        "g6",
+        "g8",
+        "g24"
+      ],
+      "coreCases": [
+        "mohar",
+        "zaver"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "prevent",
+      "title": "Construction to prevent evasion and abuse",
+      "priority": "important",
+      "summary": "Prefer construction that advances lawful purpose and does not enable evasion or advantage from wrong.",
+      "sections": [
+        "g3"
+      ],
+      "coreCases": [
+        "kpv",
+        "heydon",
+        "tirath"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "sussex",
+      "title": "Sussex Peerage Case",
+      "year": 1844,
+      "court": "United Kingdom (historical common-law authority)",
+      "facts": "Interpretation of statutory marriage requirements was disputed.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The House of Lords emphasised the ordinary meaning of clear words.",
+      "ratio": "Where statutory words are plain, apply their ordinary grammatical meaning.",
+      "relevance": "Literal rule and primary rule",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Sussex Peerage Case 1844 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "kanai",
+      "title": "Kanai Lal Sur v. Paramnidhi Sadhukhan",
+      "year": 1957,
+      "court": "Supreme Court of India",
+      "facts": "Statutory provisions relating to tenancy and eviction were disputed.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court stressed the primacy of the enacted language.",
+      "ratio": "If words are clear, courts cannot substitute a hypothetical legislative intention.",
+      "relevance": "Interpretation versus construction; Literal rule and primary rule; Purposive interpretation and context",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Kanai Lal Sur v. Paramnidhi Sadhukhan 1957 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "keshavji",
+      "title": "Keshavji Ravji & Co. v. CIT",
+      "year": 1990,
+      "court": "Supreme Court of India",
+      "facts": "Tax deductions under a statutory provision were disputed.",
+      "foundation": "Revision foundation: Constitution of India Article 265",
+      "judgment": "The Court interpreted the enacted words in their context rather than imposing an assumed policy.",
+      "ratio": "Legislative intention is primarily gathered from statutory language read in context.",
+      "relevance": "Literal rule and primary rule",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Keshavji Ravji & Co. v. CIT 1990 judgment",
+      "relatedSections": [
+        "a265"
+      ],
+      "foundationSections": [
+        "a265"
+      ]
+    },
+    {
+      "id": "rbi",
+      "title": "Reserve Bank of India v. Peerless General Finance and Investment Co.",
+      "year": 1987,
+      "court": "Supreme Court of India",
+      "facts": "A savings scheme was examined under regulatory legislation.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court interpreted provisions against the statute's scheme and purpose.",
+      "ratio": "Text and context are both essential; read the whole statute.",
+      "relevance": "Interpretation versus construction; Literal rule and primary rule; Purposive interpretation and context; Internal aids to interpretation; Principles of legislation: civil code",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Reserve Bank of India v. Peerless General Finance and Investment Co. 1987 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "grey",
+      "title": "Grey v. Pearson",
+      "year": 1857,
+      "court": "United Kingdom (historical common-law authority)",
+      "facts": "Words of a testamentary instrument produced difficulty in construction.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court explained the qualification to ordinary grammatical meaning.",
+      "ratio": "Ordinary meaning may be modified to avoid absurdity or inconsistency within the instrument.",
+      "relevance": "Golden rule and avoidance of absurdity",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Grey v. Pearson 1857 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "adler",
+      "title": "Adler v. George",
+      "year": 1964,
+      "court": "United Kingdom (historical common-law authority)",
+      "facts": "A person obstructed forces inside a prohibited place; statute referred to vicinity.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court construed the provision to include conduct inside the place.",
+      "ratio": "Avoid an absurd distinction defeating the evident statutory purpose.",
+      "relevance": "Golden rule and avoidance of absurdity",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Adler v. George 1964 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "tirath",
+      "title": "Tirath Singh v. Bachittar Singh",
+      "year": 1955,
+      "court": "Supreme Court of India",
+      "facts": "Election law notice provisions were disputed.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court avoided a literal reading that produced an absurd result.",
+      "ratio": "Modify literal meaning where necessary to avoid absurdity and effect clear legislative intent.",
+      "relevance": "Golden rule and avoidance of absurdity; Construction to prevent evasion and abuse",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Tirath Singh v. Bachittar Singh 1955 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "heydon",
+      "title": "Heydon's Case",
+      "year": 1584,
+      "court": "United Kingdom (historical common-law authority)",
+      "facts": "A dispute concerned the effect of a statute remedying abuses of ecclesiastical property leases.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The court articulated four questions for construing remedial legislation.",
+      "ratio": "Identify prior law, mischief, remedy and reason; construe to suppress mischief and advance remedy.",
+      "relevance": "Mischief rule; Construction to prevent evasion and abuse",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Heydon's Case 1584 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "smith",
+      "title": "Smith v. Hughes",
+      "year": 1960,
+      "court": "United Kingdom (historical common-law authority)",
+      "facts": "Persons solicited from balconies or windows toward people in a street.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court treated the conduct as within the street-soliciting prohibition.",
+      "ratio": "Interpret the prohibition in light of the mischief aimed at, not just physical location.",
+      "relevance": "Mischief rule",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Smith v. Hughes 1960 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "bengal",
+      "title": "Bengal Immunity Co. v. State of Bihar",
+      "year": 1955,
+      "court": "Supreme Court of India",
+      "facts": "Interstate sales taxation raised constitutional interpretation issues.",
+      "foundation": "Revision foundation: Constitution of India Article 246 and Seventh Schedule; Constitution of India Article 141 (revision link)",
+      "judgment": "The Court considered the mischief addressed by constitutional tax restrictions and overruled earlier authority.",
+      "ratio": "Historical background and mischief can illuminate the purpose of constitutional provisions.",
+      "relevance": "Mischief rule; Stare decisis and overruling",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Bengal Immunity Co. v. State of Bihar 1955 judgment",
+      "relatedSections": [
+        "a246",
+        "a141",
+        "a141"
+      ],
+      "foundationSections": [
+        "a246",
+        "a141",
+        "a141"
+      ]
+    },
+    {
+      "id": "kpv",
+      "title": "K.P. Varghese v. ITO",
+      "year": 1981,
+      "court": "Supreme Court of India",
+      "facts": "Tax authorities sought to apply deemed consideration rule without proof of understatement.",
+      "foundation": "Revision foundation: Constitution of India Article 265",
+      "judgment": "The Court construed the provision purposively to target understated consideration.",
+      "ratio": "Avoid literal application defeating legislative purpose; admissible legislative materials may assist.",
+      "relevance": "Mischief rule; Purposive interpretation and context; Fiscal statutes and exemptions; External aids to interpretation; Construction to prevent evasion and abuse",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "K.P. Varghese v. ITO 1981 judgment",
+      "relatedSections": [
+        "a265"
+      ],
+      "foundationSections": [
+        "a265"
+      ]
+    },
+    {
+      "id": "workmen",
+      "title": "Workmen of American Express International Banking Corp. v. Management",
+      "year": 1985,
+      "court": "Supreme Court of India",
+      "facts": "The computation of continuous service for labour protection was disputed.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court adopted a purposive reading including paid holidays as relevant days.",
+      "ratio": "Beneficial labour legislation should be construed to advance its protective object.",
+      "relevance": "Beneficial and restrictive construction",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Workmen of American Express International Banking Corp. v. Management 1985 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "bshah",
+      "title": "B. Shah v. Presiding Officer, Labour Court",
+      "year": 1978,
+      "court": "Supreme Court of India",
+      "facts": "Maternity benefit calculation excluded Sundays during the relevant period.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court included Sundays in the benefit period.",
+      "ratio": "Social welfare legislation should receive an interpretation advancing the benefit.",
+      "relevance": "Beneficial and restrictive construction",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "B. Shah v. Presiding Officer, Labour Court 1978 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "regional",
+      "title": "Regional Director, ESIC v. Francis De Costa",
+      "year": 1996,
+      "court": "Supreme Court of India",
+      "facts": "A worker suffered an accident while travelling to work before reaching employment premises.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court held the required employment nexus absent on the facts.",
+      "ratio": "Beneficial construction cannot eliminate express statutory requirements.",
+      "relevance": "Beneficial and restrictive construction",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Regional Director, ESIC v. Francis De Costa 1996 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "toll",
+      "title": "Tolaram Relumal v. State of Bombay",
+      "year": 1954,
+      "court": "Supreme Court of India",
+      "facts": "Criminal liability under rent-control legislation was disputed.",
+      "foundation": "Revision foundation: Constitution of India Article 20(1)",
+      "judgment": "The Court declined to extend penal language to the disputed conduct.",
+      "ratio": "If two reasonable constructions of a penal provision remain, prefer the one avoiding penalty.",
+      "relevance": "Strict construction of penal statutes; Principles of penal legislation and punishments",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Tolaram Relumal v. State of Bombay 1954 judgment",
+      "relatedSections": [
+        "a20"
+      ],
+      "foundationSections": [
+        "a20"
+      ]
+    },
+    {
+      "id": "nathulal",
+      "title": "Nathulal v. State of M.P.",
+      "year": 1966,
+      "court": "Supreme Court of India",
+      "facts": "A dealer possessed foodgrains believing a licence would be issued.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court found absence of requisite guilty mind under the provision.",
+      "ratio": "Mens rea ordinarily presumed unless expressly or by necessary implication excluded.",
+      "relevance": "Strict construction of penal statutes; Mens rea in statutory offences",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Nathulal v. State of M.P. 1966 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "mayor",
+      "title": "State of Maharashtra v. Mayer Hans George",
+      "year": 1965,
+      "court": "Supreme Court of India",
+      "facts": "A passenger carried gold into India contrary to a regulatory notification.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court upheld conviction despite claimed lack of knowledge of notification.",
+      "ratio": "Statutory purpose and language may exclude mens rea for regulatory offences.",
+      "relevance": "Strict construction of penal statutes; Mens rea in statutory offences",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "State of Maharashtra v. Mayer Hans George 1965 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "sherras",
+      "title": "Sherras v. De Rutzen",
+      "year": 1895,
+      "court": "United Kingdom (historical common-law authority)",
+      "facts": "A publican served a police officer believed to be off duty.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "Conviction was set aside on the relevant statutory construction.",
+      "ratio": "Presumption of mens rea may be displaced by subject matter or statutory language.",
+      "relevance": "Mens rea in statutory offences",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Sherras v. De Rutzen 1895 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "sweet",
+      "title": "Sweet v. Parsley",
+      "year": 1970,
+      "court": "United Kingdom (historical common-law authority)",
+      "facts": "A landlord was unaware tenants used premises for cannabis-related activity.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "Conviction was overturned.",
+      "ratio": "Mens rea is presumed in criminal legislation unless Parliament clearly displaces it.",
+      "relevance": "Strict construction of penal statutes; Mens rea in statutory offences",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Sweet v. Parsley 1970 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "mathuram",
+      "title": "Mathuram Agrawal v. State of M.P.",
+      "year": 1999,
+      "court": "Supreme Court of India",
+      "facts": "Municipal taxation liability was disputed under ambiguous charging provisions.",
+      "foundation": "Revision foundation: Constitution of India Article 265",
+      "judgment": "The Court required clear statutory authority for the levy.",
+      "ratio": "Tax cannot be imposed by inference or intendment; essential charging elements must be clear.",
+      "relevance": "Fiscal statutes and exemptions",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Mathuram Agrawal v. State of M.P. 1999 judgment",
+      "relatedSections": [
+        "a265"
+      ],
+      "foundationSections": [
+        "a265"
+      ]
+    },
+    {
+      "id": "vatika",
+      "title": "CIT v. Vatika Township Pvt. Ltd.",
+      "year": 2015,
+      "court": "Supreme Court of India",
+      "facts": "A surcharge provision was sought to be applied to earlier periods.",
+      "foundation": "Revision foundation: Constitution of India Article 265",
+      "judgment": "The Constitution Bench held the provision prospective.",
+      "ratio": "New burdens ordinarily operate prospectively unless contrary legislative intent is clear.",
+      "relevance": "Retrospective operation and accrued rights",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "CIT v. Vatika Township Pvt. Ltd. 2015 judgment",
+      "relatedSections": [
+        "a265"
+      ],
+      "foundationSections": [
+        "a265"
+      ]
+    },
+    {
+      "id": "dilip",
+      "title": "Commissioner of Customs v. Dilip Kumar & Co.",
+      "year": 2018,
+      "court": "Supreme Court of India",
+      "facts": "Importers claimed exemption under ambiguous notification.",
+      "foundation": "Revision foundation: Constitution of India Article 265",
+      "judgment": "The Constitution Bench placed burden of establishing exemption eligibility on claimant.",
+      "ratio": "Ambiguity in an ordinary exemption notification generally favours revenue; distinguish charging provisions and beneficial exemptions.",
+      "relevance": "Fiscal statutes and exemptions",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Commissioner of Customs v. Dilip Kumar & Co. 2018 judgment",
+      "relatedSections": [
+        "a265"
+      ],
+      "foundationSections": [
+        "a265"
+      ]
+    },
+    {
+      "id": "amba",
+      "title": "Ambay Cements v. State of M.P.",
+      "year": 2005,
+      "court": "Supreme Court of India",
+      "facts": "Tax exemption was sought despite failure to comply with prescribed conditions.",
+      "foundation": "Revision foundation: Constitution of India Article 265",
+      "judgment": "The Court insisted on mandatory exemption conditions.",
+      "ratio": "Equity cannot replace statutory eligibility requirements for a fiscal exemption.",
+      "relevance": "Fiscal statutes and exemptions",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Ambay Cements v. State of M.P. 2005 judgment",
+      "relatedSections": [
+        "a265"
+      ],
+      "foundationSections": [
+        "a265"
+      ]
+    },
+    {
+      "id": "venter",
+      "title": "Venkataramana Devaru v. State of Mysore",
+      "year": 1958,
+      "court": "Supreme Court of India",
+      "facts": "Denominational temple rights conflicted with constitutional temple-entry reform.",
+      "foundation": "Revision foundation: Constitution of India Article 13",
+      "judgment": "The Court reconciled competing constitutional provisions.",
+      "ratio": "Harmonious construction gives effect to both provisions as far as possible.",
+      "relevance": "Harmonious construction",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Venkataramana Devaru v. State of Mysore 1958 judgment",
+      "relatedSections": [
+        "a13"
+      ],
+      "foundationSections": [
+        "a13"
+      ]
+    },
+    {
+      "id": "rajkrushna",
+      "title": "Raj Krushna Bose v. Binod Kanungo",
+      "year": 1954,
+      "court": "Supreme Court of India",
+      "facts": "Election provisions appeared to conflict.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court construed them together to preserve their operation.",
+      "ratio": "Avoid a construction making one statutory provision redundant or destructive of another.",
+      "relevance": "Harmonious construction",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Raj Krushna Bose v. Binod Kanungo 1954 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "bhavnagar",
+      "title": "Bhavnagar University v. Palitana Sugar Mill Pvt. Ltd.",
+      "year": 2003,
+      "court": "Supreme Court of India",
+      "facts": "Planning statute and lapse of land reservation were disputed.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court enforced statutory time consequences rather than extending language.",
+      "ratio": "Read provisions harmoniously without supplying omitted legislative language.",
+      "relevance": "Harmonious construction; Casus omissus and exceptional construction",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Bhavnagar University v. Palitana Sugar Mill Pvt. Ltd. 2003 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "gramin",
+      "title": "Grasim Industries Ltd. v. Collector of Customs",
+      "year": 2002,
+      "court": "Supreme Court of India",
+      "facts": "Classification under statutory tariff entries was disputed.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court stressed context and giving effect to each word.",
+      "ratio": "Interpret statutory language as a whole without rendering words surplusage.",
+      "relevance": "Harmonious construction; Internal aids to interpretation",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Grasim Industries Ltd. v. Collector of Customs 2002 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "amar",
+      "title": "Amar Chandra Chakraborty v. Collector of Excise",
+      "year": 1972,
+      "court": "Supreme Court of India",
+      "facts": "Excise powers were challenged by invoking ejusdem generis.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court explained conditions for applying the doctrine.",
+      "ratio": "Specific words must form a class, not exhaust it, and be followed by general words without contrary intent.",
+      "relevance": "Ejusdem generis",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Amar Chandra Chakraborty v. Collector of Excise 1972 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "siddeshwari",
+      "title": "Siddeshwari Cotton Mills Pvt. Ltd. v. Union of India",
+      "year": 1989,
+      "court": "Supreme Court of India",
+      "facts": "Textile processes were classified under a phrase ending in any other process.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court read general words in light of specified processes.",
+      "ratio": "Ejusdem generis limits general words to the genus indicated by preceding specifics where context supports it.",
+      "relevance": "Ejusdem generis",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Siddeshwari Cotton Mills Pvt. Ltd. v. Union of India 1989 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "rohit",
+      "title": "Rohit Pulp & Paper Mills Ltd. v. Collector of Central Excise",
+      "year": 1990,
+      "court": "Supreme Court of India",
+      "facts": "A paper exemption notification used a list of associated categories.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court interpreted the disputed word in the setting of neighbouring words.",
+      "ratio": "Noscitur a sociis derives meaning from associated words where ambiguity exists.",
+      "relevance": "Noscitur a sociis",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Rohit Pulp & Paper Mills Ltd. v. Collector of Central Excise 1990 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "hospital",
+      "title": "State of Bombay v. Hospital Mazdoor Sabha",
+      "year": 1960,
+      "court": "Supreme Court of India",
+      "facts": "Hospital employees claimed industrial protections under a broadly worded definition.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court rejected a restrictive reading based on associated words on those facts.",
+      "ratio": "Noscitur cannot defeat deliberately broad statutory language.",
+      "relevance": "Noscitur a sociis",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "State of Bombay v. Hospital Mazdoor Sabha 1960 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "padma",
+      "title": "Padma Sundara Rao v. State of Tamil Nadu",
+      "year": 2002,
+      "court": "Supreme Court of India",
+      "facts": "Land acquisition proceedings raised a question of an omitted time-limit rule.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court refused to supply a casus omissus without clear necessity from the statute itself.",
+      "ratio": "Courts ordinarily cannot fill legislative omissions by adding words.",
+      "relevance": "Interpretation versus construction; Casus omissus and exceptional construction; Presumption against change in common law; Judicial restraint and juristic approaches",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Padma Sundara Rao v. State of Tamil Nadu 2002 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "nagar",
+      "title": "Nagar Palika Nigam v. Krishi Upaj Mandi Samiti",
+      "year": 2008,
+      "court": "Supreme Court of India",
+      "facts": "Municipal and market legislation overlapped in their operation.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court examined the relationship of special and general provisions.",
+      "ratio": "Specific provisions ordinarily prevail over general provisions addressing the same matter when conflict cannot be reconciled.",
+      "relevance": "Generalia specialibus non derogant",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Nagar Palika Nigam v. Krishi Upaj Mandi Samiti 2008 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "jk",
+      "title": "J.K. Cotton Spinning & Weaving Mills Co. v. State of U.P.",
+      "year": 1961,
+      "court": "Supreme Court of India",
+      "facts": "General and specific provisions of an industrial order appeared inconsistent.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court gave effect to the specific provision in its field.",
+      "ratio": "Generalia specialibus non derogant: special provisions govern their specific subject over general provisions.",
+      "relevance": "Generalia specialibus non derogant",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "J.K. Cotton Spinning & Weaving Mills Co. v. State of U.P. 1961 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "naz",
+      "title": "Nazir Ahmad v. King Emperor",
+      "year": 1936,
+      "court": "Privy Council",
+      "facts": "A confession was sought to be proved despite non-compliance with prescribed recording procedure.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Board required adherence to statutory procedure.",
+      "ratio": "Where statute prescribes a manner of doing a thing, ordinarily do it in that manner or not at all.",
+      "relevance": "Mandatory and directory provisions; Absolute and qualified duties, waiver and impossibility",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Nazir Ahmad v. King Emperor 1936 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "bhikraj",
+      "title": "Bhikraj Jaipuria v. Union of India",
+      "year": 1962,
+      "court": "Supreme Court of India",
+      "facts": "Government contracts did not comply with prescribed constitutional formalities.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court treated the requirements as mandatory.",
+      "ratio": "Mandatory formalities protect public interests; non-compliance has statutory consequences.",
+      "relevance": "Mandatory and directory provisions; Absolute and qualified duties, waiver and impossibility",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Bhikraj Jaipuria v. Union of India 1962 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "khub",
+      "title": "State of U.P. v. Manbodhan Lal Srivastava",
+      "year": 1957,
+      "court": "Supreme Court of India",
+      "facts": "Disciplinary action was challenged for lack of consultation with Public Service Commission.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court held consultation requirement directory in the relevant sense.",
+      "ratio": "Use purpose, context and consequences rather than shall alone to decide mandatory or directory character.",
+      "relevance": "Mandatory and directory provisions",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "State of U.P. v. Manbodhan Lal Srivastava 1957 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "sharif",
+      "title": "Sharif-ud-Din v. Abdul Gani Lone",
+      "year": 1980,
+      "court": "Supreme Court of India",
+      "facts": "Election petition procedural compliance was disputed.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court assessed whether non-compliance defeated legislative purpose.",
+      "ratio": "Mandatory/directory distinction turns on purpose, language and consequences of breach.",
+      "relevance": "Mandatory and directory provisions",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Sharif-ud-Din v. Abdul Gani Lone 1980 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "sangram",
+      "title": "Sangram Singh v. Election Tribunal, Kotah",
+      "year": 1955,
+      "court": "Supreme Court of India",
+      "facts": "Procedural rules governing participation in election proceedings were disputed.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "The Court construed procedure to advance fair adjudication.",
+      "ratio": "Procedural law is designed to facilitate justice, not punish parties mechanically.",
+      "relevance": "Absolute and qualified duties, waiver and impossibility; Principles of legislation: civil code",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Sangram Singh v. Election Tribunal, Kotah 1955 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "dhulabhai",
+      "title": "Dhulabhai v. State of M.P.",
+      "year": 1968,
+      "court": "Supreme Court of India",
+      "facts": "Taxpayers sought civil relief despite special statutory remedies.",
+      "foundation": "Revision foundation: Code of Civil Procedure, 1908 Section 9",
+      "judgment": "The Court set out principles on exclusion of civil jurisdiction.",
+      "ratio": "Ouster is not readily inferred; examine finality, adequate remedies and statutory compliance.",
+      "relevance": "Presumptions concerning jurisdiction",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Dhulabhai v. State of M.P. 1968 judgment",
+      "relatedSections": [
+        "c9"
+      ],
+      "foundationSections": [
+        "c9"
+      ]
+    },
+    {
+      "id": "secretary",
+      "title": "Secretary of State v. Mask & Co.",
+      "year": 1940,
+      "court": "Privy Council",
+      "facts": "Customs proceedings were challenged by civil suit.",
+      "foundation": "Revision foundation: Code of Civil Procedure, 1908 Section 9",
+      "judgment": "The Board considered the effect of statutory finality.",
+      "ratio": "Exclusion of civil jurisdiction is not readily inferred, and fundamental procedural violations matter.",
+      "relevance": "Presumptions concerning jurisdiction",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Secretary of State v. Mask & Co. 1940 judgment",
+      "relatedSections": [
+        "c9"
+      ],
+      "foundationSections": [
+        "c9"
+      ]
+    },
+    {
+      "id": "lchandra",
+      "title": "L. Chandra Kumar v. Union of India",
+      "year": 1997,
+      "court": "Supreme Court of India",
+      "facts": "Constitutional tribunal provisions sought to exclude ordinary High Court review.",
+      "foundation": "Revision foundation: Constitution of India Articles 32, 226",
+      "judgment": "Court preserved High Court and Supreme Court constitutional review.",
+      "ratio": "Judicial review under Articles 226/227 and 32 is basic structure.",
+      "relevance": "Presumptions concerning jurisdiction",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "L. Chandra Kumar v. Union of India 1997 judgment",
+      "relatedSections": [
+        "a32"
+      ],
+      "foundationSections": [
+        "a32"
+      ]
+    },
+    {
+      "id": "garikapati",
+      "title": "Garikapati Veeraya v. N. Subbiah Choudhry",
+      "year": 1957,
+      "court": "Supreme Court of India",
+      "facts": "A change in appellate jurisdiction affected litigation already instituted.",
+      "foundation": "Revision foundation: General Clauses Act, 1897 Section 6",
+      "judgment": "Court recognised vested right of appeal subject to express or necessary retrospective change.",
+      "ratio": "Substantive vested rights ordinarily survive unless clearly taken away.",
+      "relevance": "Retrospective operation and accrued rights; Presumption against change in common law",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Garikapati Veeraya v. N. Subbiah Choudhry 1957 judgment",
+      "relatedSections": [
+        "g6"
+      ],
+      "foundationSections": [
+        "g6"
+      ]
+    },
+    {
+      "id": "mohar",
+      "title": "State of Punjab v. Mohar Singh",
+      "year": 1955,
+      "court": "Supreme Court of India",
+      "facts": "Repeal and replacement of an ordinance raised survival of prosecution.",
+      "foundation": "Revision foundation: General Clauses Act, 1897 Section 6",
+      "judgment": "Court applied repeal savings unless contrary intention appeared.",
+      "ratio": "Section 6 applies to repeal with re-enactment unless new law indicates contrary intention.",
+      "relevance": "Express and implied repeal, savings; Codifying, consolidating and amending statutes",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "State of Punjab v. Mohar Singh 1955 judgment",
+      "relatedSections": [
+        "g6"
+      ],
+      "foundationSections": [
+        "g6"
+      ]
+    },
+    {
+      "id": "zaver",
+      "title": "Municipal Council, Palai v. T.J. Joseph",
+      "year": 1963,
+      "court": "Supreme Court of India",
+      "facts": "Two enactments with overlapping provisions raised alleged implied repeal.",
+      "foundation": "Revision foundation: General Clauses Act, 1897 Section 6",
+      "judgment": "Court resisted repeal absent irreconcilable inconsistency.",
+      "ratio": "Implied repeal is disfavoured; reconcile statutes wherever possible.",
+      "relevance": "Express and implied repeal, savings; Codifying, consolidating and amending statutes",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Municipal Council, Palai v. T.J. Joseph 1963 judgment",
+      "relatedSections": [
+        "g6"
+      ],
+      "foundationSections": [
+        "g6"
+      ]
+    },
+    {
+      "id": "desh",
+      "title": "Desh Bandhu Gupta & Co. v. Delhi Stock Exchange Association",
+      "year": 1979,
+      "court": "Supreme Court of India",
+      "facts": "Interpretation of provisions governing stock exchange arrangements was disputed.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "Court considered contemporaneous administrative understanding as an aid.",
+      "ratio": "Contemporanea expositio is persuasive, not controlling against clear statutory text.",
+      "relevance": "External aids to interpretation; Contemporanea expositio",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Desh Bandhu Gupta & Co. v. Delhi Stock Exchange Association 1979 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "aswini",
+      "title": "Aswini Kumar Ghose v. Arabinda Bose",
+      "year": 1952,
+      "court": "Supreme Court of India",
+      "facts": "Advocates' statutory right to practise was disputed.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "Court considered statute's wording, preamble and context.",
+      "ratio": "Preamble and marginal material have limited use; clear operative text prevails.",
+      "relevance": "Internal aids to interpretation",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Aswini Kumar Ghose v. Arabinda Bose 1952 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "pepper",
+      "title": "Pepper v. Hart",
+      "year": 1993,
+      "court": "United Kingdom (historical common-law authority)",
+      "facts": "Tax treatment of teachers' concessionary fees depended on ambiguous legislation.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "House of Lords permitted limited resort to clear ministerial statements.",
+      "ratio": "Legislative history may assist where statutory meaning is ambiguous or absurd under applicable conditions.",
+      "relevance": "External aids to interpretation",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Pepper v. Hart 1993 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "kesavananda",
+      "title": "Kesavananda Bharati v. State of Kerala",
+      "year": 1973,
+      "court": "Supreme Court of India",
+      "facts": "Constitutional amendments affecting rights and amending power were challenged.",
+      "foundation": "Revision foundation: Constitution of India Article 368; Constitution of India Article 37",
+      "judgment": "Court held Parliament's power broad but subject to basic structure.",
+      "ratio": "Constitution cannot be amended to destroy its basic structure.",
+      "relevance": "Constitutional interpretation; Amending power and Directive Principles",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Kesavananda Bharati v. State of Kerala 1973 judgment",
+      "relatedSections": [
+        "a368",
+        "a37"
+      ],
+      "foundationSections": [
+        "a368",
+        "a37"
+      ]
+    },
+    {
+      "id": "minerva",
+      "title": "Minerva Mills Ltd. v. Union of India",
+      "year": 1980,
+      "court": "Supreme Court of India",
+      "facts": "Amendments expanding Article 31C and excluding amendment review were challenged.",
+      "foundation": "Revision foundation: Constitution of India Article 368; Constitution of India Article 37",
+      "judgment": "Court invalidated relevant amendments.",
+      "ratio": "Limited amending power and harmony between fundamental rights and Directive Principles form basic structure.",
+      "relevance": "Amending power and Directive Principles",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Minerva Mills Ltd. v. Union of India 1980 judgment",
+      "relatedSections": [
+        "a368",
+        "a37"
+      ],
+      "foundationSections": [
+        "a368",
+        "a37"
+      ]
+    },
+    {
+      "id": "burah",
+      "title": "Queen v. Burah",
+      "year": 1878,
+      "court": "Privy Council",
+      "facts": "Legislature empowered executive to extend a statute to designated areas.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "Board upheld conditional legislation within legislative competence.",
+      "ratio": "Competent legislature may leave conditional application to another authority without surrendering its legislative function.",
+      "relevance": "Constitutional interpretation",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Queen v. Burah 1878 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "prafulla",
+      "title": "Prafulla Kumar Mukherjee v. Bank of Commerce, Khulna",
+      "year": 1947,
+      "court": "Privy Council",
+      "facts": "Provincial money-lending legislation incidentally affected promissory notes.",
+      "foundation": "Revision foundation: Constitution of India Article 246 and Seventh Schedule",
+      "judgment": "Board upheld it as within provincial competence in substance.",
+      "ratio": "Determine true nature and character; incidental encroachment does not necessarily invalidate law.",
+      "relevance": "Pith and substance",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Prafulla Kumar Mukherjee v. Bank of Commerce, Khulna 1947 judgment",
+      "relatedSections": [
+        "a246"
+      ],
+      "foundationSections": [
+        "a246"
+      ]
+    },
+    {
+      "id": "bombay",
+      "title": "State of Bombay v. F.N. Balsara",
+      "year": 1951,
+      "court": "Supreme Court of India",
+      "facts": "Prohibition legislation was challenged on distribution of legislative powers.",
+      "foundation": "Revision foundation: Constitution of India Article 246 and Seventh Schedule",
+      "judgment": "Court examined pith and substance and severability.",
+      "ratio": "Legislative competence turns on true subject, not incidental effect.",
+      "relevance": "Pith and substance",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "State of Bombay v. F.N. Balsara 1951 judgment",
+      "relatedSections": [
+        "a246"
+      ],
+      "foundationSections": [
+        "a246"
+      ]
+    },
+    {
+      "id": "dhillon",
+      "title": "Union of India v. H.S. Dhillon",
+      "year": 1972,
+      "court": "Supreme Court of India",
+      "facts": "Parliamentary wealth tax including agricultural land was challenged.",
+      "foundation": "Revision foundation: Constitution of India Article 248 and Entry 97 List I",
+      "judgment": "Court upheld Parliamentary competence under residuary power.",
+      "ratio": "If matter not within State List, examine Parliament's residuary competence.",
+      "relevance": "Residuary legislative power",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Union of India v. H.S. Dhillon 1972 judgment",
+      "relatedSections": [
+        "a248"
+      ],
+      "foundationSections": [
+        "a248"
+      ]
+    },
+    {
+      "id": "karunanidhi",
+      "title": "M. Karunanidhi v. Union of India",
+      "year": 1979,
+      "court": "Supreme Court of India",
+      "facts": "State law concerning misconduct was challenged as repugnant to Central criminal law.",
+      "foundation": "Revision foundation: Constitution of India Article 254",
+      "judgment": "Court found no necessary irreconcilable conflict on the relevant comparison.",
+      "ratio": "Repugnancy requires genuine conflict, intended exhaustive occupation or inability to obey both laws.",
+      "relevance": "Repugnancy and occupied field",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "M. Karunanidhi v. Union of India 1979 judgment",
+      "relatedSections": [
+        "a254"
+      ],
+      "foundationSections": [
+        "a254"
+      ]
+    },
+    {
+      "id": "tika",
+      "title": "Tika Ramji v. State of U.P.",
+      "year": 1956,
+      "court": "Supreme Court of India",
+      "facts": "State sugarcane regulation was challenged as conflicting with Central law.",
+      "foundation": "Revision foundation: Constitution of India Article 254",
+      "judgment": "Court distinguished fields covered by the enactments.",
+      "ratio": "Occupied field requires actual coverage of the relevant subject; overlap alone insufficient.",
+      "relevance": "Repugnancy and occupied field",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Tika Ramji v. State of U.P. 1956 judgment",
+      "relatedSections": [
+        "a254"
+      ],
+      "foundationSections": [
+        "a254"
+      ]
+    },
+    {
+      "id": "golak",
+      "title": "I.C. Golak Nath v. State of Punjab",
+      "year": 1967,
+      "court": "Supreme Court of India",
+      "facts": "Constitutional amendments affecting fundamental rights were challenged.",
+      "foundation": "Revision foundation: Constitution of India Article 141; Constitution of India Article 368",
+      "judgment": "Court adopted prospective overruling while restricting amendment power, later superseded by Kesavananda.",
+      "ratio": "Prospective overruling may protect past transactions while changing precedent for future; distinguish later constitutional law.",
+      "relevance": "Stare decisis and overruling",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "I.C. Golak Nath v. State of Punjab 1967 judgment",
+      "relatedSections": [
+        "a141",
+        "a368"
+      ],
+      "foundationSections": [
+        "a141",
+        "a368"
+      ]
+    },
+    {
+      "id": "antulay",
+      "title": "A.R. Antulay v. R.S. Nayak",
+      "year": 1988,
+      "court": "Supreme Court of India",
+      "facts": "Earlier Supreme Court direction transferred trial to a forum depriving statutory safeguards.",
+      "foundation": "Revision foundation: Constitution of India Article 141; Constitution of India Article 142",
+      "judgment": "Court corrected its prior direction.",
+      "ratio": "Court can correct its own erroneous order that violates law and rights; distinguish precedent from case-specific correction.",
+      "relevance": "Stare decisis and overruling; Judicial activism and creativity",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "A.R. Antulay v. R.S. Nayak 1988 judgment",
+      "relatedSections": [
+        "a141",
+        "a142"
+      ],
+      "foundationSections": [
+        "a141",
+        "a142"
+      ]
+    },
+    {
+      "id": "central",
+      "title": "Central Board of Dawoodi Bohra Community v. State of Maharashtra",
+      "year": 2005,
+      "court": "Supreme Court of India",
+      "facts": "A question arose about the authority of benches of different strengths.",
+      "foundation": "Revision foundation: Constitution of India Article 141",
+      "judgment": "Court restated bench-strength rules.",
+      "ratio": "Smaller benches are bound by larger benches; doubt should be referred to an appropriate larger bench.",
+      "relevance": "Stare decisis and overruling",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Central Board of Dawoodi Bohra Community v. State of Maharashtra 2005 judgment",
+      "relatedSections": [
+        "a141"
+      ],
+      "foundationSections": [
+        "a141"
+      ]
+    },
+    {
+      "id": "maneka",
+      "title": "Maneka Gandhi v. Union of India",
+      "year": 1978,
+      "court": "Supreme Court of India",
+      "facts": "Passport was impounded without prior disclosure of reasons.",
+      "foundation": "Revision foundation: Constitution of India Article 14; Constitution of India Article 21",
+      "judgment": "Court read Articles 14, 19 and 21 together and required fair procedure.",
+      "ratio": "Constitutional rights are interconnected and interpreted to protect substantive fairness.",
+      "relevance": "Constitutional interpretation; Judicial activism and creativity",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Maneka Gandhi v. Union of India 1978 judgment",
+      "relatedSections": [
+        "a14",
+        "a21"
+      ],
+      "foundationSections": [
+        "a14",
+        "a21"
+      ]
+    },
+    {
+      "id": "vishaka",
+      "title": "Vishaka v. State of Rajasthan",
+      "year": 1997,
+      "court": "Supreme Court of India",
+      "facts": "Absence of workplace sexual harassment legislation prompted public interest proceedings.",
+      "foundation": "Revision foundation: Constitution of India Article 51(c); Constitution of India Article 14; Constitution of India Article 21",
+      "judgment": "Court framed binding guidelines using constitutional rights and compatible international norms until legislation.",
+      "ratio": "International norms consistent with domestic rights can inform constitutional interpretation in a legislative gap.",
+      "relevance": "External aids to interpretation; Presumption against violation of international law; Judicial activism and creativity",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Vishaka v. State of Rajasthan 1997 judgment",
+      "relatedSections": [
+        "a51",
+        "a14",
+        "a21"
+      ],
+      "foundationSections": [
+        "a51",
+        "a14",
+        "a21"
+      ]
+    },
+    {
+      "id": "jolly",
+      "title": "Jolly George Varghese v. Bank of Cochin",
+      "year": 1980,
+      "court": "Supreme Court of India",
+      "facts": "Civil imprisonment for debt was challenged with reference to international covenant.",
+      "foundation": "Revision foundation: Constitution of India Article 51(c)",
+      "judgment": "Court construed domestic law consistently with human rights so far as possible.",
+      "ratio": "International treaties do not automatically override domestic law; interpret compatibly where possible.",
+      "relevance": "Presumption against violation of international law",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Jolly George Varghese v. Bank of Cochin 1980 judgment",
+      "relatedSections": [
+        "a51"
+      ],
+      "foundationSections": [
+        "a51"
+      ]
+    },
+    {
+      "id": "gvk",
+      "title": "GVK Industries Ltd. v. ITO",
+      "year": 2011,
+      "court": "Supreme Court of India",
+      "facts": "Parliamentary power over extra-territorial aspects was disputed.",
+      "foundation": "Revision foundation: Constitution of India Article 245",
+      "judgment": "Court explained constitutional requirement of connection with India.",
+      "ratio": "Parliament may legislate for extra-territorial aspects having relevant nexus with India.",
+      "relevance": "Territorial operation, Crown and foreign rights",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "GVK Industries Ltd. v. ITO 2011 judgment",
+      "relatedSections": [
+        "a245"
+      ],
+      "foundationSections": [
+        "a245"
+      ]
+    },
+    {
+      "id": "asif",
+      "title": "Asif Hameed v. State of J&K",
+      "year": 1989,
+      "court": "Supreme Court of India",
+      "facts": "Judicial directions concerning medical college admissions raised separation of powers.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "Court emphasised constitutional boundaries of institutional roles.",
+      "ratio": "Judiciary reviews legality but should not assume executive or legislative functions.",
+      "relevance": "Judicial restraint and juristic approaches",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Asif Hameed v. State of J&K 1989 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "divmanager",
+      "title": "Divisional Manager, Aravali Golf Club v. Chander Haas",
+      "year": 2008,
+      "court": "Supreme Court of India",
+      "facts": "Court directions effectively created posts for employees.",
+      "foundation": "Revision foundation: Common-law interpretive or equitable principle.",
+      "judgment": "Supreme Court cautioned against judicial intrusion into policy choices.",
+      "ratio": "Judicial restraint requires respecting institutional competence and statutory limits.",
+      "relevance": "Judicial restraint and juristic approaches",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Divisional Manager, Aravali Golf Club v. Chander Haas 2008 judgment",
+      "relatedSections": [],
+      "foundationSections": []
+    },
+    {
+      "id": "rattan",
+      "title": "Rattan Lal v. State of Punjab",
+      "year": 1965,
+      "court": "Supreme Court of India",
+      "facts": "A young offender sought benefit of probation legislation enacted after offence.",
+      "foundation": "Revision foundation: Constitution of India Article 20(1)",
+      "judgment": "Court applied beneficial reform in the pending matter.",
+      "ratio": "Article 20(1) prohibits harsher retrospective punishment, not beneficial mitigation where law permits.",
+      "relevance": "Retrospective operation and accrued rights; Principles of penal legislation and punishments",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Rattan Lal v. State of Punjab 1965 judgment",
+      "relatedSections": [
+        "a20"
+      ],
+      "foundationSections": [
+        "a20"
+      ]
+    },
+    {
+      "id": "mithu",
+      "title": "Mithu v. State of Punjab",
+      "year": 1983,
+      "court": "Supreme Court of India",
+      "facts": "Mandatory death penalty for murder by a life convict under former IPC section 303 was challenged.",
+      "foundation": "Revision foundation: Constitution of India Article 14; Constitution of India Article 21",
+      "judgment": "Court struck down the mandatory provision.",
+      "ratio": "Punishment provisions must permit constitutionally fair and non-arbitrary treatment.",
+      "relevance": "Principles of penal legislation and punishments",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Mithu v. State of Punjab 1983 judgment",
+      "relatedSections": [
+        "a14",
+        "a21"
+      ],
+      "foundationSections": [
+        "a14",
+        "a21"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "a13",
+      "act": "Constitution of India",
+      "section": "Article 13",
+      "title": "Laws inconsistent with fundamental rights",
+      "summary": "Constitutional invalidity to extent of inconsistency, subject to constitutional doctrine.",
+      "sourceQuery": "Constitution of India Article 13 bare act"
+    },
+    {
+      "id": "a14",
+      "act": "Constitution of India",
+      "section": "Article 14",
+      "title": "Equality",
+      "summary": "Equality before law and equal protection; non-arbitrariness.",
+      "sourceQuery": "Constitution of India Article 14 bare act"
+    },
+    {
+      "id": "a20",
+      "act": "Constitution of India",
+      "section": "Article 20(1)",
+      "title": "Ex post facto penal law",
+      "summary": "No conviction for act not an offence when done or greater penalty than then applicable.",
+      "sourceQuery": "Constitution of India Article 20(1) bare act"
+    },
+    {
+      "id": "a21",
+      "act": "Constitution of India",
+      "section": "Article 21",
+      "title": "Life and liberty",
+      "summary": "Deprivation only by procedure established by law, interpreted as fair, just and reasonable.",
+      "sourceQuery": "Constitution of India Article 21 bare act"
+    },
+    {
+      "id": "a32",
+      "act": "Constitution of India",
+      "section": "Articles 32, 226",
+      "title": "Constitutional remedies",
+      "summary": "Supreme Court and High Court writ jurisdiction; ordinary statutory ouster cannot remove basic constitutional review.",
+      "sourceQuery": "Constitution of India Articles 32, 226 bare act"
+    },
+    {
+      "id": "a37",
+      "act": "Constitution of India",
+      "section": "Article 37",
+      "title": "Directive Principles",
+      "summary": "Not judicially enforceable but fundamental in governance and relevant to interpretation.",
+      "sourceQuery": "Constitution of India Article 37 bare act"
+    },
+    {
+      "id": "a141",
+      "act": "Constitution of India",
+      "section": "Article 141",
+      "title": "Binding precedent",
+      "summary": "Law declared by Supreme Court binds all courts in India.",
+      "sourceQuery": "Constitution of India Article 141 bare act"
+    },
+    {
+      "id": "a142",
+      "act": "Constitution of India",
+      "section": "Article 142",
+      "title": "Complete justice",
+      "summary": "Supreme Court may pass orders necessary for complete justice within constitutional bounds.",
+      "sourceQuery": "Constitution of India Article 142 bare act"
+    },
+    {
+      "id": "a143",
+      "act": "Constitution of India",
+      "section": "Article 143",
+      "title": "Advisory jurisdiction",
+      "summary": "President may refer questions of law or fact to Supreme Court for opinion.",
+      "sourceQuery": "Constitution of India Article 143 bare act"
+    },
+    {
+      "id": "a245",
+      "act": "Constitution of India",
+      "section": "Article 245",
+      "title": "Territorial extent",
+      "summary": "Parliament and State legislative territorial powers; parliamentary laws not invalid solely for extraterritorial operation.",
+      "sourceQuery": "Constitution of India Article 245 bare act"
+    },
+    {
+      "id": "a246",
+      "act": "Constitution of India",
+      "section": "Article 246 and Seventh Schedule",
+      "title": "Legislative competence",
+      "summary": "Distribution of legislative subjects among Union, State and Concurrent Lists.",
+      "sourceQuery": "Constitution of India Article 246 and Seventh Schedule bare act"
+    },
+    {
+      "id": "a248",
+      "act": "Constitution of India",
+      "section": "Article 248 and Entry 97 List I",
+      "title": "Residuary power",
+      "summary": "Parliament has residuary legislative power subject to constitutional provisions.",
+      "sourceQuery": "Constitution of India Article 248 and Entry 97 List I bare act"
+    },
+    {
+      "id": "a254",
+      "act": "Constitution of India",
+      "section": "Article 254",
+      "title": "Repugnancy",
+      "summary": "Conflict of competent Union and State laws on Concurrent matters; presidential assent exception and Parliamentary override.",
+      "sourceQuery": "Constitution of India Article 254 bare act"
+    },
+    {
+      "id": "a265",
+      "act": "Constitution of India",
+      "section": "Article 265",
+      "title": "Tax by authority of law",
+      "summary": "No tax levied or collected except by authority of law.",
+      "sourceQuery": "Constitution of India Article 265 bare act"
+    },
+    {
+      "id": "a368",
+      "act": "Constitution of India",
+      "section": "Article 368",
+      "title": "Amending power",
+      "summary": "Constitutional amendment procedure subject to basic structure limitation.",
+      "sourceQuery": "Constitution of India Article 368 bare act"
+    },
+    {
+      "id": "a51",
+      "act": "Constitution of India",
+      "section": "Article 51(c)",
+      "title": "International law",
+      "summary": "Directive to foster respect for international law and treaty obligations.",
+      "sourceQuery": "Constitution of India Article 51(c) bare act"
+    },
+    {
+      "id": "g3",
+      "act": "General Clauses Act, 1897",
+      "section": "Section 3",
+      "title": "General definitions",
+      "summary": "Default statutory definitions unless repugnant to subject or context.",
+      "sourceQuery": "General Clauses Act, 1897 Section 3 bare act"
+    },
+    {
+      "id": "g6",
+      "act": "General Clauses Act, 1897",
+      "section": "Section 6",
+      "title": "Effect of repeal",
+      "summary": "Unless contrary intention, repeal preserves prior operation, accrued rights/liabilities and relevant proceedings.",
+      "sourceQuery": "General Clauses Act, 1897 Section 6 bare act"
+    },
+    {
+      "id": "g8",
+      "act": "General Clauses Act, 1897",
+      "section": "Section 8",
+      "title": "References to repealed enactments",
+      "summary": "References ordinarily read as references to re-enacted provisions unless different intention.",
+      "sourceQuery": "General Clauses Act, 1897 Section 8 bare act"
+    },
+    {
+      "id": "g9",
+      "act": "General Clauses Act, 1897",
+      "section": "Section 9",
+      "title": "Commencement and termination of time",
+      "summary": "From generally excludes first day; to generally includes last day.",
+      "sourceQuery": "General Clauses Act, 1897 Section 9 bare act"
+    },
+    {
+      "id": "g10",
+      "act": "General Clauses Act, 1897",
+      "section": "Section 10",
+      "title": "Computation of time",
+      "summary": "Where court or office closed on last day, act may generally be done next open day, subject to statutory exception.",
+      "sourceQuery": "General Clauses Act, 1897 Section 10 bare act"
+    },
+    {
+      "id": "g13",
+      "act": "General Clauses Act, 1897",
+      "section": "Section 13",
+      "title": "Gender and number",
+      "summary": "Masculine includes feminine and singular/plural include each other unless context contrary.",
+      "sourceQuery": "General Clauses Act, 1897 Section 13 bare act"
+    },
+    {
+      "id": "g21",
+      "act": "General Clauses Act, 1897",
+      "section": "Section 21",
+      "title": "Power to issue includes amend or rescind",
+      "summary": "Power to issue notifications, orders, rules or bye-laws includes power to add, amend, vary or rescind in like manner and conditions.",
+      "sourceQuery": "General Clauses Act, 1897 Section 21 bare act"
+    },
+    {
+      "id": "g24",
+      "act": "General Clauses Act, 1897",
+      "section": "Section 24",
+      "title": "Continuance of subordinate instruments",
+      "summary": "On repeal and re-enactment, compatible subordinate instruments ordinarily continue until superseded.",
+      "sourceQuery": "General Clauses Act, 1897 Section 24 bare act"
+    },
+    {
+      "id": "c9",
+      "act": "Code of Civil Procedure, 1908",
+      "section": "Section 9",
+      "title": "Civil court jurisdiction",
+      "summary": "Civil courts try civil suits unless cognisance expressly or impliedly barred.",
+      "sourceQuery": "Code of Civil Procedure, 1908 Section 9 bare act"
+    },
+    {
+      "id": "b4",
+      "act": "Bharatiya Nyaya Sanhita, 2023",
+      "section": "Section 4",
+      "title": "Punishments",
+      "summary": "Statutory punishments include death, life imprisonment, imprisonment, forfeiture, fine and community service.",
+      "sourceQuery": "Bharatiya Nyaya Sanhita, 2023 Section 4 bare act"
+    },
+    {
+      "id": "b14",
+      "act": "Bharatiya Nyaya Sanhita, 2023",
+      "section": "Sections 14–44",
+      "title": "General exceptions",
+      "summary": "Criminal liability subject to statutory general exceptions, including private defence.",
+      "sourceQuery": "Bharatiya Nyaya Sanhita, 2023 Sections 14–44 bare act"
+    }
+  ],
+  "problems": [
+    {
+      "id": "vehicle",
+      "title": "No vehicles in park",
+      "facts": "Statute prohibits vehicles in park; cyclist argues only motor vehicles count.",
+      "topic": "literal",
+      "section": "g3",
+      "case": "kanai",
+      "analysis": "Read definitions and context first. Ordinary meaning may include bicycle, but purpose and statutory definition may limit scope; do not assume every statute uses same definition."
+    },
+    {
+      "id": "selfdefence",
+      "title": "Literal homicide provision and lawful defence",
+      "facts": "A statutory prohibition on causing death is invoked against a person acting in lawful self-defence.",
+      "topic": "harmonious",
+      "section": "b14",
+      "case": "rajkrushna",
+      "analysis": "Read offence with applicable general exceptions; avoid interpretation nullifying lawful private defence. Golden rule may assist if literal wording appears absurd."
+    },
+    {
+      "id": "safeguards",
+      "title": "General power and specific safeguards",
+      "facts": "Section 10 grants broad regulation power; Section 20 safeguards affected persons. Authority claims Section 10 overrides Section 20.",
+      "topic": "harmonious",
+      "section": "g3",
+      "case": "rajkrushna",
+      "analysis": "Read powers with safeguards to preserve both. Unless clear overriding language, specific safeguards constrain exercise of general power."
+    },
+    {
+      "id": "time",
+      "title": "Application filed on day 35",
+      "facts": "Provision says application shall be filed within 30 days; authority rejects day 35 filing.",
+      "topic": "mandatory",
+      "section": "g9",
+      "case": "sharif",
+      "analysis": "Determine whether limit is mandatory and whether extension or condonation exists. Shall is relevant but not conclusive; do not invent discretion."
+    },
+    {
+      "id": "genus",
+      "title": "General words after specific list",
+      "facts": "Statute regulates cars, buses, trucks and other vehicles; authority includes a wheelchair.",
+      "topic": "ejusdem",
+      "section": "g3",
+      "case": "amar",
+      "analysis": "Identify genuine genus and purpose. If motor vehicles are class, wheelchair may fall outside absent contrary intention."
+    },
+    {
+      "id": "penalty",
+      "title": "Ambiguous penal language",
+      "facts": "Two equally reasonable meanings of penal provision remain after applying context and purpose.",
+      "topic": "penal",
+      "section": "a20",
+      "case": "toll",
+      "analysis": "Prefer construction avoiding punishment where genuine ambiguity remains; no offence by judicial extension."
+    },
+    {
+      "id": "tax",
+      "title": "Tax without clear charging provision",
+      "facts": "Authority relies on policy intent despite ambiguous charging words.",
+      "topic": "fiscal",
+      "section": "a265",
+      "case": "mathuram",
+      "analysis": "Article 265 requires law; essential charge cannot be inferred from policy. Distinguish exemption disputes."
+    },
+    {
+      "id": "retro",
+      "title": "New levy applied to earlier year",
+      "facts": "Amendment creates new monetary burden and is silent on past periods.",
+      "topic": "retrospective",
+      "section": "g6",
+      "case": "vatika",
+      "analysis": "Presume prospectivity for new burdens unless express or necessarily implied contrary intent."
+    },
+    {
+      "id": "tribunal",
+      "title": "Statute excludes all court review",
+      "facts": "Special law declares tribunal decisions final and excludes High Court review.",
+      "topic": "jurisdiction",
+      "section": "a32",
+      "case": "lchandra",
+      "analysis": "Ordinary appeal/civil jurisdiction may be limited, but constitutional judicial review remains protected."
+    },
+    {
+      "id": "conflict",
+      "title": "State and Union law conflict",
+      "facts": "Competent State and Parliamentary laws on Concurrent subject impose incompatible obligations.",
+      "topic": "repugnancy",
+      "section": "a254",
+      "case": "karunanidhi",
+      "analysis": "Determine actual conflict and coverage; Union law ordinarily prevails to extent of repugnancy, subject to Article 254(2) and later override."
+    }
+  ],
+  "note": "AU syllabus pp. 59–60; assignments p. 5; mid-sems pp. 9–10. Interpretive rules are predominantly judge-made; statutory entries supply context, not a fictitious universal interpretation code. Historical English cases are identified; case summaries are supplementary revision notes."
+}

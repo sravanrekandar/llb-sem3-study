@@ -1,0 +1,2097 @@
+{
+  "id": "property",
+  "status": "ready",
+  "topics": [
+    {
+      "id": "transfer",
+      "title": "Transfer of property and competence",
+      "priority": "must",
+      "summary": "Meaning, living persons, competence, operation and oral transfers.",
+      "sections": [
+        "s5",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "coreCases": [
+        "suraj"
+      ],
+      "additionalCases": [
+        "anand"
+      ],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "property-types",
+      "title": "Kinds of property and notice",
+      "priority": "important",
+      "summary": "Movable, immovable, tangible, intangible and public/private property; actual and constructive notice.",
+      "sections": [
+        "s3"
+      ],
+      "coreCases": [
+        "anand",
+        "shantabai"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "nontransfer",
+      "title": "Property which cannot be transferred",
+      "priority": "must",
+      "summary": "Section 6 exceptions: expectancy, mere right to sue, public office and other non-transferable interests.",
+      "sections": [
+        "s6"
+      ],
+      "coreCases": [
+        "jumma"
+      ],
+      "additionalCases": [
+        "tagore"
+      ],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "restraint",
+      "title": "Restraint on alienation and enjoyment",
+      "priority": "important",
+      "summary": "Absolute restraint generally void; distinguish partial and statutory exceptions.",
+      "sections": [
+        "s10",
+        "s11"
+      ],
+      "coreCases": [
+        "tagore"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "unborn",
+      "title": "Transfer to unborn person",
+      "priority": "must",
+      "summary": "Prior interest and entire remaining interest for unborn beneficiary.",
+      "sections": [
+        "s13",
+        "s14"
+      ],
+      "coreCases": [
+        "tagore",
+        "sopher"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "perpetuity",
+      "title": "Rule against perpetuity",
+      "priority": "must",
+      "summary": "Limits postponement of vesting; distinguish duration from vesting.",
+      "sections": [
+        "s14"
+      ],
+      "coreCases": [
+        "sopher",
+        "tagore"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "vested",
+      "title": "Vested and contingent interests",
+      "priority": "must",
+      "summary": "Distinguish certainty of vesting from uncertain conditions and postponed enjoyment.",
+      "sections": [
+        "s19",
+        "s21"
+      ],
+      "coreCases": [
+        "rajes"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "conditions",
+      "title": "Condition precedent and subsequent",
+      "priority": "important",
+      "summary": "Test validity of conditions and effect on creation or termination of interests.",
+      "sections": [
+        "s25",
+        "s19",
+        "s21"
+      ],
+      "coreCases": [
+        "rajes"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "election",
+      "title": "Doctrine of election",
+      "priority": "must",
+      "summary": "Accepting benefit under an instrument while rejecting its inconsistent disposition is impermissible.",
+      "sections": [
+        "s35"
+      ],
+      "coreCases": [
+        "cbeep",
+        "codrington"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "covenants",
+      "title": "Covenants and acquiescence",
+      "priority": "important",
+      "summary": "Obligations annexed to ownership and equitable conduct; notice matters.",
+      "sections": [
+        "s40",
+        "s41"
+      ],
+      "coreCases": [
+        "ramcoomar"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "id": "ostensible",
+      "title": "Transfer by ostensible owner",
+      "priority": "must",
+      "summary": "Consent, consideration, reasonable care and good faith.",
+      "sections": [
+        "s41"
+      ],
+      "coreCases": [
+        "ramcoomar",
+        "hardev"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "feeding",
+      "title": "Feeding grant by estoppel",
+      "priority": "must",
+      "summary": "Later-acquired title may feed earlier purported transfer for consideration.",
+      "sections": [
+        "s43",
+        "s6"
+      ],
+      "coreCases": [
+        "jumma",
+        "hardev"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "lis",
+      "title": "Lis pendens",
+      "priority": "must",
+      "summary": "Transfer during pending litigation remains subject to decree.",
+      "sections": [
+        "s52"
+      ],
+      "coreCases": [
+        "jayaram",
+        "thomson"
+      ],
+      "additionalCases": [
+        "bellamy"
+      ],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "fraud",
+      "title": "Fraudulent transfer",
+      "priority": "important",
+      "summary": "Creditor protection against transfers intended to defeat or delay recovery.",
+      "sections": [
+        "s53"
+      ],
+      "coreCases": [
+        "craig"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "part-performance",
+      "title": "Doctrine of part performance",
+      "priority": "must",
+      "summary": "Possession protected under written contract and willingness; registration requirement after 2001.",
+      "sections": [
+        "s53a",
+        "r17"
+      ],
+      "coreCases": [
+        "nathulal",
+        "rambhau"
+      ],
+      "additionalCases": [
+        "suraj"
+      ],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "sale",
+      "title": "Sale and agreement to sell",
+      "priority": "must",
+      "summary": "Ownership for price versus personal contractual claim.",
+      "sections": [
+        "s54"
+      ],
+      "coreCases": [
+        "suraj",
+        "narandas",
+        "kaliaperumal"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "buyer-seller",
+      "title": "Rights and duties of buyer and seller",
+      "priority": "must",
+      "summary": "Disclosure, title, price, possession, risk and statutory charges.",
+      "sections": [
+        "s55",
+        "s54"
+      ],
+      "coreCases": [
+        "kaliaperumal",
+        "narandas"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "mortgage",
+      "title": "Mortgage: definition and six kinds",
+      "priority": "must",
+      "summary": "Simple, conditional sale, usufructuary, English, deposit of title deeds and anomalous.",
+      "sections": [
+        "s58",
+        "s59"
+      ],
+      "coreCases": [
+        "chunchun",
+        "narandas"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "conditional-sale",
+      "title": "Mortgage by conditional sale",
+      "priority": "must",
+      "summary": "Same document and intention distinguish from sale with repurchase.",
+      "sections": [
+        "s58"
+      ],
+      "coreCases": [
+        "chunchun"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "redemption",
+      "title": "Right of redemption and clog",
+      "priority": "must",
+      "summary": "Once a mortgage always a mortgage; right persists until lawful extinction.",
+      "sections": [
+        "s60"
+      ],
+      "coreCases": [
+        "ganga",
+        "narandas",
+        "noakes"
+      ],
+      "additionalCases": [
+        "knight"
+      ],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "mortgagee",
+      "title": "Mortgagee rights and liabilities",
+      "priority": "important",
+      "summary": "Foreclosure, sale, money suit and duties of mortgagee in possession.",
+      "sections": [
+        "s67",
+        "s68",
+        "s76"
+      ],
+      "coreCases": [
+        "narandas",
+        "ganga"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "marshalling",
+      "title": "Marshalling and contribution",
+      "priority": "important",
+      "summary": "Allocate security burden without prejudice to protected parties.",
+      "sections": [
+        "s81",
+        "s82"
+      ],
+      "coreCases": [
+        "ganeshi"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "subrogation",
+      "title": "Legal and conventional subrogation",
+      "priority": "must",
+      "summary": "Redeemer succeeds to discharged security subject to Section 92.",
+      "sections": [
+        "s92"
+      ],
+      "coreCases": [
+        "ganeshi"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "charge",
+      "title": "Charge versus mortgage",
+      "priority": "important",
+      "summary": "Security without transfer of an interest by mortgage.",
+      "sections": [
+        "s100",
+        "s58"
+      ],
+      "coreCases": [
+        "chunchun"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "lease",
+      "title": "Lease, formalities and licence",
+      "priority": "must",
+      "summary": "Transfer of right to enjoy property, not mere permission.",
+      "sections": [
+        "s105",
+        "s106",
+        "s107",
+        "e52"
+      ],
+      "coreCases": [
+        "associated",
+        "delta",
+        "antony"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "lessor-lessee",
+      "title": "Rights and liabilities of lessor and lessee",
+      "priority": "must",
+      "summary": "Section 108 duties and rights, subject to agreement and local usage.",
+      "sections": [
+        "s108"
+      ],
+      "coreCases": [
+        "associated",
+        "antony"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "determination",
+      "title": "Determination of lease",
+      "priority": "must",
+      "summary": "Expiry, merger, surrender, forfeiture and notice.",
+      "sections": [
+        "s111"
+      ],
+      "coreCases": [
+        "pramod",
+        "bhawanji"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "tenancies",
+      "title": "Tenancy at will, sufferance and holding over",
+      "priority": "must",
+      "summary": "Distinguish permissive occupation and renewed tenancy with assent.",
+      "sections": [
+        "s105",
+        "s116"
+      ],
+      "coreCases": [
+        "bhawanji",
+        "shanti",
+        "antony"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "gift",
+      "title": "Gift: essentials and acceptance",
+      "priority": "must",
+      "summary": "Voluntary existing property transfer, no consideration and acceptance.",
+      "sections": [
+        "s122",
+        "s123"
+      ],
+      "coreCases": [
+        "renikuntla",
+        "kbal"
+      ],
+      "additionalCases": [
+        "vasudev"
+      ],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "revocation",
+      "title": "Conditional and revocable gifts",
+      "priority": "important",
+      "summary": "Revocation only on statutory grounds; reserved enjoyment does not itself invalidate gift.",
+      "sections": [
+        "s126",
+        "s122"
+      ],
+      "coreCases": [
+        "kbal",
+        "renikuntla"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "onerous",
+      "title": "Onerous gift and universal donee",
+      "priority": "important",
+      "summary": "Acceptance with burdens and limited liability for donor debts.",
+      "sections": [
+        "s127",
+        "s128"
+      ],
+      "coreCases": [
+        "kbal"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "mortis",
+      "title": "Donatio mortis causa and Muslim gift",
+      "priority": "important",
+      "summary": "Special savings; distinguish gifts in contemplation of death and hiba.",
+      "sections": [
+        "s129"
+      ],
+      "coreCases": [
+        "hafeeza"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A"
+      ]
+    },
+    {
+      "id": "exchange",
+      "title": "Exchange",
+      "priority": "must",
+      "summary": "Mutual transfer of ownership, distinguished from sale.",
+      "sections": [
+        "s118",
+        "s54"
+      ],
+      "coreCases": [],
+      "additionalCases": [],
+      "parts": [
+        "A"
+      ]
+    },
+    {
+      "id": "actionable",
+      "title": "Actionable claims and assignment",
+      "priority": "must",
+      "summary": "Written transfer of actionable claim, distinguish possession and secured debts.",
+      "sections": [
+        "s130",
+        "s3"
+      ],
+      "coreCases": [
+        "jugalkishore"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "easement",
+      "title": "Easements and kinds",
+      "priority": "must",
+      "summary": "Dominant and servient heritage; beneficial enjoyment; continuous and apparent classifications.",
+      "sections": [
+        "e4",
+        "e5"
+      ],
+      "coreCases": [
+        "hero",
+        "bachhaj"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "necessity",
+      "title": "Easement of necessity and quasi-easement",
+      "priority": "must",
+      "summary": "Implied on severance where statutory conditions met.",
+      "sections": [
+        "e13",
+        "e37"
+      ],
+      "coreCases": [
+        "hero",
+        "bachhaj"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "prescription",
+      "title": "Easement by prescription",
+      "priority": "must",
+      "summary": "Open, peaceable, as-of-right uninterrupted enjoyment for required period.",
+      "sections": [
+        "e15"
+      ],
+      "coreCases": [
+        "justin",
+        "bachhaj"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "extinction",
+      "title": "Termination of easement",
+      "priority": "must",
+      "summary": "Release, expiry, unity, non-enjoyment, cessation of necessity.",
+      "sections": [
+        "e37"
+      ],
+      "coreCases": [
+        "hero"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "licence",
+      "title": "Licence versus easement",
+      "priority": "must",
+      "summary": "Licence creates permission, not property interest; some licences irrevocable.",
+      "sections": [
+        "e52",
+        "e60",
+        "e4"
+      ],
+      "coreCases": [
+        "ram",
+        "associated",
+        "delta"
+      ],
+      "additionalCases": [],
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "anand",
+      "title": "Anand Behera v. State of Orissa",
+      "year": 1955,
+      "court": "Supreme Court of India",
+      "facts": "Rights to catch and carry away fish from a lake were granted orally.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 3",
+      "judgment": "The claimed right was treated as a benefit arising out of land requiring registration.",
+      "ratio": "Profit a prendre may constitute immovable property.",
+      "relevance": "Transfer of property and competence; Kinds of property and notice",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Anand Behera v. State of Orissa 1955 judgment",
+      "relatedSections": [
+        "s3"
+      ],
+      "foundationSections": [
+        "s3"
+      ]
+    },
+    {
+      "id": "shantabai",
+      "title": "Shantabai v. State of Bombay",
+      "year": 1958,
+      "court": "Supreme Court of India",
+      "facts": "A document granted rights to enter forest land and cut trees over an extended term.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 3",
+      "judgment": "The Court distinguished standing timber from rights in growing trees and considered registration.",
+      "ratio": "Nature and duration of rights determine whether they are immovable property.",
+      "relevance": "Kinds of property and notice",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Shantabai v. State of Bombay 1958 judgment",
+      "relatedSections": [
+        "s3"
+      ],
+      "foundationSections": [
+        "s3"
+      ]
+    },
+    {
+      "id": "jumma",
+      "title": "Jumma Masjid, Mercara v. Kodimaniandra Deviah",
+      "year": 1962,
+      "court": "Supreme Court of India",
+      "facts": "Transferors purported to sell property as owners before acquiring an interest by succession.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 6; Transfer of Property Act, 1882 Section 43",
+      "judgment": "The Court allowed Section 43 to operate if the statutory requirements were met.",
+      "ratio": "Section 43 can feed a later-acquired interest despite Section 6(a), where transfer was of represented ownership.",
+      "relevance": "Property which cannot be transferred; Feeding grant by estoppel",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Jumma Masjid, Mercara v. Kodimaniandra Deviah 1962 judgment",
+      "relatedSections": [
+        "s6",
+        "s43"
+      ],
+      "foundationSections": [
+        "s6",
+        "s43"
+      ]
+    },
+    {
+      "id": "tagore",
+      "title": "Tagore v. Tagore",
+      "year": 1872,
+      "court": "Privy Council",
+      "facts": "A Hindu testator attempted to create successive estates unknown to Hindu law.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 13; Transfer of Property Act, 1882 Section 14",
+      "judgment": "The novel estates were not recognised.",
+      "ratio": "Transfers to unborn persons and successive estates must conform to legally permitted interests.",
+      "relevance": "Property which cannot be transferred; Restraint on alienation and enjoyment; Transfer to unborn person; Rule against perpetuity",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Tagore v. Tagore 1872 judgment",
+      "relatedSections": [
+        "s13",
+        "s14"
+      ],
+      "foundationSections": [
+        "s13",
+        "s14"
+      ]
+    },
+    {
+      "id": "sopher",
+      "title": "Sopher v. Administrator-General of Bengal",
+      "year": 1944,
+      "court": "Privy Council",
+      "facts": "A testamentary disposition created successive interests for unborn beneficiaries.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 13; Transfer of Property Act, 1882 Section 14",
+      "judgment": "The disposition was tested against the rule requiring the entire remaining interest.",
+      "ratio": "An unborn beneficiary must receive the whole remaining interest under the analogous testamentary rule.",
+      "relevance": "Transfer to unborn person; Rule against perpetuity",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Sopher v. Administrator-General of Bengal 1944 judgment",
+      "relatedSections": [
+        "s13",
+        "s14"
+      ],
+      "foundationSections": [
+        "s13",
+        "s14"
+      ]
+    },
+    {
+      "id": "rajes",
+      "title": "Rajes Kanta Roy v. Santi Debi",
+      "year": 1957,
+      "court": "Supreme Court of India",
+      "facts": "A trust deed postponed enjoyment of interests until debts were discharged.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 19; Transfer of Property Act, 1882 Section 21",
+      "judgment": "The Court construed the instrument as creating vested interests.",
+      "ratio": "Postponement of enjoyment alone does not make an interest contingent.",
+      "relevance": "Vested and contingent interests; Condition precedent and subsequent",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Rajes Kanta Roy v. Santi Debi 1957 judgment",
+      "relatedSections": [
+        "s19",
+        "s21"
+      ],
+      "foundationSections": [
+        "s19",
+        "s21"
+      ]
+    },
+    {
+      "id": "codrington",
+      "title": "Codrington v. Codrington",
+      "year": 1875,
+      "court": "United Kingdom (historical common-law authority)",
+      "facts": "A beneficiary asserted rights inconsistent with a testamentary disposition conferring benefits.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 35",
+      "judgment": "The equitable obligation to elect was recognised.",
+      "ratio": "A beneficiary cannot both accept a benefit and defeat the same instrument's inconsistent disposition.",
+      "relevance": "Doctrine of election",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Codrington v. Codrington 1875 judgment",
+      "relatedSections": [
+        "s35"
+      ],
+      "foundationSections": [
+        "s35"
+      ]
+    },
+    {
+      "id": "cbeep",
+      "title": "C. Beepathuma v. Velasari Shankaranarayana Kadambolithaya",
+      "year": 1965,
+      "court": "Supreme Court of India",
+      "facts": "Parties sought to accept benefits while disputing obligations under a transaction.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 35",
+      "judgment": "The Court applied the doctrine of election.",
+      "ratio": "One who accepts a benefit under an instrument must accept its accompanying burden where election applies.",
+      "relevance": "Doctrine of election",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "C. Beepathuma v. Velasari Shankaranarayana Kadambolithaya 1965 judgment",
+      "relatedSections": [
+        "s35"
+      ],
+      "foundationSections": [
+        "s35"
+      ]
+    },
+    {
+      "id": "ramcoomar",
+      "title": "Ramcoomar Koondoo v. Macqueen",
+      "year": 1872,
+      "court": "Privy Council",
+      "facts": "A real owner allowed another to appear as owner and a purchaser dealt with that apparent owner.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 41",
+      "judgment": "Equity protected a purchaser meeting the requisite conditions.",
+      "ratio": "A real owner who permits apparent ownership may be estopped against a bona fide purchaser after inquiry.",
+      "relevance": "Covenants and acquiescence; Transfer by ostensible owner",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Ramcoomar Koondoo v. Macqueen 1872 judgment",
+      "relatedSections": [
+        "s41"
+      ],
+      "foundationSections": [
+        "s41"
+      ]
+    },
+    {
+      "id": "hardev",
+      "title": "Hardev Singh v. Gurmail Singh",
+      "year": 2007,
+      "court": "Supreme Court of India",
+      "facts": "A disputed transfer was challenged on the basis of the transferor's title and representations.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 41; Transfer of Property Act, 1882 Section 43",
+      "judgment": "The Court distinguished protection under Sections 41 and 43.",
+      "ratio": "Sections 41 and 43 operate on different prerequisites; establish each element separately.",
+      "relevance": "Transfer by ostensible owner; Feeding grant by estoppel",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Hardev Singh v. Gurmail Singh 2007 judgment",
+      "relatedSections": [
+        "s41",
+        "s43"
+      ],
+      "foundationSections": [
+        "s41",
+        "s43"
+      ]
+    },
+    {
+      "id": "bellamy",
+      "title": "Bellamy v. Sabine",
+      "year": 1857,
+      "court": "United Kingdom (historical common-law authority)",
+      "facts": "An interest was transferred while litigation over property was pending.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 52",
+      "judgment": "The transferee was bound by the outcome of the litigation.",
+      "ratio": "Lis pendens rests on necessity of effective adjudication, not actual notice.",
+      "relevance": "Lis pendens",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Bellamy v. Sabine 1857 judgment",
+      "relatedSections": [
+        "s52"
+      ],
+      "foundationSections": [
+        "s52"
+      ]
+    },
+    {
+      "id": "jayaram",
+      "title": "Jayaram Mudaliar v. Ayyaswami",
+      "year": 1972,
+      "court": "Supreme Court of India",
+      "facts": "Rights in property were asserted through dealings during pending litigation.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 52",
+      "judgment": "The Court explained why litigation must bind persons claiming through parties.",
+      "ratio": "A pendente lite transferee takes subject to the result of litigation.",
+      "relevance": "Lis pendens",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Jayaram Mudaliar v. Ayyaswami 1972 judgment",
+      "relatedSections": [
+        "s52"
+      ],
+      "foundationSections": [
+        "s52"
+      ]
+    },
+    {
+      "id": "thomson",
+      "title": "Thomson Press (India) Ltd. v. Nanak Builders & Investors Pvt. Ltd.",
+      "year": 2013,
+      "court": "Supreme Court of India",
+      "facts": "Property was purchased during a specific performance suit.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 52",
+      "judgment": "The transferee could be impleaded but remained bound by the outcome.",
+      "ratio": "A pendente lite sale is not automatically void; it is subordinate to the decree.",
+      "relevance": "Lis pendens",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Thomson Press (India) Ltd. v. Nanak Builders & Investors Pvt. Ltd. 2013 judgment",
+      "relatedSections": [
+        "s52"
+      ],
+      "foundationSections": [
+        "s52"
+      ]
+    },
+    {
+      "id": "craig",
+      "title": "Musahar Sahu v. Hakim Lal",
+      "year": 1915,
+      "court": "Privy Council",
+      "facts": "A debtor preferred one creditor over others by a transfer.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 53",
+      "judgment": "The preference was not automatically treated as a fraudulent transfer.",
+      "ratio": "A genuine preference is distinct from a transfer intended to defeat or delay creditors.",
+      "relevance": "Fraudulent transfer",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Musahar Sahu v. Hakim Lal 1915 judgment",
+      "relatedSections": [
+        "s53"
+      ],
+      "foundationSections": [
+        "s53"
+      ]
+    },
+    {
+      "id": "nathulal",
+      "title": "Nathulal v. Phoolchand",
+      "year": 1970,
+      "court": "Supreme Court of India",
+      "facts": "A purchaser in possession sought protection while obligations under an agreement remained outstanding.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 53A",
+      "judgment": "The Court examined readiness and willingness under Section 53A.",
+      "ratio": "Part performance requires compliance or willingness to perform the transferee's obligations.",
+      "relevance": "Doctrine of part performance",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Nathulal v. Phoolchand 1970 judgment",
+      "relatedSections": [
+        "s53a"
+      ],
+      "foundationSections": [
+        "s53a"
+      ]
+    },
+    {
+      "id": "rambhau",
+      "title": "Rambhau Namdeo Gajre v. Narayan Bapuji Dhotra",
+      "year": 2004,
+      "court": "Supreme Court of India",
+      "facts": "Possession was claimed on the basis of part performance and subsequent dealings.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 53A; Transfer of Property Act, 1882 Section 54",
+      "judgment": "The Court held Section 53A does not convey ownership.",
+      "ratio": "Part performance is a shield for possession, not a source of title.",
+      "relevance": "Doctrine of part performance",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Rambhau Namdeo Gajre v. Narayan Bapuji Dhotra 2004 judgment",
+      "relatedSections": [
+        "s53a",
+        "s54"
+      ],
+      "foundationSections": [
+        "s53a",
+        "s54"
+      ]
+    },
+    {
+      "id": "suraj",
+      "title": "Suraj Lamp & Industries v. State of Haryana",
+      "year": 2012,
+      "court": "Supreme Court of India",
+      "facts": "Property was commonly conveyed through sale agreements, powers of attorney and wills instead of conveyances.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 54; Registration Act, 1908 Section 17(1A)",
+      "judgment": "The Court clarified that such arrangements do not convey title as sales.",
+      "ratio": "A valid conveyance is required for transfer of ownership; genuine agency arrangements are distinct.",
+      "relevance": "Transfer of property and competence; Doctrine of part performance; Sale and agreement to sell",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Suraj Lamp & Industries v. State of Haryana 2012 judgment",
+      "relatedSections": [
+        "s54",
+        "r17"
+      ],
+      "foundationSections": [
+        "s54",
+        "r17"
+      ]
+    },
+    {
+      "id": "narandas",
+      "title": "Narandas Karsondas v. S.A. Kamtam",
+      "year": 1977,
+      "court": "Supreme Court of India",
+      "facts": "A mortgagee arranged a sale of mortgaged property before a completed conveyance.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 54; Transfer of Property Act, 1882 Section 60",
+      "judgment": "The Court held redemption had not been extinguished merely by the contract of sale.",
+      "ratio": "Agreement to sell creates no interest; redemption survives until legally extinguished.",
+      "relevance": "Sale and agreement to sell; Rights and duties of buyer and seller; Mortgage: definition and six kinds; Right of redemption and clog; Mortgagee rights and liabilities",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Narandas Karsondas v. S.A. Kamtam 1977 judgment",
+      "relatedSections": [
+        "s54",
+        "s60"
+      ],
+      "foundationSections": [
+        "s54",
+        "s60"
+      ]
+    },
+    {
+      "id": "kaliaperumal",
+      "title": "Kaliaperumal v. Rajagopal",
+      "year": 2009,
+      "court": "Supreme Court of India",
+      "facts": "A registered sale deed was executed but the purchase price was disputed.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 54; Transfer of Property Act, 1882 Section 55",
+      "judgment": "The Court examined the parties' intention regarding passing of title.",
+      "ratio": "Payment of entire price is not invariably essential to title passing; intention governs.",
+      "relevance": "Sale and agreement to sell; Rights and duties of buyer and seller",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Kaliaperumal v. Rajagopal 2009 judgment",
+      "relatedSections": [
+        "s54",
+        "s55"
+      ],
+      "foundationSections": [
+        "s54",
+        "s55"
+      ]
+    },
+    {
+      "id": "chunchun",
+      "title": "Chunchun Jha v. Ebadat Ali",
+      "year": 1954,
+      "court": "Supreme Court of India",
+      "facts": "A deed appeared to sell property subject to a condition of reconveyance.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 58",
+      "judgment": "The Court construed the document to distinguish sale with repurchase from mortgage.",
+      "ratio": "For mortgage by conditional sale, the condition must be in the same document; intention is decisive.",
+      "relevance": "Mortgage: definition and six kinds; Mortgage by conditional sale; Charge versus mortgage",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Chunchun Jha v. Ebadat Ali 1954 judgment",
+      "relatedSections": [
+        "s58"
+      ],
+      "foundationSections": [
+        "s58"
+      ]
+    },
+    {
+      "id": "ganga",
+      "title": "Ganga Dhar v. Shankar Lal",
+      "year": 1958,
+      "court": "Supreme Court of India",
+      "facts": "A mortgage included restrictive redemption terms.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 60",
+      "judgment": "The Court assessed whether the terms were a clog on redemption.",
+      "ratio": "A mortgage cannot contain a term that destroys the right to redeem.",
+      "relevance": "Right of redemption and clog; Mortgagee rights and liabilities",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Ganga Dhar v. Shankar Lal 1958 judgment",
+      "relatedSections": [
+        "s60"
+      ],
+      "foundationSections": [
+        "s60"
+      ]
+    },
+    {
+      "id": "noakes",
+      "title": "Noakes & Co. v. Rice",
+      "year": 1902,
+      "court": "United Kingdom (historical common-law authority)",
+      "facts": "A mortgage required a continuing trade tie even after repayment.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 60",
+      "judgment": "The continuing restraint was held invalid.",
+      "ratio": "A collateral advantage cannot improperly fetter redemption after the debt is discharged.",
+      "relevance": "Right of redemption and clog",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Noakes & Co. v. Rice 1902 judgment",
+      "relatedSections": [
+        "s60"
+      ],
+      "foundationSections": [
+        "s60"
+      ]
+    },
+    {
+      "id": "knight",
+      "title": "Kreglinger v. New Patagonia Meat and Cold Storage Co.",
+      "year": 1914,
+      "court": "United Kingdom (historical common-law authority)",
+      "facts": "A loan was accompanied by a commercial option to purchase sheepskins.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 60",
+      "judgment": "The collateral option was upheld on its facts.",
+      "ratio": "Independent collateral advantages may survive if not unfair or inconsistent with redemption.",
+      "relevance": "Right of redemption and clog",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Kreglinger v. New Patagonia Meat and Cold Storage Co. 1914 judgment",
+      "relatedSections": [
+        "s60"
+      ],
+      "foundationSections": [
+        "s60"
+      ]
+    },
+    {
+      "id": "ganeshi",
+      "title": "Ganeshi Lal v. Joti Pershad",
+      "year": 1953,
+      "court": "Supreme Court of India",
+      "facts": "One co-mortgagor redeemed a common mortgage for less than the amount due and sought contribution from the others.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 82; Transfer of Property Act, 1882 Section 92",
+      "judgment": "Applying equitable principles rather than the TPA in that jurisdiction, the Court limited recovery to the others’ proportionate shares of the amount actually paid.",
+      "ratio": "Equitable subrogation secures reimbursement of actual excess payment, not a profit on redemption.",
+      "relevance": "Marshalling and contribution; Legal and conventional subrogation",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Ganeshi Lal v. Joti Pershad 1953 judgment",
+      "relatedSections": [
+        "s82",
+        "s92"
+      ],
+      "foundationSections": [
+        "s82",
+        "s92"
+      ]
+    },
+    {
+      "id": "associated",
+      "title": "Associated Hotels of India Ltd. v. R.N. Kapoor",
+      "year": 1959,
+      "court": "Supreme Court of India",
+      "facts": "A hotel granted use of rooms for business purposes and disputed tenancy status.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 105; Indian Easements Act, 1882 Section 52",
+      "judgment": "The Court set out tests distinguishing lease and licence.",
+      "ratio": "Intention and creation of an interest matter; exclusive possession is relevant but not conclusive.",
+      "relevance": "Lease, formalities and licence; Rights and liabilities of lessor and lessee; Licence versus easement",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Associated Hotels of India Ltd. v. R.N. Kapoor 1959 judgment",
+      "relatedSections": [
+        "s105",
+        "e52"
+      ],
+      "foundationSections": [
+        "s105",
+        "e52"
+      ]
+    },
+    {
+      "id": "delta",
+      "title": "Delta International Ltd. v. Shyam Sundar Ganeriwalla",
+      "year": 1999,
+      "court": "Supreme Court of India",
+      "facts": "An occupation agreement was disputed as lease or licence.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 105; Indian Easements Act, 1882 Section 52",
+      "judgment": "The Court examined the agreement as a whole and parties' intention.",
+      "ratio": "Labels are not decisive; determine whether an interest in property is created.",
+      "relevance": "Lease, formalities and licence; Licence versus easement",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Delta International Ltd. v. Shyam Sundar Ganeriwalla 1999 judgment",
+      "relatedSections": [
+        "s105",
+        "e52"
+      ],
+      "foundationSections": [
+        "s105",
+        "e52"
+      ]
+    },
+    {
+      "id": "antony",
+      "title": "Anthony v. K.C. Ittoop & Sons",
+      "year": 2000,
+      "court": "Supreme Court of India",
+      "facts": "A lease deed requiring registration was unregistered, but the occupant was inducted and paid rent.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 107",
+      "judgment": "The Court recognised that a periodic tenancy could arise independently of the unregistered deed.",
+      "ratio": "An ineffective long-term lease deed does not necessarily exclude a valid periodic tenancy.",
+      "relevance": "Lease, formalities and licence; Rights and liabilities of lessor and lessee; Tenancy at will, sufferance and holding over",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Anthony v. K.C. Ittoop & Sons 2000 judgment",
+      "relatedSections": [
+        "s107"
+      ],
+      "foundationSections": [
+        "s107"
+      ]
+    },
+    {
+      "id": "bhawanji",
+      "title": "Bhawanji Lakhamshi v. Himatlal Jamnadas Dani",
+      "year": 1972,
+      "court": "Supreme Court of India",
+      "facts": "An occupant remained after a lease expired.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 116",
+      "judgment": "The Court explained the requirement of landlord assent.",
+      "ratio": "Holding over requires bilateral assent, not mere continued possession.",
+      "relevance": "Determination of lease; Tenancy at will, sufferance and holding over",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Bhawanji Lakhamshi v. Himatlal Jamnadas Dani 1972 judgment",
+      "relatedSections": [
+        "s116"
+      ],
+      "foundationSections": [
+        "s116"
+      ]
+    },
+    {
+      "id": "shanti",
+      "title": "Shanti Prasad Devi v. Shankar Mahto",
+      "year": 2005,
+      "court": "Supreme Court of India",
+      "facts": "Rent was accepted after a fixed lease expired amid a renewal dispute.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 116",
+      "judgment": "The Court found mere acceptance insufficient in the circumstances to establish renewal.",
+      "ratio": "Holding over depends on assent and contractual circumstances.",
+      "relevance": "Tenancy at will, sufferance and holding over",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Shanti Prasad Devi v. Shankar Mahto 2005 judgment",
+      "relatedSections": [
+        "s116"
+      ],
+      "foundationSections": [
+        "s116"
+      ]
+    },
+    {
+      "id": "pramod",
+      "title": "Pramod Kumar Jaiswal v. Bibi Husn Bano",
+      "year": 2005,
+      "court": "Supreme Court of India",
+      "facts": "A tenant acquired only part of the landlord's interest.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 111",
+      "judgment": "The Court held the tenancy was not extinguished by merger.",
+      "ratio": "Merger requires complete unity of the relevant interests in the same right.",
+      "relevance": "Determination of lease",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Pramod Kumar Jaiswal v. Bibi Husn Bano 2005 judgment",
+      "relatedSections": [
+        "s111"
+      ],
+      "foundationSections": [
+        "s111"
+      ]
+    },
+    {
+      "id": "renikuntla",
+      "title": "Renikuntla Rajamma v. K. Sarwanamma",
+      "year": 2014,
+      "court": "Supreme Court of India",
+      "facts": "A donor executed a registered gift while reserving enjoyment for life.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 122; Transfer of Property Act, 1882 Section 123",
+      "judgment": "The gift was upheld if accepted and otherwise valid.",
+      "ratio": "Delivery of physical possession is not essential for an immovable gift; life enjoyment may be reserved.",
+      "relevance": "Gift: essentials and acceptance; Conditional and revocable gifts",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Renikuntla Rajamma v. K. Sarwanamma 2014 judgment",
+      "relatedSections": [
+        "s122",
+        "s123"
+      ],
+      "foundationSections": [
+        "s122",
+        "s123"
+      ]
+    },
+    {
+      "id": "kbal",
+      "title": "K. Balakrishnan v. K. Kamalam",
+      "year": 2004,
+      "court": "Supreme Court of India",
+      "facts": "A gift was made to a minor and later disputed.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 122; Transfer of Property Act, 1882 Section 126",
+      "judgment": "The Court recognised acceptance in the circumstances and restricted revocation.",
+      "ratio": "A beneficial gift to a minor may be accepted on the minor's behalf.",
+      "relevance": "Gift: essentials and acceptance; Conditional and revocable gifts; Onerous gift and universal donee",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "K. Balakrishnan v. K. Kamalam 2004 judgment",
+      "relatedSections": [
+        "s122",
+        "s126"
+      ],
+      "foundationSections": [
+        "s122",
+        "s126"
+      ]
+    },
+    {
+      "id": "hafeeza",
+      "title": "Hafeeza Bibi v. Shaikh Farid",
+      "year": 2011,
+      "court": "Supreme Court of India",
+      "facts": "A Muslim gift was disputed for want of registration.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 129",
+      "judgment": "The Court recognised the distinct requirements of Muslim law.",
+      "ratio": "Declaration, acceptance and delivery of possession govern a valid hiba; a writing is not always constitutive.",
+      "relevance": "Donatio mortis causa and Muslim gift",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Hafeeza Bibi v. Shaikh Farid 2011 judgment",
+      "relatedSections": [
+        "s129"
+      ],
+      "foundationSections": [
+        "s129"
+      ]
+    },
+    {
+      "id": "vasudev",
+      "title": "Vasudev Ramchandra Shelat v. Pranlal Jayanand Thakar",
+      "year": 1974,
+      "court": "Supreme Court of India",
+      "facts": "A donor executed a gift of shares but formal transfer remained incomplete.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 122",
+      "judgment": "The Court examined completion of the gift between parties.",
+      "ratio": "A donor who has done what is required to transfer a gift may create enforceable beneficial rights.",
+      "relevance": "Gift: essentials and acceptance",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Vasudev Ramchandra Shelat v. Pranlal Jayanand Thakar 1974 judgment",
+      "relatedSections": [
+        "s122"
+      ],
+      "foundationSections": [
+        "s122"
+      ]
+    },
+    {
+      "id": "hero",
+      "title": "Hero Vinoth v. Seshammal",
+      "year": 2006,
+      "court": "Supreme Court of India",
+      "facts": "A right of way was disputed as an easement of necessity or a grant.",
+      "foundation": "Revision foundation: Indian Easements Act, 1882 Section 13; Indian Easements Act, 1882 Sections 37–48",
+      "judgment": "The Court distinguished necessity from express grant.",
+      "ratio": "An easement of necessity ends when necessity ceases; a grant may continue.",
+      "relevance": "Easements and kinds; Easement of necessity and quasi-easement; Termination of easement",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Hero Vinoth v. Seshammal 2006 judgment",
+      "relatedSections": [
+        "e13",
+        "e37"
+      ],
+      "foundationSections": [
+        "e13",
+        "e37"
+      ]
+    },
+    {
+      "id": "bachhaj",
+      "title": "Bachhaj Nahar v. Nilima Mandal",
+      "year": 2008,
+      "court": "Supreme Court of India",
+      "facts": "A court granted an easement despite inadequate pleadings on that basis.",
+      "foundation": "Revision foundation: Indian Easements Act, 1882 Section 4; Indian Easements Act, 1882 Section 15",
+      "judgment": "The Court set aside relief not founded on pleadings and proof.",
+      "ratio": "An easement must be specifically pleaded and proved according to its type.",
+      "relevance": "Easements and kinds; Easement of necessity and quasi-easement; Easement by prescription",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Bachhaj Nahar v. Nilima Mandal 2008 judgment",
+      "relatedSections": [
+        "e4",
+        "e15"
+      ],
+      "foundationSections": [
+        "e4",
+        "e15"
+      ]
+    },
+    {
+      "id": "justin",
+      "title": "Justiniano Antao v. Bernadette B. Pereira",
+      "year": 2005,
+      "court": "Supreme Court of India",
+      "facts": "A claimant asserted a prescriptive right of way.",
+      "foundation": "Revision foundation: Indian Easements Act, 1882 Section 15",
+      "judgment": "The claim failed for lack of proof of statutory enjoyment.",
+      "ratio": "Prescription requires clear proof of as-of-right enjoyment for the statutory period.",
+      "relevance": "Easement by prescription",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Justiniano Antao v. Bernadette B. Pereira 2005 judgment",
+      "relatedSections": [
+        "e15"
+      ],
+      "foundationSections": [
+        "e15"
+      ]
+    },
+    {
+      "id": "ram",
+      "title": "Ram Sarup Gupta v. Bishun Narain Inter College",
+      "year": 1987,
+      "court": "Supreme Court of India",
+      "facts": "A school carried out permanent work on land under permission.",
+      "foundation": "Revision foundation: Indian Easements Act, 1882 Section 52; Indian Easements Act, 1882 Section 60",
+      "judgment": "The Court recognised irrevocability of licence on the facts.",
+      "ratio": "Permanent work and expenditure in reliance on licence may make it irrevocable.",
+      "relevance": "Licence versus easement",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Ram Sarup Gupta v. Bishun Narain Inter College 1987 judgment",
+      "relatedSections": [
+        "e52",
+        "e60"
+      ],
+      "foundationSections": [
+        "e52",
+        "e60"
+      ]
+    },
+    {
+      "id": "jugalkishore",
+      "title": "Jugalkishore Saraf v. Raw Cotton Co. Ltd.",
+      "year": 1955,
+      "court": "Supreme Court of India",
+      "facts": "An assignment of a debt was followed by a decree and enforcement dispute.",
+      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 130",
+      "judgment": "The Court considered the effect of written assignment and procedural enforcement.",
+      "ratio": "Assignment of actionable claims and execution rights must be distinguished.",
+      "relevance": "Actionable claims and assignment",
+      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
+      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "sourceQuery": "Jugalkishore Saraf v. Raw Cotton Co. Ltd. 1955 judgment",
+      "relatedSections": [
+        "s130"
+      ],
+      "foundationSections": [
+        "s130"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "s3",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 3",
+      "title": "Interpretation and notice",
+      "summary": "Defines immovable property inclusions/exclusions, attestation and notice including constructive notice.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 3 bare act"
+    },
+    {
+      "id": "s5",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 5",
+      "title": "Transfer of property",
+      "summary": "Act conveying property by a living person to one or more living persons or self and others.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 5 bare act"
+    },
+    {
+      "id": "s6",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 6",
+      "title": "Transferability",
+      "summary": "Property may be transferred except statutory exclusions including mere expectancy and mere right to sue.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 6 bare act"
+    },
+    {
+      "id": "s7",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 7",
+      "title": "Competence",
+      "summary": "Transferor must be competent to contract and entitled or authorised to dispose of transferable property.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 7 bare act"
+    },
+    {
+      "id": "s8",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 8",
+      "title": "Operation of transfer",
+      "summary": "Unless contrary intention, transfer passes the interest and its legal incidents.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 8 bare act"
+    },
+    {
+      "id": "s9",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 9",
+      "title": "Oral transfer",
+      "summary": "Transfer may be oral unless writing expressly required by law.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 9 bare act"
+    },
+    {
+      "id": "s10",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 10",
+      "title": "Restraint on alienation",
+      "summary": "Absolute restraint generally void, subject to statutory exceptions.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 10 bare act"
+    },
+    {
+      "id": "s11",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 11",
+      "title": "Restraint on enjoyment",
+      "summary": "Direction inconsistent with absolute interest generally ineffective, subject to statutory exception.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 11 bare act"
+    },
+    {
+      "id": "s13",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 13",
+      "title": "Unborn beneficiary",
+      "summary": "Prior interest and whole remaining interest required for an unborn beneficiary.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 13 bare act"
+    },
+    {
+      "id": "s14",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 14",
+      "title": "Perpetuity",
+      "summary": "Vesting cannot be postponed beyond lives in being and minority of the ultimate beneficiary as prescribed.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 14 bare act"
+    },
+    {
+      "id": "s19",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 19",
+      "title": "Vested interest",
+      "summary": "Interest vests unless contrary intention appears, even if enjoyment postponed.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 19 bare act"
+    },
+    {
+      "id": "s21",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 21",
+      "title": "Contingent interest",
+      "summary": "Interest depends on uncertain event occurring or not occurring.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 21 bare act"
+    },
+    {
+      "id": "s25",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 25",
+      "title": "Invalid conditions",
+      "summary": "Impossible, unlawful, fraudulent, injurious or immoral conditions invalidate dependent interests.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 25 bare act"
+    },
+    {
+      "id": "s35",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 35",
+      "title": "Election",
+      "summary": "Person accepting a benefit under a transaction must elect when it purports to transfer that person's property without authority.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 35 bare act"
+    },
+    {
+      "id": "s40",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 40",
+      "title": "Obligations annexed to ownership",
+      "summary": "Certain obligations enforceable against gratuitous transferees or transferees with notice.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 40 bare act"
+    },
+    {
+      "id": "s41",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 41",
+      "title": "Ostensible owner",
+      "summary": "Consent of real owner, consideration, reasonable inquiry and good faith protect transferee.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 41 bare act"
+    },
+    {
+      "id": "s43",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 43",
+      "title": "Feeding the grant by estoppel",
+      "summary": "Transferor falsely or erroneously representing authority later acquires interest; transferee may elect while contract subsists, subject to protected third parties.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 43 bare act"
+    },
+    {
+      "id": "s52",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 52",
+      "title": "Lis pendens",
+      "summary": "During non-collusive litigation directly concerning immovable property, transfers cannot prejudice rights under decree except with court authority.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 52 bare act"
+    },
+    {
+      "id": "s53",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 53",
+      "title": "Fraudulent transfer",
+      "summary": "Transfer intended to defeat or delay creditors is voidable at their option, subject to protection for good-faith transferees for consideration.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 53 bare act"
+    },
+    {
+      "id": "s53a",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 53A",
+      "title": "Part performance",
+      "summary": "Written signed contract, possession in part performance and readiness/willingness may protect possession; post-2001 registration required for this purpose.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 53A bare act"
+    },
+    {
+      "id": "s54",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 54",
+      "title": "Sale",
+      "summary": "Transfer of ownership for price; agreement to sell alone creates no interest or charge.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 54 bare act"
+    },
+    {
+      "id": "s55",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 55",
+      "title": "Buyer and seller rights and liabilities",
+      "summary": "Disclosure, title documents, payment, possession and other reciprocal duties unless contract provides otherwise.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 55 bare act"
+    },
+    {
+      "id": "s58",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 58",
+      "title": "Mortgage and kinds",
+      "summary": "Transfer of interest in specific immovable property to secure money or pecuniary liability; six statutory kinds.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 58 bare act"
+    },
+    {
+      "id": "s59",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 59",
+      "title": "Mortgage formalities",
+      "summary": "Registered signed attested instrument generally required for principal of Rs 100 or more, except mortgage by deposit of title deeds.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 59 bare act"
+    },
+    {
+      "id": "s60",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 60",
+      "title": "Redemption",
+      "summary": "Mortgagor can redeem on payment or tender after principal becomes due until extinguished by act of parties or decree.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 60 bare act"
+    },
+    {
+      "id": "s67",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 67",
+      "title": "Foreclosure or sale",
+      "summary": "Mortgagee remedies depend on kind of mortgage and statutory exceptions.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 67 bare act"
+    },
+    {
+      "id": "s68",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 68",
+      "title": "Suit for mortgage money",
+      "summary": "Personal recovery only in specified cases.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 68 bare act"
+    },
+    {
+      "id": "s76",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 76",
+      "title": "Mortgagee in possession",
+      "summary": "Manage prudently, collect rents and account; other statutory duties.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 76 bare act"
+    },
+    {
+      "id": "s81",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 81",
+      "title": "Marshalling",
+      "summary": "Subsequent mortgagee can require prior mortgagee to resort to other properties if possible without prejudice.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 81 bare act"
+    },
+    {
+      "id": "s82",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 82",
+      "title": "Contribution",
+      "summary": "Properties subject to common mortgage contribute proportionately subject to statutory rules.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 82 bare act"
+    },
+    {
+      "id": "s92",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 92",
+      "title": "Subrogation",
+      "summary": "Qualified redeeming person succeeds to redeemed mortgagee rights; conventional subrogation requires registered agreement.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 92 bare act"
+    },
+    {
+      "id": "s100",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 100",
+      "title": "Charge",
+      "summary": "Property made security for payment without creating mortgage interest.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 100 bare act"
+    },
+    {
+      "id": "s105",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 105",
+      "title": "Lease",
+      "summary": "Transfer of right to enjoy immovable property for time or in perpetuity for consideration.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 105 bare act"
+    },
+    {
+      "id": "s106",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 106",
+      "title": "Duration and notice",
+      "summary": "Default leases and notice periods subject to contract, local law or usage.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 106 bare act"
+    },
+    {
+      "id": "s107",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 107",
+      "title": "Lease formalities",
+      "summary": "Year-to-year, term exceeding one year or yearly rent requires registered instrument.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 107 bare act"
+    },
+    {
+      "id": "s108",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 108",
+      "title": "Lessor and lessee duties",
+      "summary": "Reciprocal rights and liabilities unless agreement or local usage differs.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 108 bare act"
+    },
+    {
+      "id": "s111",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 111",
+      "title": "Determination of lease",
+      "summary": "Expiry, event, merger, surrender, forfeiture and notice among modes.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 111 bare act"
+    },
+    {
+      "id": "s116",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 116",
+      "title": "Holding over",
+      "summary": "Continued possession with lessor assent creates renewed periodic tenancy, subject to agreement.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 116 bare act"
+    },
+    {
+      "id": "s118",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 118",
+      "title": "Exchange",
+      "summary": "Mutual transfer of ownership of one thing for another, not solely money on both sides.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 118 bare act"
+    },
+    {
+      "id": "s122",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 122",
+      "title": "Gift",
+      "summary": "Voluntary transfer of existing property without consideration, accepted during donor lifetime while capable.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 122 bare act"
+    },
+    {
+      "id": "s123",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 123",
+      "title": "Gift formalities",
+      "summary": "Immovable gift requires registered instrument signed by donor and attested by two witnesses.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 123 bare act"
+    },
+    {
+      "id": "s126",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 126",
+      "title": "Revocation of gift",
+      "summary": "Suspension or revocation allowed only on recognised statutory grounds.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 126 bare act"
+    },
+    {
+      "id": "s127",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 127",
+      "title": "Onerous gift",
+      "summary": "Single transfer of several things with burden requires acceptance of the whole or none, subject to statutory rules.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 127 bare act"
+    },
+    {
+      "id": "s128",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 128",
+      "title": "Universal donee",
+      "summary": "Donee of whole property liable for donor debts to extent of property received.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 128 bare act"
+    },
+    {
+      "id": "s129",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 129",
+      "title": "Savings for gifts",
+      "summary": "Saves gifts of movable property in contemplation of death and rules of Muhammadan law.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 129 bare act"
+    },
+    {
+      "id": "s130",
+      "act": "Transfer of Property Act, 1882",
+      "section": "Section 130",
+      "title": "Actionable claim assignment",
+      "summary": "Transfer by written instrument signed by transferor or authorised agent.",
+      "sourceQuery": "Transfer of Property Act, 1882 Section 130 bare act"
+    },
+    {
+      "id": "e4",
+      "act": "Indian Easements Act, 1882",
+      "section": "Section 4",
+      "title": "Easement",
+      "summary": "Right of dominant owner or occupier over another land for beneficial enjoyment of dominant land.",
+      "sourceQuery": "Indian Easements Act, 1882 Section 4 bare act"
+    },
+    {
+      "id": "e5",
+      "act": "Indian Easements Act, 1882",
+      "section": "Section 5",
+      "title": "Kinds",
+      "summary": "Continuous/discontinuous and apparent/non-apparent easements.",
+      "sourceQuery": "Indian Easements Act, 1882 Section 5 bare act"
+    },
+    {
+      "id": "e13",
+      "act": "Indian Easements Act, 1882",
+      "section": "Section 13",
+      "title": "Necessity and quasi-easements",
+      "summary": "Implied rights on severance in specified circumstances.",
+      "sourceQuery": "Indian Easements Act, 1882 Section 13 bare act"
+    },
+    {
+      "id": "e15",
+      "act": "Indian Easements Act, 1882",
+      "section": "Section 15",
+      "title": "Prescription",
+      "summary": "Peaceable, open, as-of-right enjoyment without interruption for statutory period, generally 20 years or 30 against government.",
+      "sourceQuery": "Indian Easements Act, 1882 Section 15 bare act"
+    },
+    {
+      "id": "e37",
+      "act": "Indian Easements Act, 1882",
+      "section": "Sections 37–48",
+      "title": "Extinction",
+      "summary": "Extinction by release, expiry, necessity ceasing, unity of ownership, non-enjoyment and other specified grounds.",
+      "sourceQuery": "Indian Easements Act, 1882 Sections 37–48 bare act"
+    },
+    {
+      "id": "e52",
+      "act": "Indian Easements Act, 1882",
+      "section": "Section 52",
+      "title": "Licence",
+      "summary": "Permission to do something on another's immovable property without creating an easement or interest.",
+      "sourceQuery": "Indian Easements Act, 1882 Section 52 bare act"
+    },
+    {
+      "id": "e60",
+      "act": "Indian Easements Act, 1882",
+      "section": "Section 60",
+      "title": "Revocability",
+      "summary": "Licence generally revocable except statutory circumstances such as permanent work with expenditure acting on licence.",
+      "sourceQuery": "Indian Easements Act, 1882 Section 60 bare act"
+    },
+    {
+      "id": "r17",
+      "act": "Registration Act, 1908",
+      "section": "Section 17(1A)",
+      "title": "Registration of part-performance contracts",
+      "summary": "Post-2001 contracts relied on for Section 53A must be registered.",
+      "sourceQuery": "Registration Act, 1908 Section 17(1A) bare act"
+    }
+  ],
+  "problems": [
+    {
+      "id": "owner",
+      "title": "Sale by apparent owner",
+      "facts": "A lets B appear as owner; C buys after reasonable inquiry in good faith. A challenges sale.",
+      "topic": "ostensible",
+      "section": "s41",
+      "case": "ramcoomar",
+      "analysis": "Establish A's consent, consideration, reasonable care and good faith. If all elements are proved, Section 41 protects C."
+    },
+    {
+      "id": "elect",
+      "title": "Gift of another person's property",
+      "facts": "A purports to give B's property to C and confers money on B under same instrument. B accepts money then claims property.",
+      "topic": "election",
+      "section": "s35",
+      "case": "cbeep",
+      "analysis": "B must elect between confirming transfer and dissenting with relinquishment of benefit, subject to statutory exceptions."
+    },
+    {
+      "id": "conditional",
+      "title": "Conditional sale mortgage",
+      "facts": "A borrows money and executes apparent sale with repayment condition in same deed.",
+      "topic": "conditional-sale",
+      "section": "s58",
+      "case": "chunchun",
+      "analysis": "Same document satisfies formal condition; interpret intent to secure debt rather than outright sale. If mortgage, redemption remains available."
+    },
+    {
+      "id": "merger",
+      "title": "Tenant buys ownership",
+      "facts": "A leases house to B; B acquires entire reversion in same right.",
+      "topic": "determination",
+      "section": "s111",
+      "case": "pramod",
+      "analysis": "Complete union of lessor and lessee interests in same person and right determines lease by merger; partial acquisition may not."
+    },
+    {
+      "id": "vesting",
+      "title": "Gift for unborn child",
+      "facts": "A transfers life interest to B, remainder to B's future child for life only.",
+      "topic": "unborn",
+      "section": "s13",
+      "case": "sopher",
+      "analysis": "Unborn person must take whole remaining interest; limited life interest fails statutory rule."
+    },
+    {
+      "id": "litigation",
+      "title": "Purchase during title suit",
+      "facts": "B sells disputed land to C during pending title litigation.",
+      "topic": "lis",
+      "section": "s52",
+      "case": "thomson",
+      "analysis": "C takes subject to decree, even if unaware. Transfer is not necessarily void."
+    },
+    {
+      "id": "possess",
+      "title": "Unregistered agreement and possession",
+      "facts": "Buyer holds possession under an unregistered post-2001 written sale agreement.",
+      "topic": "part-performance",
+      "section": "r17",
+      "case": "rambhau",
+      "analysis": "Section 53A protection requires registration for such contracts; possession alone does not create ownership. Consider separate contractual remedies."
+    },
+    {
+      "id": "clog",
+      "title": "Mortgage bars redemption forever",
+      "facts": "Loan deed states borrower can never redeem the land.",
+      "topic": "redemption",
+      "section": "s60",
+      "case": "ganga",
+      "analysis": "A term destroying statutory redemption is a clog; distinguish lawful extinction by decree or parties."
+    },
+    {
+      "id": "way",
+      "title": "Alternate access appears",
+      "facts": "A's easement of necessity is claimed after new access becomes available.",
+      "topic": "necessity",
+      "section": "e37",
+      "case": "hero",
+      "analysis": "If the right truly arose from necessity, it ends when necessity ceases; express grant is different."
+    }
+  ],
+  "note": "AU syllabus p. 46; assignments p. 1; mid-sems pp. 1–2. Priority is study guidance. Cases and statute summaries supplement the university questions; historical cases may predate amendments."
+}

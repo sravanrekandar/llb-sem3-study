@@ -1,0 +1,109 @@
+{
+  "title": "Sem3 Study",
+  "subtitle": "Andhra University • 3-year LL.B. • Semester III",
+  "subjects": [
+    {
+      "id": "property",
+      "number": 1,
+      "title": "Property Law",
+      "description": "Transfer of Property Act and Easements Act",
+      "file": "data/subjects/property.json"
+    },
+    {
+      "id": "labour",
+      "number": 2,
+      "title": "Labour & Industrial Law-I",
+      "description": "Trade unions, industrial relations and disputes",
+      "file": "data/subjects/labour.json"
+    },
+    {
+      "id": "company",
+      "number": 3,
+      "title": "Company Law",
+      "description": "Incorporation, corporate authority and governance",
+      "file": "data/subjects/company.json"
+    },
+    {
+      "id": "administrative",
+      "number": 4,
+      "title": "Administrative Law",
+      "description": "Scoring-oriented doctrines, case law and problem patterns",
+      "file": "data/subjects/administrative.json"
+    },
+    {
+      "id": "interpretation",
+      "number": 5,
+      "title": "Interpretation of Statutes & Principles of Legislation",
+      "description": "Rules of interpretation, aids and presumptions",
+      "file": "data/subjects/interpretation.json"
+    }
+  ],
+  "menus": [
+    {
+      "label": "Home",
+      "route": "#/"
+    },
+    {
+      "label": "All cases",
+      "route": "#/cases"
+    },
+    {
+      "label": "Sections",
+      "route": "#/sections"
+    },
+    {
+      "label": "Practice",
+      "route": "#/practice"
+    },
+    {
+      "label": "Saved",
+      "route": "#/saved"
+    },
+    {
+      "label": "Study guide",
+      "route": "#/guide"
+    }
+  ],
+  "priorities": [
+    {
+      "id": "must",
+      "label": "Must prepare"
+    },
+    {
+      "id": "important",
+      "label": "Important"
+    },
+    {
+      "id": "backup",
+      "label": "Backup"
+    }
+  ],
+  "exam": {
+    "A": "5 × 4 = 20 marks",
+    "B": "2 × 15 = 30 marks",
+    "C": "2 × 10 = 20 marks"
+  },
+  "guide": [
+    {
+      "title": "Study sequence",
+      "body": "Start with each paper’s Must prepare group. Property: transfer doctrines, mortgage, lease and easements. Labour: trade unions, industry, disputes, strikes, termination and domestic enquiry. Company: personality, veil, MOA/AOA, prospectus, directors and winding up. Administrative: delegation, natural justice, review and writs. Interpretation: literal, golden, mischief, harmonious, beneficial and strict construction, presumptions and constitutional doctrines."
+    },
+    {
+      "title": "Part A · Short answers",
+      "body": "Definition → statutory foundation → essentials → exception or example → 1–2 cases → conclusion. Target 240–250 words maximum."
+    },
+    {
+      "title": "Part B · Essays",
+      "body": "Introduction → provisions → meaning → principles → exceptions → cases → analysis → conclusion. Target 520–530 words maximum."
+    },
+    {
+      "title": "Part C · Problems",
+      "body": "Facts → issues → applicable provisions → cases → apply law to facts → counterargument → conclusion. Use IRAC. Generally 500–650 words."
+    },
+    {
+      "title": "Recall method",
+      "body": "Memorise starred cases first: name, reported year and one-line ratio. Then read facts and judgment. Revisit within 24 hours and 7 days. Save difficult cases for revision."
+    }
+  ],
+  "sourceNote": "Topic coverage: Andhra University 2024–25 syllabus pp. 46–60; Sem III assignments pp. 1–5; mid-semester papers pp. 1–10. Case notes are supplementary revision summaries, not official headnotes; not all full judgments individually verified. Historical statutes and current-law transitions are labelled in subject notes. Priorities are study recommendations, not predicted questions."
+}
