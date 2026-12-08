@@ -78,11 +78,18 @@ def passages(answer, cases, sections):
     blocks = answer["blocks"]
     result = []
     problem = answer["part"] == "C"
+    past_paper = answer.get("source") == "Previous-year paper"
     for index, block in enumerate(blocks):
         heading = block["heading"]
         text = block.get("text")
         if text:
-            if heading == "Facts":
+            if past_paper and problem and heading == "Facts" and text == prompt:
+                turns = [turn(STUDENT, prompt)]
+            elif past_paper and problem and heading == "Issue" and text in prompt:
+                continue  # The opening question already states the issue.
+            elif past_paper and heading == "Development":
+                turns = [turn(STUDENT, "How would I develop that point in an exam?"), turn(TUTOR, text)]
+            elif heading == "Facts":
                 turns = [turn(STUDENT, spoken(prompt) + " " + text)]
             elif index == 0:
                 turns = [turn(STUDENT, prompt), turn(TUTOR, text)]

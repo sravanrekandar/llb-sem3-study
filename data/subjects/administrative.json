@@ -4918,6 +4918,186 @@
       "case": "bhailal",
       "analysis": "The delay, lack of explanation and accrued rights are relevant to discretionary writ relief. The court should also consider the nature of the illegality and any continuing wrong. Relief may be refused on laches, subject to the court's assessment of the circumstances.",
       "source": "Supplementary practice problem"
+    },
+    {
+      "id": "pyq-attendance-ban",
+      "title": "A university bars a law student from an examination for low attendance without communicating its reasons. What relief can the student seek?",
+      "facts": "A university bars a law student from an examination for low attendance without communicating its reasons. What relief can the student seek?",
+      "topic": "hearing",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "The student should ask for the attendance record, the applicable minimum, the calculation and any decision on condonation. Incorrect entries or an unexamined request for permissible relief could change the outcome. Establish when the decision was taken. In Shri Krishan v Kurukshetra University the applicable ordinance allowed withdrawal before the examination and the student had already sat it. The High Court under Article 226 can direct prompt disclosure and reconsideration under the rules. If the shortage is established and no condonation is available, procedural relief alone does not confer eligibility."
+    },
+    {
+      "id": "pyq-repeal",
+      "title": "A State legislature authorises the executive to repeal a statute whenever it chooses. Is this delegation valid?",
+      "facts": "A State legislature authorises the executive to repeal a statute whenever it chooses. Is this delegation valid?",
+      "topic": "excessive",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Read the entire enabling Act for a policy, triggering conditions and limits. The words in the question leave both the decision whether the statute should continue and the timing of repeal to executive preference. Compare a statute in which the legislature itself has decided when the old law should cease once specified facts are established. An unrestricted choice to undo the legislature’s policy amounts to excessive delegation. The repeal power and an order relying solely on it are vulnerable. The remaining provisions may survive if they can operate independently."
+    },
+    {
+      "id": "pyq-dairy",
+      "title": "Can a senior employee prevent a State from privatising its dairy undertaking?",
+      "facts": "Can a senior employee prevent a State from privatising its dairy undertaking?",
+      "topic": "publicpolicy",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Identify who owns the dairy, whether its governing statute permits the transaction and whether a binding service guarantee or transfer condition protects the employee. A statutory prohibition, a discriminatory sale or a specific breach of employment rights can be tested on its evidence. Seniority alone supplies no legal objection to the transfer. A challenge based solely on disagreement with privatisation should fail. The employee may claim relief for an identified statutory, contractual or service-rights violation."
+    },
+    {
+      "id": "pyq-tax-evidence",
+      "title": "Can the Income Tax Appellate Tribunal refuse fresh evidence solely because it hears appeals?",
+      "facts": "Can the Income Tax Appellate Tribunal refuse fresh evidence solely because it hears appeals?",
+      "topic": "tribunal",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Determine what the evidence proves, why it was unavailable below and whether the existing record permits a just decision. The Tribunal may hear the other side, admit the evidence with an opportunity to respond, or arrange for factual verification. A claim that every appellate body lacks power to admit evidence overlooks Rule 29. The blanket refusal rests on an error about the Tribunal’s power. The proper relief is reconsideration under the rule. The assessee must still justify admission."
+    },
+    {
+      "id": "pyq-passport",
+      "title": "Can a passport be impounded over suspected antisocial activity or pending criminal charges without giving reasons?",
+      "facts": "Can a passport be impounded over suspected antisocial activity or pending criminal charges without giving reasons?",
+      "topic": "hearing",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Mere suspicion of antisocial activity needs facts connecting the decision to a statutory ground. For criminal charges, check whether proceedings are actually pending before a court. A desire to prevent travel, by itself, supplies no reason. Where urgency justifies acting first, the holder should have a prompt meaningful opportunity to respond. The authority should examine any request for reasons under section 10(5). The holder can challenge a decision based on vague assertions, missing statutory grounds, unrecorded reasons or an unfair procedure. A substantiated ground and compliance with the safeguards can sustain impounding."
+    },
+    {
+      "id": "pyq-constable",
+      "title": "An election-duty constable is dismissed after an inquiry into alleged misconduct towards a woman. How can he challenge dismissal?",
+      "facts": "An election-duty constable is dismissed after an inquiry into alleged misconduct towards a woman. How can he challenge dismissal?",
+      "topic": "civil",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Examine the charge, the witnesses, the opportunity to respond, the findings and the penalty order. A remark that the department’s reputation suffered leaves a gap if the inquiry never found the charged conduct proved. If the disciplinary authority departs from an exonerating finding, the constable should be given its tentative reasons and an opportunity to answer. Misbehaviour proved on election duty is a serious breach of public trust. Seek departmental appeal or judicial review for a specific defect and, where appropriate, reconsideration of the penalty. Satisfactory past service and the absence of a substantiated charge strengthen the defence. Proven grave misconduct can justify dismissal."
+    },
+    {
+      "id": "pyq-expulsion",
+      "title": "Can a college expel students for ragging or harassment on a complaint or on statements from other students without further inquiry?",
+      "facts": "Can a college expel students for ragging or harassment on a complaint or on statements from other students without further inquiry?",
+      "topic": "hearing",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "The principal may protect complainants, take statements separately and impose lawful interim protective measures. The decision-maker must still establish what each accused student did, communicate enough of the case to allow a response and assess that response before deciding the final sanction. An immediate final order on an untested complaint lacks those safeguards. The students can seek to have the expulsions set aside and the matter heard fairly. Protecting the witnesses and conducting a fair inquiry are compatible."
+    },
+    {
+      "id": "pyq-selection",
+      "title": "A candidate sits on the committee selecting a professor or deciding promotions and assesses rivals. Does stepping out for their own turn cure the conflict?",
+      "facts": "A candidate sits on the committee selecting a professor or deciding promotions and assesses rivals. Does stepping out for their own turn cure the conflict?",
+      "topic": "bias",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Membership by virtue of an office does not settle the issue. Examine whether the candidate assessed competitors, influenced discussions or helped settle the final list. Leaving only while one’s own name is considered still permits influence over the comparative assessment. A complete withdrawal from the competition’s decision-making would present different facts. The unsuccessful candidate has grounds to challenge the tainted selection under Article 226 and seek a fresh assessment by an impartial committee. Success on review does not itself entitle the challenger to appointment."
+    },
+    {
+      "id": "pyq-conductor",
+      "title": "A bus conductor collects ₹100 and issues no tickets. Is dismissal disproportionate to the amount involved?",
+      "facts": "A bus conductor collects ₹100 and issues no tickets. Is dismissal disproportionate to the amount involved?",
+      "topic": "proportion",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Check whether a fair inquiry proved collection of the money and deliberate failure to account for it. If so, the breach threatens the revenue system each time the conductor handles cash. A genuine machine failure, accounting mistake or unreliable finding would require a different assessment. A reviewing court ordinarily interferes with a disciplinary penalty only on recognised review grounds. The amount of ₹100 alone does not make dismissal excessive. Dismissal can stand for a proved dishonest collection after a fair inquiry, subject to the powers of the forum hearing the challenge."
+    },
+    {
+      "id": "pyq-parliament",
+      "title": "Must a citizen receive information about parliamentary proceedings under the RTI Act?",
+      "facts": "Must a citizen receive information about parliamentary proceedings under the RTI Act?",
+      "topic": "rti",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Published debates and questions and answers already laid before a House can ordinarily be provided or located in the official record. Confidential committee evidence or unpublished material still protected by the House may present a genuine privilege issue. Consider severance of exempt material under section 10. Ask what proceeding and what document the citizen seeks. Give access to the disclosable portion. A refusal must state its legal basis and the available appeal. Merely labelling a document parliamentary is insufficient."
+    },
+    {
+      "id": "pyq-detention",
+      "title": "A person detained under the National Security Act receives no grounds and says no order signed by the District Collector was supplied. Can the detention stand?",
+      "facts": "A person detained under the National Security Act receives no grounds and says no order signed by the District Collector was supplied. Can the detention stand?",
+      "topic": "habeas",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Demand the detention order, the material grounds in an intelligible form and an opportunity to represent. Under section 3 the appropriate government, or a duly empowered District Magistrate or Commissioner of Police within the statutory conditions, may order detention. An ordinary police arrest cannot become preventive detention by assertion. The absence of a District Collector’s signature alone settles nothing. Check the actual maker’s authority and compliance with the approval requirements. If no effective grounds were communicated within the lawful period, the detainee was deprived of the opportunity to contest confinement. The detainee or a relative may seek habeas corpus under Article 226 and release unless there is another lawful basis for custody."
+    },
+    {
+      "id": "pyq-attendance-results",
+      "title": "A university allows a law student to sit the examination, then withholds the result for lack of attendance. Can the student demand publication?",
+      "facts": "A university allows a law student to sit the examination, then withholds the result for lack of attendance. Can the student demand publication?",
+      "topic": "hearing",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Obtain the ordinance and attendance record. Check for fraud or active concealment, a provisional admission subject to verification, and any express power to cancel candidature after the examination. Being permitted to write without concealing anything strongly supports the student where the rule specifically fixes an earlier deadline. If the power expired when the university admitted the student to the examination, seek release of the result under Article 226. An express continuing statutory bar or proved deception could lead to a different outcome."
+    },
+    {
+      "id": "pyq-private-rti",
+      "title": "Must a government office disclose two employees’ personal information to an RTI applicant?",
+      "facts": "Must a government office disclose two employees’ personal information to an RTI applicant?",
+      "topic": "rti",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Identify the records. The official’s designation and remuneration in public disclosures differ from private medical or family information. Under the version applicable to the request, examine the public interest in disclosure, harm to privacy, any mandatory publication requirement and whether exempt details can be severed under section 10. Follow section 11 where its third-party consultation conditions apply. Employment by the government gives no automatic access to private files. Release disclosable portions and give a reasoned decision, with appeal particulars, for information withheld."
+    },
+    {
+      "id": "pyq-sugar-policy",
+      "title": "May Andhra Pradesh guide a discretionary sugar-factory tax exemption by giving cooperative factories preference for one year?",
+      "facts": "May Andhra Pradesh guide a discretionary sugar-factory tax exemption by giving cooperative factories preference for one year?",
+      "topic": "discretion",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "The Act permits an exemption of up to three years. That ceiling creates no entitlement to three years. Examine why the State chose cooperative factories, how the preference advances the enabling Act and whether it actually considered the other factories’ representations. A standard policy can yield consistency without requiring a fresh policy debate on every application. The policy and the shorter period can stand on the stated facts. Refusal even to consider relevant exceptional circumstances, an irrelevant classification or a departure from the Act can justify reconsideration."
+    },
+    {
+      "id": "pyq-milk-contract",
+      "title": "The government ends a one-year hospital milk contract after three months. Can the supplier recover its investment or damages?",
+      "facts": "The government ends a one-year hospital milk contract after three months. Can the supplier recover its investment or damages?",
+      "topic": "contract",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Check the contract’s form and any termination clause. Absent a contractual right to terminate, prove the foreseeable loss caused by early cancellation and reasonable mitigation, including reuse or resale of the machinery. If Article 299 was not complied with, section 70 may allow reasonable compensation for milk lawfully supplied without gratuitous intent and actually accepted, as illustrated by State of West Bengal v B.K. Mondal and Sons. A valid contract can support damages for wrongful termination. In the alternative, a claim for benefits enjoyed may recover the value of accepted supplies still unpaid. Buying equipment alone does not entitle the supplier to recover its full price from the State."
+    },
+    {
+      "id": "pyq-cleaner",
+      "title": "A cleaner drives a government vehicle while its assigned driver buys office stationery and injures a pedestrian. Is the State liable?",
+      "facts": "A cleaner drives a government vehicle while its assigned driver buys office stationery and injures a pedestrian. Is the State liable?",
+      "topic": "tort",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Buying stationery is ordinary office business. Find out why the cleaner moved the vehicle, whether the driver authorised or enabled it, whether the journey still served the office and whether negligent driving or custody caused the injury. If the cleaner took it independently for a wholly personal purpose, the link to employment would require separate proof. The State cannot escape an otherwise established compensation claim merely by invoking sovereign immunity. If the negligence occurred in the course of the official errand, the pedestrian can recover on proof of injury and loss."
+    },
+    {
+      "id": "pyq-tribunal-ouster",
+      "title": "Can Parliament exclude High Court review of decisions by administrative tribunals?",
+      "facts": "Can Parliament exclude High Court review of decisions by administrative tribunals?",
+      "topic": "tribunal",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Specialised tribunals can still hear service disputes at first instance and examine the validity of subordinate rules and statutory provisions in their field. The judgment distinguished a challenge to the law creating the tribunal itself. Decisions of tribunals under these provisions can be tested before a division bench of the territorially competent High Court. Strike down the ouster to the extent of the conflict. The tribunal continues to operate, subject to constitutional supervision. A party dissatisfied with its service decision ordinarily seeks High Court scrutiny after the tribunal has ruled."
+    },
+    {
+      "id": "pyq-final-clause",
+      "title": "A tenancy Act declares the Mandal Revenue Officer’s decision final and unchallengeable in any court. What remedy remains?",
+      "facts": "A tenancy Act declares the Mandal Revenue Officer’s decision final and unchallengeable in any court. What remedy remains?",
+      "topic": "review",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Read the tenancy Act for an appeal or revision and for the exact scope of finality. An effective statutory remedy should ordinarily be used. The High Court may nevertheless intervene, for example, if the officer lacked jurisdiction, denied a hearing or acted under an unconstitutional provision. Mere disagreement with the officer’s assessment of facts is usually insufficient. Seek the prescribed remedy or, on an appropriate review ground, petition the High Court for relief such as quashing and remand. The finality clause alone cannot prevent constitutional review."
     }
   ],
   "note": "Scoring-oriented revision summaries. Case details are study notes, not individually verified full judgments. Historical statutes are identified where relevant; verify current law before relying on them."

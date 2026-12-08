@@ -2218,6 +2218,176 @@
       "case": "swiss",
       "analysis": "The statutory waterfall governs distribution. Shareholders receive residual distributions only in their proper rank; the liquidator cannot substitute personal preferences for the statutory order. The proposed distribution must be corrected to comply with Section 53.",
       "source": "Supplementary practice problem"
+    },
+    {
+      "id": "pyq-subscriber",
+      "title": "X subscribes the memorandum for 100 shares but takes only 13 before winding up. What can the liquidator claim?",
+      "facts": "X subscribes the memorandum for 100 shares but takes only 13 before winding up. What can the liquidator claim?",
+      "topic": "calls",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Check the signed memorandum, amounts paid, any lawful discharge and whether the company is in liquidation. X cannot unilaterally reduce a subscription from 100 to 13 by declining the remaining shares. The liquidator can call for the unpaid liability attributable to the agreed 100 shares, crediting sums already paid. This does not make X liable without limit for company debts."
+    },
+    {
+      "id": "pyq-transfer-refusal",
+      "title": "The company refuses X’s share transfer and sends neither party a timely notice. How can X obtain registration?",
+      "facts": "The company refuses X’s share transfer and sends neither party a timely notice. How can X obtain registration?",
+      "topic": "transfer",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "For a private company the transferee may appeal to NCLT within thirty days of refusal notice or sixty days of delivery if no notice arrives. For a public company refusing without sufficient cause the corresponding limits are sixty and ninety days. Check a proper instrument, delivery and the applicable dematerialised procedure. NCLT may direct registration or rectification and award damages where justified. Silence does not by itself complete registration."
+    },
+    {
+      "id": "pyq-members-die",
+      "title": "All members of a private company die, or a two-member company is left with one survivor. Does it cease to exist?",
+      "facts": "All members of a private company die, or a two-member company is left with one survivor. Does it cease to exist?",
+      "topic": "company",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "The company survives a common accident. Identify heirs or representatives and arrange lawful appointments to resume management. Where one member survives, section 3A can impose personal liability for debts contracted while knowingly carrying on business below the minimum beyond six months. A murder raises separate succession questions. Neither the deaths nor a temporary membership shortfall automatically dissolves the company. Dissolution requires a lawful process."
+    },
+    {
+      "id": "pyq-bank-deposits",
+      "title": "A scheduled bank refuses to repay money accepted from several people totalling ₹1 crore. Can they recover it?",
+      "facts": "A scheduled bank refuses to repay money accepted from several people totalling ₹1 crore. Can they recover it?",
+      "topic": "borrow",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Check account records, who owes whom, maturity or demand, and any lawful lien, freeze or regulatory restriction. The aggregate amount does not excuse a refusal. Complain to the bank and, where eligible, use the RBI ombudsman process or pursue recovery in the competent forum. If the amounts are due bank deposits with no lawful withholding ground, the depositors can seek repayment. Ordinary company deposit rules alone do not determine the remedy."
+    },
+    {
+      "id": "pyq-false-profits",
+      "title": "A managing director falsifies profits and pays dividends from capital. Who can seek relief?",
+      "facts": "A managing director falsifies profits and pays dividends from capital. Who can seek relief?",
+      "topic": "dividend",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Compare the real distributable profits with the accounts and trace payments. Delegation of management does not authorise falsification. The company or liquidator may seek restoration of the resulting loss from the wrongdoer. Consider an eligible member’s statutory remedy and the elements of any personal claim separately. D may face civil and statutory liability. A shareholder cannot automatically recover the whole company loss as personal damages."
+    },
+    {
+      "id": "pyq-lodgement",
+      "title": "B signs and delivers the share certificate and transfer deed to buyer A but never registers the transfer. What rights does A obtain?",
+      "facts": "B signs and delivers the share certificate and transfer deed to buyer A but never registers the transfer. What rights does A obtain?",
+      "topic": "transfer",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "The seller does not personally register the change. Until the company records it, B ordinarily remains the registered member while A may have beneficial rights against B. Check signatures of both parties, stamp duty and the applicable dematerialisation requirement. A should complete the proper transfer and seek registration or statutory relief for wrongful refusal. Delivery of the certificate alone does not make A the registered member."
+    },
+    {
+      "id": "pyq-proxy-vote",
+      "title": "S appoints a proxy, then attends and votes personally. Can the proxy insist on another vote?",
+      "facts": "S appoints a proxy, then attends and votes personally. Can the proxy insist on another vote?",
+      "topic": "meetings",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Check the resolution, attendance and the procedure under the articles and meeting rules. A valid personal vote by S displaces the proxy’s authority to cast the same vote. Mere attendance and actual exercise of the vote should be distinguished. P cannot demand a second vote or claim that S infringed P’s own membership rights."
+    },
+    {
+      "id": "pyq-secretary",
+      "title": "A secretary calls a general meeting after informal discussion with some directors. Are its resolutions valid?",
+      "facts": "A secretary calls a general meeting after informal discussion with some directors. Are its resolutions valid?",
+      "topic": "meetings",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Ask whether there was a valid board decision, a competent prior authorisation or a lawful alternative convening route. Conversations with certain directors alone do not establish a board resolution. Check any effective ratification and whether all mandatory notice and member rights were respected. Without a proper convening authority, the meeting and resolutions are vulnerable. Calling a fresh, duly authorised meeting may be necessary."
+    },
+    {
+      "id": "pyq-clothiers",
+      "title": "Shareholders sell premises to their wholly owned company at a profit. Can they deny a taxable sale because they own all its shares?",
+      "facts": "Shareholders sell premises to their wholly owned company at a profit. Can they deny a taxable sale because they own all its shares?",
+      "topic": "personality",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "The purchase price and depreciated value matter. A vendor can continue to control the purchaser through shares while the purchaser takes legal title to the premises. The shareholders’ common economic interest does not cancel the transfer. The purchaser was a distinct person and the statutory balancing charge applied in the reported case. For a different assessment year, identify the charging provision and calculate the taxable amount under it."
+    },
+    {
+      "id": "pyq-horne",
+      "title": "Horne uses a new company to solicit a former employer’s customers despite a covenant. Can the former employer obtain an injunction?",
+      "facts": "Horne uses a new company to solicit a former employer’s customers despite a covenant. Can the former employer obtain an injunction?",
+      "topic": "veil",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "The timing, control of the new business and approaches to former customers support evasion. If applying Indian law, separately examine section 27 Contract Act and enforceability of any post-employment restraint. Incorporation cannot create an enforceable covenant where none existed. On the English case facts an injunction can reach both Horne and the device he controls. Under Indian law relief depends first on a valid underlying obligation."
+    },
+    {
+      "id": "pyq-insider",
+      "title": "Directors buy company shares and options before publishing a major mineral discovery. Does the purchase constitute insider trading?",
+      "facts": "Directors buy company shares and options before publishing a major mineral discovery. Does the purchase constitute insider trading?",
+      "topic": "directors",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Directors knew drilling results before the market did. A discovery likely to affect price can be unpublished price-sensitive information. The subsequent price rise supports materiality but does not by itself establish every element. Check possession, trades, disclosure timing and applicable statutory defences. The facts support an insider-trading case. Under Indian law apply the SEBI framework and its exceptions to the particular securities and traders."
+    },
+    {
+      "id": "pyq-overdraft",
+      "title": "Agents take an overdraft although the articles prohibit delegating borrowing power. Is the company bound?",
+      "facts": "Agents take an overdraft although the articles prohibit delegating borrowing power. Is the company bound?",
+      "topic": "borrow",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "In the reported case imported machinery had arrived and urgently required payment. The overdraft met that need. The board later acknowledged the debt in its approved accounts, which also supported ratification. Neither urgency nor ratification follows from the bare fact that agents borrowed. The company was bound on the reported facts. If the exam facts establish only ordinary borrowing without authority, the lender must prove emergency authority, effective ratification or another basis of recovery."
+    },
+    {
+      "id": "pyq-statement",
+      "title": "Y subscribes after relying on a false statement in lieu of prospectus. What can Y claim under the historical legislation?",
+      "facts": "Y subscribes after relying on a false statement in lieu of prospectus. What can Y claim under the historical legislation?",
+      "topic": "prospectus",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Y must identify a representation actually communicated or adopted to induce this subscription, its material falsity and reliance. Consider ordinary rescission or deceit on proof of their elements and statutory consequences of irregular allotment. Filing alone does not prove a representation to Y. Liability does not follow simply by applying prospectus compensation rules to the filed statement. The 2013 Act uses different issue and disclosure routes."
+    },
+    {
+      "id": "pyq-returned-certificate",
+      "title": "B transfers shares and uses the original certificate, mistakenly returned by the company, to borrow from L. Who bears the loss?",
+      "facts": "B transfers shares and uses the original certificate, mistakenly returned by the company, to borrow from L. Who bears the loss?",
+      "topic": "transfer",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "B is liable on the borrowing and may be liable for deceit if B knowingly claimed title already parted with. L does not acquire better title merely by holding the certificate. An estoppel claim against the company requires an attributable representation, reasonable reliance and loss. L can pursue B personally. Any additional recovery from the company turns on proof of estoppel or a distinct duty, not certification alone."
+    },
+    {
+      "id": "pyq-substratum",
+      "title": "A company’s principal business is to make coffee from dates under a patent it never obtains. Can it resist winding up?",
+      "facts": "A company’s principal business is to make coffee from dates under a patent it never obtains. Can it resist winding up?",
+      "topic": "winding",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Read the objects as a whole. General ancillary powers may only support use of the patent. Show whether any genuinely independent substantial object is still practicable or whether the company could lawfully pursue another business with proper approval. If the patent project was the entire foundation and has failed, the order has strong support. An independent viable object or other relevant circumstance may justify resisting it."
+    },
+    {
+      "id": "pyq-alias",
+      "title": "X subscribes under an assumed name and later becomes insolvent. Can the trustee disown the shares solely because of the alias?",
+      "facts": "X subscribes under an assumed name and later becomes insolvent. Can the trustee disown the shares solely because of the alias?",
+      "topic": "shares",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "If X personally conducted business in that name and received the shares, identify X through the documents and conduct. Insolvency changes administration of the estate and the process for proving a claim. It does not undo an otherwise valid subscription. The trustee cannot escape X’s unpaid share liability merely by pointing to the alias. Apply insolvency rules to the claim against the estate."
+    },
+    {
+      "id": "pyq-secondary",
+      "title": "X buys shares after reading a misleading prospectus. Does the remedy depend on whether X subscribed to the offer or bought from an existing holder?",
+      "facts": "X buys shares after reading a misleading prospectus. Does the remedy depend on whether X subscribed to the offer or bought from an existing holder?",
+      "topic": "prospectus",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Identify the seller, the intended audience of the statement, reliance, loss and the person responsible. For an original allotment, consider compensation and timely rescission where available. For a market purchase, the buyer must establish a legal basis extending to that transaction, such as fraud directed at the buyer or applicable securities-market rules. X has a potential subscriber claim if the shares came from the offer. A later purchase and a fall in price alone do not establish section 35 liability."
     }
   ],
   "note": "AU syllabus pp. 52–53; assignments p. 3; mid-sems pp. 5–6. Companies Act 2013 as amended; historical cases under earlier statutes are doctrinal illustrations. The syllabus lists older winding-up modes and statement in lieu of prospectus: distinguish historical law from current NCLT winding up and IBC liquidation (India Code https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf)."

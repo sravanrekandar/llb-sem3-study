@@ -5470,6 +5470,233 @@
       "kind": "compact model answer",
       "id": "q26",
       "topic": "nature"
+    },
+    {
+      "id": "pyq-welfare",
+      "part": "A",
+      "topic": "nature",
+      "topicIds": [
+        "nature"
+      ],
+      "prompt": "What is a welfare State, and how does social welfare legislation put its responsibilities into practice?",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "A welfare State assumes responsibility for conditions in which people can live with security and dignity. Article 38 directs the State to promote welfare and reduce inequalities. Articles 39, 41 and 47 address livelihood, assistance and public health. Under Article 37 these principles guide governance even though they cannot by themselves be directly enforced in court. A statute can turn a policy into an enforceable entitlement. For example, social insurance legislation creates benefits, identifies eligible workers and establishes machinery to determine claims. An official deciding a claim must apply those eligibility rules fairly."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 25,
+          "number": 1,
+          "part": "A",
+          "marks": "4",
+          "year": 2025,
+          "batch": "2022–23"
+        },
+        {
+          "page": 27,
+          "number": 2,
+          "part": "A",
+          "marks": "4",
+          "year": 2023,
+          "batch": "2022–23"
+        },
+        {
+          "page": 28,
+          "number": 3,
+          "part": "A",
+          "marks": "4",
+          "year": 2023,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "must",
+      "source": "Previous-year paper",
+      "wordCount": 94,
+      "kind": "compact model answer"
+    },
+    {
+      "id": "pyq-public-administration",
+      "part": "A",
+      "topic": "nature",
+      "topicIds": [
+        "nature"
+      ],
+      "prompt": "What is public administration and how does administrative law regulate it?",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "Public administration is the organisation and conduct of public business. Departments, local bodies and statutory agencies advise on policy, allocate funds, deliver services, regulate activities and decide claims. A licensing officer, for example, must identify the source of the power, apply the statutory criteria and give the applicant a fair opportunity where the law requires one. Elected representatives, audit institutions and courts exercise different forms of accountability. Administrative law supplies standards of authority, procedure and review for these everyday decisions."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 25,
+          "number": 2,
+          "part": "A",
+          "marks": "4",
+          "year": 2025,
+          "batch": "2022–23"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 81,
+      "kind": "compact model answer"
+    },
+    {
+      "id": "pyq-tribunal-procedure",
+      "part": "B",
+      "topic": "tribunal",
+      "topicIds": [
+        "tribunal"
+      ],
+      "prompt": "How are service tribunals constituted, how do they hear applications and what rules govern their receipt of evidence?",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "Article 323A empowers Parliament to create tribunals for recruitment and service matters. Under the Administrative Tribunals Act, 1985, the Central Administrative Tribunal exercises the jurisdiction conferred by section 14. The Act also provides for State tribunals. A tribunal has a chairperson and judicial and administrative members. Benches ordinarily combine judicial and administrative expertise. Sections 19 to 21 govern applications, ordinary exhaustion of available departmental remedies and limitation, including admission on sufficient cause for delay. An applicant identifies the service order and the relief sought. The respondent can contest the claim and both sides can address the evidence. Under section 22 the tribunal regulates its procedure subject to the Act and rules. It follows natural justice and need not follow every step of the Civil Procedure Code. It has specified civil court powers, including summoning witnesses, requiring discovery and production, receiving affidavits, requisitioning public records subject to applicable privilege and issuing commissions. Official records and affidavits often suffice. If a decisive fact turns on contested testimony, fairness may require an opportunity to test it. A bench cannot rely on undisclosed adverse material merely by calling its process informal. It must give a reasoned order within its jurisdiction. Under L. Chandra Kumar v Union of India, an appropriate High Court division bench can review that order under Articles 226 and 227."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 26,
+          "number": 13,
+          "part": "B",
+          "marks": "18",
+          "year": 2024,
+          "batch": "2013–14"
+        },
+        {
+          "page": 28,
+          "number": 12,
+          "part": "B",
+          "marks": "18",
+          "year": 2023,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "must",
+      "source": "Previous-year paper",
+      "wordCount": 220,
+      "kind": "compact model answer"
+    },
+    {
+      "id": "pyq-corruption",
+      "part": "A",
+      "topic": "vigilance",
+      "topicIds": [
+        "vigilance"
+      ],
+      "prompt": "What offences and enforcement mechanisms does the Prevention of Corruption Act, 1988 provide?",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "The Act addresses corruption connected with public office. Under section 7, accepting, obtaining or attempting to obtain an undue advantage in the circumstances defined by the section is an offence by a public servant. Section 8 deals with giving or promising an undue advantage to induce or reward improper performance, subject to its exceptions. Section 13 covers specified criminal misconduct, including dishonest misappropriation of entrusted property and intentional illicit enrichment. The Act provides for trial by Special Judges and requires sanction for prosecution in the cases specified in section 19. A departmental allegation alone does not establish criminal guilt."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 28,
+          "number": 4,
+          "part": "A",
+          "marks": "4",
+          "year": 2023,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "backup",
+      "source": "Previous-year paper",
+      "wordCount": 100,
+      "kind": "compact model answer"
+    },
+    {
+      "id": "pyq-legislative-powers",
+      "part": "A",
+      "topic": "constitutional",
+      "topicIds": [
+        "constitutional"
+      ],
+      "prompt": "How does the Constitution distribute legislative powers, and when may the executive make rules?",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "Articles 245 and 246 read with the Seventh Schedule distribute legislative competence. Parliament generally legislates on Union List subjects, State legislatures on State List subjects, and both on Concurrent List subjects. Article 246A separately provides for GST. Article 254 governs repugnancy in the concurrent field, subject to its conditions. Within its competence a legislature may lay down policy and authorise the executive to prescribe details under an Act. A regulation inconsistent with that Act can be challenged as ultra vires."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 28,
+          "number": 6,
+          "part": "A",
+          "marks": "4",
+          "year": 2023,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "backup",
+      "source": "Previous-year paper",
+      "wordCount": 81,
+      "kind": "compact model answer"
+    },
+    {
+      "id": "pyq-institutional",
+      "part": "A",
+      "topic": "quasijudicial",
+      "topicIds": [
+        "quasijudicial"
+      ],
+      "prompt": "What is an institutional decision and what safeguards apply where a department hears a case?",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "An institutional decision is made in the name of an authorised department or body through its officers and procedures. Staff may receive evidence, prepare a record and advise within their lawful roles. In Gullapalli Nageswara Rao v Andhra Pradesh State Road Transport Corporation, the split between the officer who heard objections and the person who decided them was unfair under the particular scheme. Ask who the statute authorises, whether it provides a personal hearing, whether the deciding authority considered the record and whether the affected party could answer adverse material. Internal assistance cannot displace the responsible authority’s independent judgment."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 29,
+          "number": 5,
+          "part": "A",
+          "marks": "4",
+          "year": 2022,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "backup",
+      "source": "Previous-year paper",
+      "wordCount": 100,
+      "kind": "compact model answer"
+    },
+    {
+      "id": "pyq-emerging-trends",
+      "part": "B",
+      "topic": "nature",
+      "topicIds": [
+        "nature"
+      ],
+      "prompt": "Define administrative law. What is its scope, and what emerging trends are changing the way public authorities exercise power in India?",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "Administrative law governs the powers, procedures and liabilities of public authorities and the remedies available to people affected by their decisions. As the State took on welfare and regulatory duties, officials acquired power to make rules, issue licences, decide benefit claims and adjudicate disputes. Administrative law asks where each power comes from, who may exercise it, what procedure is due and how an unlawful decision can be corrected. Parliament may delegate technical details while retaining essential legislative policy. Articles 14 and 21 constrain arbitrary decisions and unfair procedures. Article 226 allows a High Court to review the exercise of public power. Three developments illustrate how the field continues to change. First, transparency places duties on an authority even before litigation. Section 4 of the Right to Information Act requires publication of relevant facts when important policies are formulated and reasons for decisions affecting individuals. In Madhyamam Broadcasting Ltd v Union of India, the Supreme Court examined whether invoking national security justified withholding the basis for refusing security clearance. The affected broadcaster needed enough information to mount a meaningful challenge. Second, digital administration puts official decisions about networks, data and access to public services under scrutiny. In Anuradha Bhasin v Union of India, the Court required publication of internet suspension orders so that people could challenge them and required restrictions to satisfy proportionality. Third, specialist tribunals bring expertise to disputes formerly heard in ordinary courts. L. Chandra Kumar v Union of India preserves High Court review of their decisions. In each setting, explain the particular power, the safeguard that constrains it and the remedy if that safeguard fails."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 25,
+          "number": 9,
+          "part": "B",
+          "marks": "18",
+          "year": 2025,
+          "batch": "2022–23"
+        }
+      ],
+      "priority": "must",
+      "source": "Previous-year paper",
+      "wordCount": 268,
+      "kind": "compact model answer"
     }
   ],
   "problemAnswers": {
@@ -6449,6 +6676,848 @@
       ],
       "wordCount": 165,
       "kind": "IRAC model answer"
+    },
+    "pyq-attendance-ban": {
+      "id": "pyq-attendance-ban",
+      "part": "C",
+      "topic": "hearing",
+      "topicIds": [
+        "hearing"
+      ],
+      "prompt": "A university bars a law student from an examination for low attendance without communicating its reasons. What relief can the student seek?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A university bars a law student from an examination for low attendance without communicating its reasons. What relief can the student seek?"
+        },
+        {
+          "heading": "Issue",
+          "text": "What relief can the student seek?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Eligibility depends on the applicable attendance and condonation rules. An adverse decision should allow a meaningful challenge to a disputed attendance calculation. The university can use a written process. It need not hold a trial to determine the number of classes attended."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The student should ask for the attendance record, the applicable minimum, the calculation and any decision on condonation. Incorrect entries or an unexamined request for permissible relief could change the outcome. Establish when the decision was taken. In Shri Krishan v Kurukshetra University the applicable ordinance allowed withdrawal before the examination and the student had already sat it."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The High Court under Article 226 can direct prompt disclosure and reconsideration under the rules. If the shortage is established and no condonation is available, procedural relief alone does not confer eligibility."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 25,
+          "number": 13,
+          "part": "C",
+          "marks": "10",
+          "year": 2025,
+          "batch": "2022–23"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 169,
+      "kind": "IRAC model answer"
+    },
+    "pyq-repeal": {
+      "id": "pyq-repeal",
+      "part": "C",
+      "topic": "excessive",
+      "topicIds": [
+        "excessive"
+      ],
+      "prompt": "A State legislature authorises the executive to repeal a statute whenever it chooses. Is this delegation valid?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A State legislature authorises the executive to repeal a statute whenever it chooses. Is this delegation valid?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Is this delegation valid?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "The legislature must decide the essential policy of the law. It may authorise a delegate to fix a commencement date, ascertain facts or supply details within standards set by the Act. In re Delhi Laws Act invalidated the part of the provision that empowered the executive to repeal or amend a corresponding law in the territory to which another enactment was extended."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Read the entire enabling Act for a policy, triggering conditions and limits. The words in the question leave both the decision whether the statute should continue and the timing of repeal to executive preference. Compare a statute in which the legislature itself has decided when the old law should cease once specified facts are established."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "An unrestricted choice to undo the legislature’s policy amounts to excessive delegation. The repeal power and an order relying solely on it are vulnerable. The remaining provisions may survive if they can operate independently."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 25,
+          "number": 14,
+          "part": "C",
+          "marks": "10",
+          "year": 2025,
+          "batch": "2022–23"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 181,
+      "kind": "IRAC model answer"
+    },
+    "pyq-dairy": {
+      "id": "pyq-dairy",
+      "part": "C",
+      "topic": "publicpolicy",
+      "topicIds": [
+        "publicpolicy"
+      ],
+      "prompt": "Can a senior employee prevent a State from privatising its dairy undertaking?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Can a senior employee prevent a State from privatising its dairy undertaking?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Can a senior employee prevent a State from privatising its dairy undertaking?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "BALCO Employees’ Union v Union of India treats disinvestment as an economic policy decision. Courts examine legality, competence, mala fides and arbitrariness under Article 14. An employee has no general right to require that the undertaking remain publicly owned or to insist on prior consultation about the policy."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Identify who owns the dairy, whether its governing statute permits the transaction and whether a binding service guarantee or transfer condition protects the employee. A statutory prohibition, a discriminatory sale or a specific breach of employment rights can be tested on its evidence. Seniority alone supplies no legal objection to the transfer."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "A challenge based solely on disagreement with privatisation should fail. The employee may claim relief for an identified statutory, contractual or service-rights violation."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 25,
+          "number": 15,
+          "part": "C",
+          "marks": "10",
+          "year": 2025,
+          "batch": "2022–23"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 156,
+      "kind": "IRAC model answer"
+    },
+    "pyq-tax-evidence": {
+      "id": "pyq-tax-evidence",
+      "part": "C",
+      "topic": "tribunal",
+      "topicIds": [
+        "tribunal"
+      ],
+      "prompt": "Can the Income Tax Appellate Tribunal refuse fresh evidence solely because it hears appeals?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Can the Income Tax Appellate Tribunal refuse fresh evidence solely because it hears appeals?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Can the Income Tax Appellate Tribunal refuse fresh evidence solely because it hears appeals?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Under Rule 29 of the Income-tax (Appellate Tribunal) Rules, 1963 applicable to the paper, a party has no automatic right to introduce evidence on appeal. The Tribunal may admit it for recorded reasons if needed to decide the appeal, for another substantial cause, or where the assessee lacked adequate opportunity below. CIT v Text Hundred India Pvt Ltd recognised that a party may draw the need for such evidence to the Tribunal’s attention."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Determine what the evidence proves, why it was unavailable below and whether the existing record permits a just decision. The Tribunal may hear the other side, admit the evidence with an opportunity to respond, or arrange for factual verification. A claim that every appellate body lacks power to admit evidence overlooks Rule 29."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The blanket refusal rests on an error about the Tribunal’s power. The proper relief is reconsideration under the rule. The assessee must still justify admission."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 25,
+          "number": 16,
+          "part": "C",
+          "marks": "10",
+          "year": 2025,
+          "batch": "2022–23"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 188,
+      "kind": "IRAC model answer"
+    },
+    "pyq-passport": {
+      "id": "pyq-passport",
+      "part": "C",
+      "topic": "hearing",
+      "topicIds": [
+        "hearing"
+      ],
+      "prompt": "Can a passport be impounded over suspected antisocial activity or pending criminal charges without giving reasons?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Can a passport be impounded over suspected antisocial activity or pending criminal charges without giving reasons?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Can a passport be impounded over suspected antisocial activity or pending criminal charges without giving reasons?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Maneka Gandhi v Union of India requires a fair, just and reasonable procedure under Article 21. Section 10(3) of the Passports Act, 1967 specifies the grounds. They include public interest in the terms of clause (c) and proceedings concerning an alleged offence pending before a criminal court under clause (e). Under section 10(5) the authority must record brief reasons and supply a copy on demand unless a statutory ground for withholding them applies."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Mere suspicion of antisocial activity needs facts connecting the decision to a statutory ground. For criminal charges, check whether proceedings are actually pending before a court. A desire to prevent travel, by itself, supplies no reason. Where urgency justifies acting first, the holder should have a prompt meaningful opportunity to respond. The authority should examine any request for reasons under section 10(5)."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The holder can challenge a decision based on vague assertions, missing statutory grounds, unrecorded reasons or an unfair procedure. A substantiated ground and compliance with the safeguards can sustain impounding."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 26,
+          "number": 15,
+          "part": "C",
+          "marks": "10",
+          "year": 2024,
+          "batch": "2013–14"
+        },
+        {
+          "page": 30,
+          "number": 17,
+          "part": "C",
+          "marks": "10",
+          "year": 2021,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "must",
+      "source": "Previous-year paper",
+      "wordCount": 206,
+      "kind": "IRAC model answer"
+    },
+    "pyq-constable": {
+      "id": "pyq-constable",
+      "part": "C",
+      "topic": "civil",
+      "topicIds": [
+        "civil"
+      ],
+      "prompt": "An election-duty constable is dismissed after an inquiry into alleged misconduct towards a woman. How can he challenge dismissal?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "An election-duty constable is dismissed after an inquiry into alleged misconduct towards a woman. How can he challenge dismissal?"
+        },
+        {
+          "heading": "Issue",
+          "text": "How can he challenge dismissal?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Article 311 protects a State civil servant against dismissal by an authority subordinate to the appointing authority and ordinarily requires an inquiry with an opportunity to meet the charges. Under B.C. Chaturvedi v Union of India, judicial review examines fairness, legality, evidence supporting the finding and a punishment that shocks the conscience. The court does not ordinarily rehear the evidence."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Examine the charge, the witnesses, the opportunity to respond, the findings and the penalty order. A remark that the department’s reputation suffered leaves a gap if the inquiry never found the charged conduct proved. If the disciplinary authority departs from an exonerating finding, the constable should be given its tentative reasons and an opportunity to answer. Misbehaviour proved on election duty is a serious breach of public trust."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Seek departmental appeal or judicial review for a specific defect and, where appropriate, reconsideration of the penalty. Satisfactory past service and the absence of a substantiated charge strengthen the defence. Proven grave misconduct can justify dismissal."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 26,
+          "number": 16,
+          "part": "C",
+          "marks": "10",
+          "year": 2024,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 197,
+      "kind": "IRAC model answer"
+    },
+    "pyq-expulsion": {
+      "id": "pyq-expulsion",
+      "part": "C",
+      "topic": "hearing",
+      "topicIds": [
+        "hearing"
+      ],
+      "prompt": "Can a college expel students for ragging or harassment on a complaint or on statements from other students without further inquiry?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Can a college expel students for ragging or harassment on a complaint or on statements from other students without further inquiry?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Can a college expel students for ragging or harassment on a complaint or on statements from other students without further inquiry?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Expulsion has serious consequences. Fairness ordinarily requires notice of the substance of the allegation and a meaningful chance to respond before an impartial authority. Hira Nath Mishra v Principal, Rajendra Medical College upheld a sensitive disciplinary inquiry in which the students had an opportunity to explain. The witnesses did not have to face the accused students for cross-examination."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The principal may protect complainants, take statements separately and impose lawful interim protective measures. The decision-maker must still establish what each accused student did, communicate enough of the case to allow a response and assess that response before deciding the final sanction. An immediate final order on an untested complaint lacks those safeguards."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The students can seek to have the expulsions set aside and the matter heard fairly. Protecting the witnesses and conducting a fair inquiry are compatible."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 26,
+          "number": 18,
+          "part": "C",
+          "marks": "10",
+          "year": 2024,
+          "batch": "2013–14"
+        },
+        {
+          "page": 27,
+          "number": 13,
+          "part": "C",
+          "marks": "10",
+          "year": 2023,
+          "batch": "2022–23"
+        }
+      ],
+      "priority": "must",
+      "source": "Previous-year paper",
+      "wordCount": 187,
+      "kind": "IRAC model answer"
+    },
+    "pyq-selection": {
+      "id": "pyq-selection",
+      "part": "C",
+      "topic": "bias",
+      "topicIds": [
+        "bias"
+      ],
+      "prompt": "A candidate sits on the committee selecting a professor or deciding promotions and assesses rivals. Does stepping out for their own turn cure the conflict?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A candidate sits on the committee selecting a professor or deciding promotions and assesses rivals. Does stepping out for their own turn cure the conflict?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Does stepping out for their own turn cure the conflict?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "A.K. Kraipak v Union of India applies the rule against bias to selection affecting candidates’ careers. A candidate has a personal interest in the candidates’ relative ranking. A reasonable likelihood of bias can invalidate the process even without proof that the candidate actually altered a score."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Membership by virtue of an office does not settle the issue. Examine whether the candidate assessed competitors, influenced discussions or helped settle the final list. Leaving only while one’s own name is considered still permits influence over the comparative assessment. A complete withdrawal from the competition’s decision-making would present different facts."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The unsuccessful candidate has grounds to challenge the tainted selection under Article 226 and seek a fresh assessment by an impartial committee. Success on review does not itself entitle the challenger to appointment."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 27,
+          "number": 14,
+          "part": "C",
+          "marks": "10",
+          "year": 2023,
+          "batch": "2022–23"
+        },
+        {
+          "page": 30,
+          "number": 14,
+          "part": "C",
+          "marks": "10",
+          "year": 2021,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "must",
+      "source": "Previous-year paper",
+      "wordCount": 174,
+      "kind": "IRAC model answer"
+    },
+    "pyq-conductor": {
+      "id": "pyq-conductor",
+      "part": "C",
+      "topic": "proportion",
+      "topicIds": [
+        "proportion"
+      ],
+      "prompt": "A bus conductor collects ₹100 and issues no tickets. Is dismissal disproportionate to the amount involved?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A bus conductor collects ₹100 and issues no tickets. Is dismissal disproportionate to the amount involved?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Is dismissal disproportionate to the amount involved?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "A conductor is entrusted with collecting and accounting for fares. In Karnataka State Road Transport Corporation v B.S. Hullikatti the Supreme Court stressed the trust inherent in handling fares. Proportionality depends on the nature of the proven misconduct and the requirements of the job as well as on the amount."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Check whether a fair inquiry proved collection of the money and deliberate failure to account for it. If so, the breach threatens the revenue system each time the conductor handles cash. A genuine machine failure, accounting mistake or unreliable finding would require a different assessment. A reviewing court ordinarily interferes with a disciplinary penalty only on recognised review grounds."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The amount of ₹100 alone does not make dismissal excessive. Dismissal can stand for a proved dishonest collection after a fair inquiry, subject to the powers of the forum hearing the challenge."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 27,
+          "number": 15,
+          "part": "C",
+          "marks": "10",
+          "year": 2023,
+          "batch": "2022–23"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 173,
+      "kind": "IRAC model answer"
+    },
+    "pyq-parliament": {
+      "id": "pyq-parliament",
+      "part": "C",
+      "topic": "rti",
+      "topicIds": [
+        "rti"
+      ],
+      "prompt": "Must a citizen receive information about parliamentary proceedings under the RTI Act?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Must a citizen receive information about parliamentary proceedings under the RTI Act?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Must a citizen receive information about parliamentary proceedings under the RTI Act?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "A citizen can seek existing records held by the appropriate public authority under sections 2 and 3 of the Right to Information Act, 2005. Section 8(1)(c) protects information whose disclosure would breach parliamentary privilege. Article 105 supplies the constitutional context. The authority must identify how the privilege applies to the particular record."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Published debates and questions and answers already laid before a House can ordinarily be provided or located in the official record. Confidential committee evidence or unpublished material still protected by the House may present a genuine privilege issue. Consider severance of exempt material under section 10."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Ask what proceeding and what document the citizen seeks. Give access to the disclosable portion. A refusal must state its legal basis and the available appeal. Merely labelling a document parliamentary is insufficient."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 27,
+          "number": 16,
+          "part": "C",
+          "marks": "10",
+          "year": 2023,
+          "batch": "2022–23"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 164,
+      "kind": "IRAC model answer"
+    },
+    "pyq-detention": {
+      "id": "pyq-detention",
+      "part": "C",
+      "topic": "habeas",
+      "topicIds": [
+        "habeas"
+      ],
+      "prompt": "A person detained under the National Security Act receives no grounds and says no order signed by the District Collector was supplied. Can the detention stand?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A person detained under the National Security Act receives no grounds and says no order signed by the District Collector was supplied. Can the detention stand?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Can the detention stand?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Article 22(5) requires prompt communication of grounds and the earliest opportunity to make a representation. Section 8 of the National Security Act, 1980 normally requires communication within five days of detention. An exceptional delay requires recorded reasons. Article 22(6) and section 8(2) permit withholding particular facts whose disclosure would be against the public interest."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Demand the detention order, the material grounds in an intelligible form and an opportunity to represent. Under section 3 the appropriate government, or a duly empowered District Magistrate or Commissioner of Police within the statutory conditions, may order detention. An ordinary police arrest cannot become preventive detention by assertion. The absence of a District Collector’s signature alone settles nothing. Check the actual maker’s authority and compliance with the approval requirements."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "If no effective grounds were communicated within the lawful period, the detainee was deprived of the opportunity to contest confinement. The detainee or a relative may seek habeas corpus under Article 226 and release unless there is another lawful basis for custody."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 28,
+          "number": 15,
+          "part": "C",
+          "marks": "10",
+          "year": 2023,
+          "batch": "2013–14"
+        },
+        {
+          "page": 30,
+          "number": 16,
+          "part": "C",
+          "marks": "10",
+          "year": 2021,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "must",
+      "source": "Previous-year paper",
+      "wordCount": 205,
+      "kind": "IRAC model answer"
+    },
+    "pyq-attendance-results": {
+      "id": "pyq-attendance-results",
+      "part": "C",
+      "topic": "hearing",
+      "topicIds": [
+        "hearing"
+      ],
+      "prompt": "A university allows a law student to sit the examination, then withholds the result for lack of attendance. Can the student demand publication?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A university allows a law student to sit the examination, then withholds the result for lack of attendance. Can the student demand publication?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Can the student demand publication?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "In Shri Krishan v Kurukshetra University the governing ordinance provided for scrutiny and withdrawal before the examination. The university had the information to verify attendance and permitted the student to sit. The Supreme Court held that the power could not then be exercised belatedly on those facts. Maharshi Dayanand University v Surjeet Kaur illustrates the limit that a court cannot use estoppel to override a statutory prohibition."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Obtain the ordinance and attendance record. Check for fraud or active concealment, a provisional admission subject to verification, and any express power to cancel candidature after the examination. Being permitted to write without concealing anything strongly supports the student where the rule specifically fixes an earlier deadline."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "If the power expired when the university admitted the student to the examination, seek release of the result under Article 226. An express continuing statutory bar or proved deception could lead to a different outcome."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 28,
+          "number": 16,
+          "part": "C",
+          "marks": "10",
+          "year": 2023,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 186,
+      "kind": "IRAC model answer"
+    },
+    "pyq-private-rti": {
+      "id": "pyq-private-rti",
+      "part": "C",
+      "topic": "rti",
+      "topicIds": [
+        "rti"
+      ],
+      "prompt": "Must a government office disclose two employees’ personal information to an RTI applicant?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Must a government office disclose two employees’ personal information to an RTI applicant?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Must a government office disclose two employees’ personal information to an RTI applicant?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "For the 2023 paper, section 8(1)(j) of the RTI Act protected personal material unrelated to public activity or interest, or whose release would cause an unwarranted invasion of privacy, subject to larger public interest. Girish Ramchandra Deshpande v Central Information Commissioner applied this protection to personal service and financial records. From 13 November 2025, section 44(3) of the Digital Personal Data Protection Act substituted a clause covering information relating to personal information. The general public-interest override in RTI section 8(2) remains relevant."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Identify the records. The official’s designation and remuneration in public disclosures differ from private medical or family information. Under the version applicable to the request, examine the public interest in disclosure, harm to privacy, any mandatory publication requirement and whether exempt details can be severed under section 10. Follow section 11 where its third-party consultation conditions apply."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Employment by the government gives no automatic access to private files. Release disclosable portions and give a reasoned decision, with appeal particulars, for information withheld."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 28,
+          "number": 17,
+          "part": "C",
+          "marks": "10",
+          "year": 2023,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 199,
+      "kind": "IRAC model answer"
+    },
+    "pyq-sugar-policy": {
+      "id": "pyq-sugar-policy",
+      "part": "C",
+      "topic": "discretion",
+      "topicIds": [
+        "discretion"
+      ],
+      "prompt": "May Andhra Pradesh guide a discretionary sugar-factory tax exemption by giving cooperative factories preference for one year?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "May Andhra Pradesh guide a discretionary sugar-factory tax exemption by giving cooperative factories preference for one year?"
+        },
+        {
+          "heading": "Issue",
+          "text": "May Andhra Pradesh guide a discretionary sugar-factory tax exemption by giving cooperative factories preference for one year?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "In Shri Rama Sugar Industries Ltd v State of Andhra Pradesh, the majority accepted a policy favouring cooperative factories under the exemption power. An authority can guide discretionary decisions by a policy relevant to the statute. It must remain willing to consider a properly supported exceptional case, and cannot turn a statutory discretion into a rigid prohibition."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The Act permits an exemption of up to three years. That ceiling creates no entitlement to three years. Examine why the State chose cooperative factories, how the preference advances the enabling Act and whether it actually considered the other factories’ representations. A standard policy can yield consistency without requiring a fresh policy debate on every application."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The policy and the shorter period can stand on the stated facts. Refusal even to consider relevant exceptional circumstances, an irrelevant classification or a departure from the Act can justify reconsideration."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 29,
+          "number": 14,
+          "part": "C",
+          "marks": "10",
+          "year": 2022,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 187,
+      "kind": "IRAC model answer"
+    },
+    "pyq-milk-contract": {
+      "id": "pyq-milk-contract",
+      "part": "C",
+      "topic": "contract",
+      "topicIds": [
+        "contract"
+      ],
+      "prompt": "The government ends a one-year hospital milk contract after three months. Can the supplier recover its investment or damages?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "The government ends a one-year hospital milk contract after three months. Can the supplier recover its investment or damages?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Can the supplier recover its investment or damages?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Article 299(1) requires a government contract to be expressed in the name of the President or Governor and executed on their behalf by an authorised person. Mulamchand v State of Madhya Pradesh holds that estoppel or ratification cannot cure non-compliance. When the contract is valid, its termination terms and section 73 of the Contract Act govern recovery for breach."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Check the contract’s form and any termination clause. Absent a contractual right to terminate, prove the foreseeable loss caused by early cancellation and reasonable mitigation, including reuse or resale of the machinery. If Article 299 was not complied with, section 70 may allow reasonable compensation for milk lawfully supplied without gratuitous intent and actually accepted, as illustrated by State of West Bengal v B.K. Mondal and Sons."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "A valid contract can support damages for wrongful termination. In the alternative, a claim for benefits enjoyed may recover the value of accepted supplies still unpaid. Buying equipment alone does not entitle the supplier to recover its full price from the State."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 29,
+          "number": 15,
+          "part": "C",
+          "marks": "10",
+          "year": 2022,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 204,
+      "kind": "IRAC model answer"
+    },
+    "pyq-cleaner": {
+      "id": "pyq-cleaner",
+      "part": "C",
+      "topic": "tort",
+      "topicIds": [
+        "tort"
+      ],
+      "prompt": "A cleaner drives a government vehicle while its assigned driver buys office stationery and injures a pedestrian. Is the State liable?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A cleaner drives a government vehicle while its assigned driver buys office stationery and injures a pedestrian. Is the State liable?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Is the State liable?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Article 300 permits the State to be sued. State of Rajasthan v Vidhyawati shows that ordinary operational driving can attract vicarious liability. In State of Maharashtra v Kanchanmala Vijaysing Shirke an authorised driver let another employee drive during official business. An unauthorised manner of performing the assigned task did not defeat liability."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Buying stationery is ordinary office business. Find out why the cleaner moved the vehicle, whether the driver authorised or enabled it, whether the journey still served the office and whether negligent driving or custody caused the injury. If the cleaner took it independently for a wholly personal purpose, the link to employment would require separate proof."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The State cannot escape an otherwise established compensation claim merely by invoking sovereign immunity. If the negligence occurred in the course of the official errand, the pedestrian can recover on proof of injury and loss."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 29,
+          "number": 16,
+          "part": "C",
+          "marks": "10",
+          "year": 2022,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 177,
+      "kind": "IRAC model answer"
+    },
+    "pyq-tribunal-ouster": {
+      "id": "pyq-tribunal-ouster",
+      "part": "C",
+      "topic": "tribunal",
+      "topicIds": [
+        "tribunal"
+      ],
+      "prompt": "Can Parliament exclude High Court review of decisions by administrative tribunals?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Can Parliament exclude High Court review of decisions by administrative tribunals?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Can Parliament exclude High Court review of decisions by administrative tribunals?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "L. Chandra Kumar v Union of India held that judicial review under Articles 226 and 227 and under Article 32 forms part of the Constitution’s basic structure. The exclusion clauses in Articles 323A(2)(d) and 323B(3)(d), and section 28 of the Administrative Tribunals Act, 1985, were invalid to the extent that they removed that constitutional jurisdiction."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Specialised tribunals can still hear service disputes at first instance and examine the validity of subordinate rules and statutory provisions in their field. The judgment distinguished a challenge to the law creating the tribunal itself. Decisions of tribunals under these provisions can be tested before a division bench of the territorially competent High Court."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Strike down the ouster to the extent of the conflict. The tribunal continues to operate, subject to constitutional supervision. A party dissatisfied with its service decision ordinarily seeks High Court scrutiny after the tribunal has ruled."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 29,
+          "number": 17,
+          "part": "C",
+          "marks": "10",
+          "year": 2022,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 176,
+      "kind": "IRAC model answer"
+    },
+    "pyq-final-clause": {
+      "id": "pyq-final-clause",
+      "part": "C",
+      "topic": "review",
+      "topicIds": [
+        "review"
+      ],
+      "prompt": "A tenancy Act declares the Mandal Revenue Officer’s decision final and unchallengeable in any court. What remedy remains?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A tenancy Act declares the Mandal Revenue Officer’s decision final and unchallengeable in any court. What remedy remains?"
+        },
+        {
+          "heading": "Issue",
+          "text": "What remedy remains?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "An ordinary statute can regulate appeals and can, within limits, exclude ordinary civil suits. It cannot remove the High Court’s constitutional review under Article 226 or its supervisory jurisdiction under Article 227 over courts and tribunals. Judicial review addresses jurisdiction, legality and procedural fairness."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Read the tenancy Act for an appeal or revision and for the exact scope of finality. An effective statutory remedy should ordinarily be used. The High Court may nevertheless intervene, for example, if the officer lacked jurisdiction, denied a hearing or acted under an unconstitutional provision. Mere disagreement with the officer’s assessment of facts is usually insufficient."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Seek the prescribed remedy or, on an appropriate review ground, petition the High Court for relief such as quashing and remand. The finality clause alone cannot prevent constitutional review."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 30,
+          "number": 15,
+          "part": "C",
+          "marks": "10",
+          "year": 2021,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 160,
+      "kind": "IRAC model answer"
     }
   },
   "relatedProblems": {
@@ -6456,48 +7525,91 @@
       "direct": [],
       "related": [
         "professor",
-        "punish"
+        "punish",
+        "pyq-attendance-ban",
+        "pyq-tax-evidence",
+        "pyq-passport",
+        "pyq-constable",
+        "pyq-expulsion",
+        "pyq-selection",
+        "pyq-attendance-results",
+        "pyq-tribunal-ouster"
       ]
     },
     "bias": {
       "direct": [
-        "professor"
+        "professor",
+        "pyq-selection"
       ],
       "related": [
-        "punish"
+        "punish",
+        "pyq-attendance-ban",
+        "pyq-tax-evidence",
+        "pyq-passport",
+        "pyq-constable",
+        "pyq-expulsion",
+        "pyq-attendance-results",
+        "pyq-tribunal-ouster"
       ]
     },
     "hearing": {
-      "direct": [],
+      "direct": [
+        "pyq-attendance-ban",
+        "pyq-passport",
+        "pyq-expulsion",
+        "pyq-attendance-results"
+      ],
       "related": [
         "professor",
-        "punish"
+        "punish",
+        "pyq-tax-evidence",
+        "pyq-constable",
+        "pyq-selection",
+        "pyq-tribunal-ouster"
       ]
     },
     "exceptions": {
       "direct": [],
       "related": [
         "professor",
-        "punish"
+        "punish",
+        "pyq-attendance-ban",
+        "pyq-tax-evidence",
+        "pyq-passport",
+        "pyq-constable",
+        "pyq-expulsion",
+        "pyq-selection",
+        "pyq-attendance-results",
+        "pyq-tribunal-ouster"
       ]
     },
     "reasons": {
       "direct": [],
       "related": [
         "professor",
-        "punish"
+        "punish",
+        "pyq-attendance-ban",
+        "pyq-tax-evidence",
+        "pyq-passport",
+        "pyq-constable",
+        "pyq-expulsion",
+        "pyq-selection",
+        "pyq-attendance-results",
+        "pyq-tribunal-ouster"
       ]
     },
     "delegation": {
       "direct": [],
       "related": [
         "tax",
-        "unguided"
+        "unguided",
+        "pyq-repeal"
       ]
     },
     "excessive": {
       "direct": [
-        "unguided"
+        "unguided",
+        "pyq-repeal"
       ],
       "related": [
         "tax"
@@ -6508,25 +7620,30 @@
         "tax"
       ],
       "related": [
-        "unguided"
+        "unguided",
+        "pyq-repeal"
       ]
     },
     "control": {
       "direct": [],
       "related": [
         "tax",
-        "unguided"
+        "unguided",
+        "pyq-repeal"
       ]
     },
     "subdelegation": {
       "direct": [],
       "related": [
         "tax",
-        "unguided"
+        "unguided",
+        "pyq-repeal"
       ]
     },
     "review": {
-      "direct": [],
+      "direct": [
+        "pyq-final-clause"
+      ],
       "related": [
         "tribunal-hearing",
         "duty",
@@ -6534,33 +7651,57 @@
         "office",
         "ongoing",
         "illegal-detention",
-        "public-interest"
+        "public-interest",
+        "pyq-dairy",
+        "pyq-tax-evidence",
+        "pyq-conductor",
+        "pyq-detention",
+        "pyq-sugar-policy",
+        "pyq-tribunal-ouster"
       ]
     },
     "discretion": {
-      "direct": [],
+      "direct": [
+        "pyq-sugar-policy"
+      ],
       "related": [
         "promise",
         "policy",
-        "penalty"
+        "penalty",
+        "pyq-dairy",
+        "pyq-conductor",
+        "pyq-final-clause"
       ]
     },
     "malafide": {
       "direct": [],
       "related": [
-        "penalty"
+        "penalty",
+        "pyq-dairy",
+        "pyq-conductor",
+        "pyq-sugar-policy",
+        "pyq-final-clause"
       ]
     },
     "proportion": {
       "direct": [
-        "penalty"
+        "penalty",
+        "pyq-conductor"
       ],
-      "related": []
+      "related": [
+        "pyq-dairy",
+        "pyq-sugar-policy",
+        "pyq-final-clause"
+      ]
     },
     "wednesbury-topic": {
       "direct": [],
       "related": [
-        "penalty"
+        "penalty",
+        "pyq-dairy",
+        "pyq-conductor",
+        "pyq-sugar-policy",
+        "pyq-final-clause"
       ]
     },
     "certiorari": {
@@ -6570,7 +7711,10 @@
       "related": [
         "duty",
         "office",
-        "ongoing"
+        "ongoing",
+        "pyq-tax-evidence",
+        "pyq-tribunal-ouster",
+        "pyq-final-clause"
       ]
     },
     "prohibition": {
@@ -6580,7 +7724,10 @@
       "related": [
         "tribunal-hearing",
         "duty",
-        "office"
+        "office",
+        "pyq-tax-evidence",
+        "pyq-tribunal-ouster",
+        "pyq-final-clause"
       ]
     },
     "mandamus": {
@@ -6590,15 +7737,20 @@
       "related": [
         "tribunal-hearing",
         "office",
-        "ongoing"
+        "ongoing",
+        "pyq-tax-evidence",
+        "pyq-tribunal-ouster",
+        "pyq-final-clause"
       ]
     },
     "habeas": {
       "direct": [
-        "illegal-detention"
+        "illegal-detention",
+        "pyq-detention"
       ],
       "related": [
-        "public-interest"
+        "public-interest",
+        "pyq-final-clause"
       ]
     },
     "quo": {
@@ -6608,25 +7760,38 @@
       "related": [
         "tribunal-hearing",
         "duty",
-        "ongoing"
+        "ongoing",
+        "pyq-tax-evidence",
+        "pyq-tribunal-ouster",
+        "pyq-final-clause"
       ]
     },
     "tort": {
       "direct": [
-        "damage"
+        "damage",
+        "pyq-cleaner"
       ],
-      "related": []
+      "related": [
+        "pyq-milk-contract"
+      ]
     },
     "contract": {
-      "direct": [],
+      "direct": [
+        "pyq-milk-contract"
+      ],
       "related": [
-        "damage"
+        "damage",
+        "pyq-cleaner"
       ]
     },
     "rulelaw": {
       "direct": [],
       "related": [
-        "penalty"
+        "penalty",
+        "pyq-dairy",
+        "pyq-conductor",
+        "pyq-sugar-policy",
+        "pyq-final-clause"
       ]
     },
     "separation": {
@@ -6646,7 +7811,8 @@
         "policy"
       ],
       "related": [
-        "promise"
+        "promise",
+        "pyq-sugar-policy"
       ]
     },
     "estoppel": {
@@ -6654,13 +7820,16 @@
         "promise"
       ],
       "related": [
-        "policy"
+        "policy",
+        "pyq-sugar-policy"
       ]
     },
     "accountability": {
       "direct": [],
       "related": [
-        "damage"
+        "damage",
+        "pyq-milk-contract",
+        "pyq-cleaner"
       ]
     },
     "resjudicata": {
@@ -6674,7 +7843,9 @@
         "public-interest"
       ],
       "related": [
-        "illegal-detention"
+        "illegal-detention",
+        "pyq-detention",
+        "pyq-final-clause"
       ]
     },
     "alternative": {
@@ -6683,38 +7854,69 @@
         "tribunal-hearing",
         "duty",
         "office",
-        "ongoing"
+        "ongoing",
+        "pyq-tax-evidence",
+        "pyq-tribunal-ouster",
+        "pyq-final-clause"
       ]
     },
     "tribunal": {
-      "direct": [],
+      "direct": [
+        "pyq-tax-evidence",
+        "pyq-tribunal-ouster"
+      ],
       "related": [
         "professor",
         "tribunal-hearing",
         "punish",
         "duty",
         "office",
-        "ongoing"
+        "ongoing",
+        "pyq-attendance-ban",
+        "pyq-passport",
+        "pyq-constable",
+        "pyq-expulsion",
+        "pyq-selection",
+        "pyq-attendance-results",
+        "pyq-final-clause"
       ]
     },
     "quasijudicial": {
       "direct": [],
       "related": [
         "professor",
-        "punish"
+        "punish",
+        "pyq-attendance-ban",
+        "pyq-tax-evidence",
+        "pyq-passport",
+        "pyq-constable",
+        "pyq-expulsion",
+        "pyq-selection",
+        "pyq-attendance-results",
+        "pyq-tribunal-ouster"
       ]
     },
     "civil": {
       "direct": [
-        "punish"
+        "punish",
+        "pyq-constable"
       ],
       "related": [
-        "professor"
+        "professor",
+        "pyq-attendance-ban",
+        "pyq-tax-evidence",
+        "pyq-passport",
+        "pyq-expulsion",
+        "pyq-selection",
+        "pyq-attendance-results",
+        "pyq-tribunal-ouster"
       ]
     },
     "rti": {
       "direct": [
-        "rti-scripts"
+        "rti-scripts",
+        "pyq-parliament",
+        "pyq-private-rti"
       ],
       "related": []
     },
@@ -6727,7 +7929,9 @@
     "corporations": {
       "direct": [],
       "related": [
-        "damage"
+        "damage",
+        "pyq-milk-contract",
+        "pyq-cleaner"
       ]
     },
     "monopoly": {
@@ -6756,13 +7960,15 @@
       "direct": [],
       "related": [
         "tax",
-        "unguided"
+        "unguided",
+        "pyq-repeal"
       ]
     },
     "bureaucracy": {
       "direct": [],
       "related": [
-        "punish"
+        "punish",
+        "pyq-constable"
       ]
     },
     "vigilance": {
@@ -6770,9 +7976,14 @@
       "related": []
     },
     "publicpolicy": {
-      "direct": [],
+      "direct": [
+        "pyq-dairy"
+      ],
       "related": [
-        "penalty"
+        "penalty",
+        "pyq-conductor",
+        "pyq-sugar-policy",
+        "pyq-final-clause"
       ]
     },
     "waiver": {
@@ -6797,19 +8008,24 @@
         "tax",
         "unguided",
         "promise",
-        "policy"
+        "policy",
+        "pyq-repeal",
+        "pyq-sugar-policy"
       ]
     },
     "pleasure": {
       "direct": [],
       "related": [
-        "punish"
+        "punish",
+        "pyq-constable"
       ]
     },
     "maladministration": {
       "direct": [],
       "related": [
-        "damage"
+        "damage",
+        "pyq-milk-contract",
+        "pyq-cleaner"
       ]
     },
     "comparative": {
@@ -6825,7 +8041,13 @@
         "office",
         "ongoing",
         "illegal-detention",
-        "public-interest"
+        "public-interest",
+        "pyq-tax-evidence",
+        "pyq-detention",
+        "pyq-milk-contract",
+        "pyq-cleaner",
+        "pyq-tribunal-ouster",
+        "pyq-final-clause"
       ]
     }
   }

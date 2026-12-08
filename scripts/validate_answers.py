@@ -1,5 +1,6 @@
 """Verify every answer record, ID reference, source question and word budget."""
 import json,pathlib,re
+from model_papers import entries_for
 r=pathlib.Path(__file__).resolve().parents[1]
 catalog=json.loads((r/'data/catalog.json').read_text())
 totals={'topics':0,'A':0,'B':0,'source':0,'C':0,'direct_or_related':0}
@@ -9,7 +10,10 @@ for m in catalog['subjects']:
  assert len(b['questions'])==len({q['id'] for q in b['questions']})
  for tid,ans in b['topicAnswers'].items():
   assert set(ans)=={'A','B'} and all(a['topicIds']==[tid] and a['part']==k for k,a in ans.items()),tid
- for q in b['questions']:assert q['topic'] in ids['topics'] and q['topic'] in q['topicIds'] and q['source'] in ('Assignment I','Assignment II','Mid-sem I','Mid-sem II'),q
+ expected={a['id']:a for a in entries_for(m['id'])}
+ additions=[a for a in b['questions']+list(b['problemAnswers'].values()) if 'paperRefs' in a]
+ assert expected=={a['id']:a for a in additions} and len(additions)==len(expected),m['id']
+ for q in b['questions']:assert q['topic'] in ids['topics'] and q['topic'] in q['topicIds'] and (q['source'] in ('Assignment I','Assignment II','Mid-sem I','Mid-sem II') or q['id'] in expected),q
  for pid,a in b['problemAnswers'].items():
   p=next(p for p in d['problems'] if p['id']==pid); assert a['topicIds']==[p['topic']] and a['part']=='C';assert {'Facts','Issue','Applicable law','Application to the facts','Conclusion'}<={x['heading'] for x in a['blocks']},pid
  for a in [a for x in b['topicAnswers'].values() for a in x.values()]+b['questions']+list(b['problemAnswers'].values()):

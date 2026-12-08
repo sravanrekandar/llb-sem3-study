@@ -2308,6 +2308,226 @@
       "case": "jolly",
       "analysis": "International law may guide a compatible reading where the statutory language permits it. An unincorporated convention does not automatically displace an express conflicting domestic law. The court should apply valid domestic law unless a legally recognised constitutional or implementing basis changes the result.",
       "source": "Supplementary practice problem"
+    },
+    {
+      "id": "pyq-passport",
+      "title": "Officials impound a woman’s passport without giving reasons. How should the power be construed?",
+      "facts": "Officials impound a woman’s passport without giving reasons. How should the power be construed?",
+      "topic": "constitutional",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Ask which section 10(3) ground applies. An arrest alone does not answer that question. Urgency may justify acting first, but the authority should afford a meaningful opportunity afterwards and justify any withholding of reasons. The holder may challenge an unsupported or procedurally unfair order. The court can require disclosure where lawful and a fresh, fair decision."
+    },
+    {
+      "id": "pyq-acquisition",
+      "title": "A special statute takes A’s roadside land without payment. What can A challenge?",
+      "facts": "A special statute takes A’s roadside land without payment. What can A challenge?",
+      "topic": "constitutional",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Obtain the special Act, identify its public purpose, valuation or alternative recompense, and examine whether the prescribed process was followed. An acquisition for a highway can have a public purpose while still applying an arbitrary or illusory compensation scheme. A can seek High Court review of the statute or acquisition. The remedy turns on the law and safeguards actually provided. An absolute right to a particular market valuation does not follow solely from Article 300A."
+    },
+    {
+      "id": "pyq-juvenile",
+      "title": "A boy aged 16 years and seven months is accused of rape. Does the girl’s subsequent death automatically require an adult trial?",
+      "facts": "A boy aged 16 years and seven months is accused of rape. Does the girl’s subsequent death automatically require an adult trial?",
+      "topic": "penal",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Establish age and the precise charge and statutory minimum punishment. The complainant’s death does not decide the boy’s capacity. The Board’s assessment is not a finding of guilt. After transfer, the Children’s Court must independently decide whether trial as an adult is necessary. Adult trial is possible only through the statutory assessment and reasoned decisions. Neither age over sixteen nor seriousness alone mandates it."
+    },
+    {
+      "id": "pyq-marital",
+      "title": "A husband has intercourse with his wife without consent. Which facts and statutory exceptions determine liability?",
+      "facts": "A husband has intercourse with his wife without consent. Which facts and statutory exceptions determine liability?",
+      "topic": "mensrea",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Establish age, subsistence of a legally recognised marriage, separation and the conduct alleged. Under the stated marital exception for an adult wife living with her husband, that act falls outside the rape definition. Marriage does not supply factual consent. Applicable domestic violence remedies and other offences depend on their own elements. Begin with the definition, exceptions and facts. A general presumption of mens rea cannot add or remove a statutory exception."
+    },
+    {
+      "id": "pyq-public-tank",
+      "title": "A Dalit is denied water from a public tank on caste grounds. What legal remedy is available?",
+      "facts": "A Dalit is denied water from a public tank on caste grounds. What legal remedy is available?",
+      "topic": "constitutional",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Establish the public character of the tank, the discriminatory ground and who prevented access. Record witnesses and seek police action and restoration of access. Writ relief may address public authorities’ failure to protect the right. A can seek immediate equal access and criminal enforcement under the applicable provision. Custom cannot justify this exclusion."
+    },
+    {
+      "id": "pyq-child-marriage",
+      "title": "Parents arrange a marriage between a 16-year-old boy and a 14-year-old girl in a minister’s presence. Who may be liable?",
+      "facts": "Parents arrange a marriage between a 16-year-old boy and a 14-year-old girl in a minister’s presence. Who may be liable?",
+      "topic": "penal",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "The boy is sixteen, so the adult-groom offence does not fit. Examine each parent’s conduct, the person who solemnised the ceremony and the statutory defences. The minister’s presence confers no exemption and does not by itself prove participation. Responsible adults may be prosecuted. Under the central Act the marriage is ordinarily voidable at the child party’s option, with specified circumstances of voidness. Criminal liability and marital status are distinct issues."
+    },
+    {
+      "id": "pyq-stepson",
+      "title": "A Hindu woman dies intestate. Can her stepson inherit as her son?",
+      "facts": "A Hindu woman dies intestate. Can her stepson inherit as her son?",
+      "topic": "literal",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Ask whether there was a valid adoption by the woman, who survives her, and whether the source-of-property exceptions in section 15(2) apply. A stepson cannot enter the first category merely because his father married the deceased. Absent adoption, the claim as her own son fails. He can inherit through the husband’s line only if that category is reached under the applicable rule."
+    },
+    {
+      "id": "pyq-butter",
+      "title": "A vendor sells adulterated butter made from curd. Does the historical standard for butter made from milk or cream exclude it?",
+      "facts": "A vendor sells adulterated butter made from curd. Does the historical standard for butter made from milk or cream exclude it?",
+      "topic": "literal",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Curd is produced from milk. Treating the intermediate fermentation step as an exclusion would remove ordinary butter from the standard and defeat its operation. The prosecution must still establish the statutory contravention. The curd-origin defence fails. Apply the historical standard to the proved sample."
+    },
+    {
+      "id": "pyq-landless",
+      "title": "A city gold merchant owns no land and asks for an allotment reserved for landless persons. Must the State allot it?",
+      "facts": "A city gold merchant owns no land and asks for an allotment reserved for landless persons. Must the State allot it?",
+      "topic": "purposive",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Bare absence of title would include wealthy urban traders whom that scheme was not designed to resettle. Check the actual Act and whether the applicant belongs to the intended agricultural class. An express broader definition in a different Act would govern. On the Bhoodan-type facts, the merchant cannot claim an allotment solely because he owns no land."
+    },
+    {
+      "id": "pyq-incense",
+      "title": "Does a sales-tax entry grouping cosmetics, perfumery and toilet goods cover dhoop or agarbatti?",
+      "facts": "Does a sales-tax entry grouping cosmetics, perfumery and toilet goods cover dhoop or agarbatti?",
+      "topic": "noscitur",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Incense scents surroundings when burned. Its fragrance alone does not place it in a class of personal toilet articles. Read the precise entry and relevant assessment period because a freestanding perfume entry may have a different scope. The grouped entry does not support the assessment on these facts. Another applicable tax entry must be established separately."
+    },
+    {
+      "id": "pyq-occupier",
+      "title": "An allottee occupies corporation property under hire purchase. How do an exemption for land and buildings and a charge on occupiers interact?",
+      "facts": "An allottee occupies corporation property under hire purchase. How do an exemption for land and buildings and a charge on occupiers interact?",
+      "topic": "harmonious",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Determine whether the exemption covers this specific corporation property after allotment or only property occupied by the corporation. If the exemption ceases on letting or occupation by another, the statute may charge an occupier despite retention of title. If the clause says previous occupier, identify that person and the assessment period. Lack of ownership alone is no defence to an occupier charge. On the printed wording, an unconditional exemption prevails unless the Act supplies a qualifying provision."
+    },
+    {
+      "id": "pyq-sugarcane",
+      "title": "Is sugarcane exempt under a historical sales-tax entry for green vegetables?",
+      "facts": "Is sugarcane exempt under a historical sales-tax entry for green vegetables?",
+      "topic": "fiscal",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Although sugarcane is a plant, consumers do not ordinarily buy or sell it as a green vegetable. The exemption in the case named a class of goods, not sugarcane expressly. The class exemption did not apply. If the notification expressly names sugarcane, its express wording controls."
+    },
+    {
+      "id": "pyq-judge-policy",
+      "title": "May Supreme Court judges substitute their own preferred policy for the policy enacted by the legislature?",
+      "facts": "May Supreme Court judges substitute their own preferred policy for the policy enacted by the legislature?",
+      "topic": "restraint",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Ask whether the judges can identify wording or a constitutional requirement supporting their reading. A court may test constitutionality and, where legally possible, read a provision narrowly. It cannot add a policy exception just because an alternative seems fairer. A construction resting only on personal policy is unsound. Apply the lawful text or address the constitutional issue expressly."
+    },
+    {
+      "id": "pyq-probation",
+      "title": "A sixteen-year-old was convicted before probation legislation came into force. May an appellate court apply the later protection?",
+      "facts": "A sixteen-year-old was convicted before probation legislation came into force. May an appellate court apply the later protection?",
+      "topic": "retrospective",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Check the offence, sentence range, age, commencement and whether proceedings remain pending. Section 6 restricts imprisonment of eligible offenders under twenty-one for offences not punishable with life imprisonment, and requires reasons and consideration of the probation report. If the applicable rape offence is punishable with life, this particular protection is unavailable. Examine eligibility before applying the favourable rule. The new Act does not automatically cancel a conviction or prohibit every sentence of imprisonment."
+    },
+    {
+      "id": "pyq-carbon",
+      "title": "Does an undefined sales-tax entry for paper include carbon copying paper?",
+      "facts": "Does an undefined sales-tax entry for paper include carbon copying paper?",
+      "topic": "fiscal",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Buyers seek carbon paper for its treated copying surface. It is commercially distinct from ordinary paper used for writing or printing. If the schedule expressly includes copying media, that wording changes the analysis. Under the ordinary paper entry considered in Kores, carbon paper did not qualify. Check whether it falls under another entry."
+    },
+    {
+      "id": "pyq-enhanced-fine",
+      "title": "The maximum fine rises after an offence. May the court use the later maximum?",
+      "facts": "The maximum fine rises after an offence. May the court use the later maximum?",
+      "topic": "retrospective",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Identify the date of the offence and the then applicable maximum. Sentencing later does not bring the higher ceiling into operation for the earlier act. A fine within the old limit remains possible. The judge correctly refuses to exceed the earlier maximum."
+    },
+    {
+      "id": "pyq-balcony",
+      "title": "A person on a balcony solicits passers-by in the street. Does the historical street-soliciting offence reach the conduct?",
+      "facts": "A person on a balcony solicits passers-by in the street. Does the historical street-soliciting offence reach the conduct?",
+      "topic": "mischief",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Although the speaker stood on private premises, the approach reached the passer-by in the public street. That was the very nuisance the statute addressed. The case concerned a public prosecution under an English enactment. The historical offence covered the solicitation. The passer-by may complain or give evidence. The decision itself establishes no personal damages claim."
+    },
+    {
+      "id": "pyq-petrol",
+      "title": "An employee sells petrol without taking ration coupons. Is an absent proprietor automatically guilty under the wartime order?",
+      "facts": "An employee sells petrol without taking ration coupons. Is an absent proprietor automatically guilty under the wartime order?",
+      "topic": "mensrea",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "For the sale without collecting coupons, the Court did not attribute the employee’s conduct to an absent licensee who had no knowledge. Other clauses imposed duties directly on the supplier. Read the charged clause rather than generalising across the order. On the no-coupon charge, employment and ownership alone cannot sustain the proprietor’s conviction."
+    },
+    {
+      "id": "pyq-cooperative",
+      "title": "A dismissed cooperative employee claims reinstatement and back wages. Does the Gujarat Registrar displace the Labour Court?",
+      "facts": "A dismissed cooperative employee claims reinstatement and back wages. Does the Gujarat Registrar displace the Labour Court?",
+      "topic": "jurisdiction",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Identify the parties, the nature of the dismissal claim, the remedy and the forum empowered to award it. The fact that the employer is a registered society cannot alone transfer every employment dispute to the Registrar. Where the applicable industrial statute covers the claimant and remedy as in Mankad, the Labour Court can hear the claim."
+    },
+    {
+      "id": "pyq-orissa",
+      "title": "Does the finality of a section 44 land-ceiling appeal prevent revision under the historical Orissa Land Reforms Act?",
+      "facts": "Does the finality of a section 44 land-ceiling appeal prevent revision under the historical Orissa Land Reforms Act?",
+      "topic": "harmonious",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "An appellate confirmation of surplus land is within the broad revision language. Calling it final does not erase section 59. The reported case concerned the Additional District Magistrate exercising revenue powers, although the paper calls the officer an ADJ. Revision lies before the competent statutory revenue authority. A judicial officer cannot assume that power merely from a similar designation."
+    },
+    {
+      "id": "pyq-doctor",
+      "title": "Can workmen raise an industrial dispute about dismissal of an assistant medical officer who was not a workman?",
+      "facts": "Can workmen raise an industrial dispute about dismissal of an assistant medical officer who was not a workman?",
+      "topic": "purposive",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Mere sympathy for the medical officer is insufficient. Look for a community of interest connecting his termination to the workmen’s own employment conditions. The necessary connection was absent in Dimakuchi. On the reported facts the reference failed. A dispute about a non-workman is not excluded solely by that label in every case."
+    },
+    {
+      "id": "pyq-traffic",
+      "title": "Parliament increases traffic penalties. State X applies a lower penalty under its own motor vehicles law. Which applies?",
+      "facts": "Parliament increases traffic penalties. State X applies a lower penalty under its own motor vehicles law. Which applies?",
+      "topic": "repugnancy",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Compare the offence, date, penalty and assent history. A State cannot replace Parliament’s applicable minimum merely by announcing a lower fine. Section 200 of the Motor Vehicles Act separately allows States to specify compounding amounts for listed offences. A valid compounding notification operates within that parliamentary authority. For an irreconcilable conflict the parliamentary penalty ordinarily prevails to the extent of inconsistency. A qualifying assented State law or authorised compounding scheme may change the answer."
     }
   ],
   "note": "AU syllabus pp. 59–60; assignments p. 5; mid-sems pp. 9–10. Interpretive rules are predominantly judge-made; statutory entries supply context, not a fictitious universal interpretation code. Historical English cases are identified; case summaries are supplementary revision notes."

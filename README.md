@@ -2,6 +2,10 @@
 
 A mobile-first, dark-mode static study app for Andhra University, 3-year LL.B., Semester III. It uses standard HTML, CSS, JavaScript and JSON, with no package manager, framework, backend, account, external font or CDN. The site is designed for GitHub Pages, including project sites served from a repository subpath.
 
+**Study:** [Listen to the full model answers](#listen-to-the-full-model-answers) · [Listen offline](#listen-offline-on-your-phone) · [Browse the answer bank](#version-3-exam-answer-bank) · [Previous-year priority list and paper index](PREVIOUS_YEAR_QUESTIONS.md)
+
+**Run and maintain:** [Local preview](#local-preview) · [Android build](#build-the-offline-android-app) · [Google Vids pacing](#control-generation-pace) · [Contributor instructions](AGENTS.md)
+
 ## Build the offline Android app
 
 From the project folder, run:
@@ -20,13 +24,13 @@ Keep a private backup of `~/.local/share/sem3-android/signing/sem3-study.p12`. P
 
 ## Listen to the full model answers
 
-Open **Question audio**, choose a paper, then choose internal questions, short answers, essays or problems. The five papers have 594 question entries. Recordings appear as their audio manifests are generated. Each recorded answer has a transcript and downloadable MP3s. Longer answers play in numbered parts and continue automatically. The speed control starts at 1× and remembers the listener’s choice.
+From Home, choose **Listen to full answers**, or open **Question audio** in the menu. Choose a paper, then select previous-year additions, internal questions, short answers, essays or problems. All 725 question entries across the five papers have a recording of the full current written answer and a transcript. Fourteen longer answers run across two parts, giving 739 playable parts. The next part starts automatically. Playback starts at 1× and remembers your choice from 0.75× to 2×.
 
-The student asks the exam question and prompts for provisions, cases or application. The tutor works through the printed model answer in order. For a problem, the recording includes the full fact pattern and the application to those facts. Administrative Law also offers a separate short discussion for each of its 156 questions.
+The student asks the exam question and prompts for provisions, cases or application. The tutor works through the printed model answer in order. For a problem, the recording includes the full fact pattern and the application to those facts. Administrative Law also offers a separate short discussion for each of its original 156 questions.
 
 The Principles of Natural Justice topic essay also has a 524-word expanded model answer recorded in two parts by Fola and Holt in Google Vids. Together they run 3 minutes 54 seconds at 1×. Open the expanded player for its written answer, sources, transcript and voiceover scripts. The compact answer is on the same page for comparison.
 
-Property Law uses Google Vids voices throughout. The other papers include local Kokoro voices (Heart for the student and George for the tutor) for scenes that Vids could not generate. The paper manifests record these scene numbers in `localTurns` for each affected part. Both sets of voices speak at their original pace.
+The 131 previous-year recordings run for 2 hours 10 minutes in total. Heart and George voice 472 student and tutor turns with local Kokoro. The 92 problems reuse Fola’s recorded Google Vids follow-up asking how the law applies. In the original collection, Property Law uses Google Vids voices throughout and the other papers include Kokoro for scenes that Vids could not generate. The paper manifests record these scene numbers in `localTurns` for each affected part. Both sets of voices speak at their original pace.
 
 Google describes NotebookLM Audio Overviews as two hosts discussing the supplied sources and making connections. These scripts adapt that idea to an exam rehearsal. The student brings up a concrete difficulty, the tutor works it through, and a follow-up changes a fact or tests the limit. Short answers rehearse a distinction, essays develop an argument, and problems connect the facts to the rule and remedy. The written answer on the same page supplies the fuller case and provision references. [Google’s Audio Overview introduction](https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews/)
 
@@ -62,22 +66,27 @@ The defaults use one signed-in browser at a time. `--once` runs one batch, and `
 
 The queue uses the Chrome profile authenticated for the Google Vids workshop, its installed Playwright dependencies, Python, Node, FFmpeg and FFprobe. Set `--workshop` and `--profile` when those locations differ from the defaults. `--work-dir` controls where the ledger and private project receipts are kept. To generate only the longer Natural Justice essay, use `data/audio/administrative-natural-expanded.json` as the plan. Pass the same manifest and the resulting WAV directory to `scripts/pack_full_audio.py` to refresh its two MP3s, playback metadata and script pack.
 
+For previous-year additions, `scripts/render_kokoro_scenes.py --help` describes how to synthesize missing turns with the local model and voice file. Run `python3 scripts/pack_full_audio.py plan.json SCENES --append` to package them alongside the existing recordings.
+
 The short Administrative Law discussions have their own script download. Their source is `data/audio/administrative.json`. Run `python3 scripts/build_audio_scripts.py` to rebuild that ZIP.
 
 ## Version 3: exam answer bank
 
-Every existing topic has an authored compact Part A short answer and Part B essay draft, not just a case list. Start from a subject's topic card, tap **Part A · Short**, **Part B · Essay** or **Part C · Problems**. The topic overview also lists relevant questions from the uploaded assignments and mid-semester papers. The global **Answer bank** menu offers four tabs: internal questions, short answers, essay answers and problems. Filter by keyword, priority, Part A/B and internal source. The global search additionally indexes answer text and internal-question prompts, with a result-type selector.
+Every existing topic has an authored compact Part A short answer and Part B essay draft, not just a case list. Start from a subject's topic card, tap **Part A · Short**, **Part B · Essay** or **Part C · Problems**. The topic overview links to relevant exam questions. Open **Home → Previous-year additions** for a priority-ordered list from the 30 model papers. Each entry names the year, admitted batch, PDF page, question number and printed marks. Search by subject or topic and filter by priority or part. The answer bank also has tabs for internal questions, topic short answers, essays and problems.
+
+The previous-year answers use the law and facts specified in the question. For example, the union-law reform essay explains the transition to the Industrial Relations Code, and the RTI problem on employee records distinguishes the 2023 examination rule from the later personal-information amendment. [Labour Ministry commencement notice](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2194018&lang=1&reg=3) · [Digital Personal Data Protection Act commencement notification](https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf)
 
 - 194 topic-based short-answer drafts and 194 essay drafts (388 total).
-- 130 source-question entries: 90 short and 40 essay prompts from both assignments and both mid-semester papers, lightly edited for readability; several repeat a topic and several combine topics.
-- 76 worked IRAC problem answers, including 20 paraphrased mid-semester problems and 56 supplementary practice questions. This release adds 26 practice problems to v2's 50.
+- 130 internal-question entries: 90 short and 40 essay prompts from both assignments and both mid-semester papers, lightly edited for readability; several repeat a topic and several combine topics.
+- 131 previous-year additions cover 161 appearances across the papers. These include 24 short answers, 15 essays and 92 worked problems. The remaining 340 appearances link to existing answers in the [complete paper index](PREVIOUS_YEAR_QUESTIONS.md#find-an-answer-by-paper-and-question-number).
+- 168 worked IRAC problems in total, including the 92 previous-year additions, 20 mid-semester problems and 56 supplementary practice questions.
 - 185 topics link to at least one direct or related problem. Nine mainly conceptual or institutional topics currently have no indexed related hypothetical; the screen explicitly says so and links to the subject problem index. Direct and related problem links are distinguished rather than implying every question tests the same doctrine.
 - In an answer, tap any indexed case or provision to open its detail and use **Return to the answer you were reading**. Related case/provision pages link to A/B/C topic answers. Use breadcrumbs and browser back/forward. A copy button copies the rendered answer, and a topic-level studied toggle retains the same progress key as earlier releases. Resume study also opens the last answer or problem viewed.
 - Part A drafts are within the 250-word maximum and Part B drafts within 530 words, using approximate word counts. These are intentionally compact revision drafts, not padded four-page essays. Part C answers use facts, issue, law, applicable cases where available, specific application and conclusion. Expand concise model drafts in handwriting where an examiner requires more detail. Historical statutory treatments remain distinguished in the subject notes. The answer text is supplementary study material, not an official university answer key; individual judgments and every statutory proposition have not been independently full-text verified.
 
 ### Upgrading an existing v2 deployment
 
-Back up progress via **Study guide → Export progress JSON**. Extract the v3 ZIP and replace the repository's site files with the contents of `sem3-study/`, including `index.html`, both JavaScript files, CSS, `data/catalog.json`, all `data/subjects/` files and the new `data/answers/` folder. Commit and allow GitHub Pages to deploy. Keep the existing published origin and browser profile. Topic, case and statutory identifiers and the `sem3-study:v1` localStorage key are unchanged; only new supplementary problem IDs have been added. Do not clear browser data. If you deploy to a different origin, use the exported progress JSON to restore study status.
+Back up progress via **Study guide → Export progress JSON**. Extract the v3 ZIP and replace the repository's site files with the contents of `sem3-study/`, including `index.html`, `sw.js`, `.nojekyll` and the complete `assets/` and `data/` directories. Commit and allow GitHub Pages to deploy. Keep the existing published origin and browser profile. Topic, case and statutory identifiers and the `sem3-study:v1` localStorage key are unchanged; only new supplementary problem IDs have been added. Do not clear browser data. If you deploy to a different origin, use the exported progress JSON to restore study status.
 
 ## Quick start
 
@@ -103,13 +112,13 @@ Then visit `http://localhost:8000/`. Do not rely on double-clicking `index.html`
 - All five Semester III papers are populated and available from the home screen and menus. This release preserves Administrative Law record IDs and the original browser progress storage format.
 - Across the five papers: 194 topics, 330 subject-specific case records, 230 provision entries and 76 worked Part C problems. A case used across multiple subjects can appear in each relevant subject. Within a subject, shared cases are stored once and cross-linked.
 
-| Subject | Topics | Cases | Provisions | Problems |
-|---|---:|---:|---:|---:|
-| Property | 39 | 39 | 54 | 15 |
-| Labour | 29 | 38 | 48 | 9 |
-| Company | 35 | 44 | 55 | 17 |
-| Administrative | 54 | 142 | 46 | 22 |
-| Interpretation | 37 | 67 | 27 | 13 |
+| Subject | Topics | Cases | Provisions | Problems | Questions with full audio |
+|---|---:|---:|---:|---:|---:|
+| Property | 39 | 39 | 54 | 15 | 119 |
+| Labour | 29 | 38 | 48 | 9 | 93 |
+| Company | 35 | 44 | 55 | 17 | 113 |
+| Administrative | 54 | 142 | 46 | 22 | 156 |
+| Interpretation | 37 | 67 | 27 | 13 | 113 |
 - Priority groups: Must prepare, Important, Backup. Starred cases are the recommended first-round recall set.
 - Every topic links to case records, relevant provisions, related problems and topic-specific practice. Cases show facts, statutory foundation, judgment, ratio, exam relevance, related topics and provisions. Provision pages link to related topics and cases. The links between provisions and cases are contextual revision links, not claims that every provision was interpreted in every judgment.
 - Global search searches topic titles, case names, years, facts, ratios, statutes, sections, provisions and problem text. Type and press Enter or tap the search button. Case and statutory indexes also have live filters.
@@ -122,11 +131,16 @@ Then visit `http://localhost:8000/`. Do not rely on double-clicking `index.html`
 ```text
 sem3-study/
   index.html                     Shared HTML shell
+  sw.js                          Offline study files and audio playback
+  AGENTS.md                      Instructions for working in this repository
   .nojekyll                      Disable Jekyll processing on Pages
   assets/
     style.css                    Responsive dark-mode styles
     app.js                       Generic router, views, search, progress, practice
     answers.js                   Answer pages, question index and return links
+    audio.js                     Audio index, transcripts, speed and playlists
+    offline.js                   Browser storage for downloaded papers
+    audio/                       MP3s organized by paper
   data/
     catalog.json                 Subject menu, priority labels, exam pattern, guide
     subjects/
@@ -136,6 +150,7 @@ sem3-study/
       company.json               Company Law content
       interpretation.json        Interpretation content
   data/answers/                  One answer-bank JSON per subject
+  data/audio/                    Audio manifests, transcripts and script ZIPs
   scripts/
     answer_notes.txt             Curated topic-specific answer prose
     question_aliases.txt         Internal questions and topic mappings
@@ -291,6 +306,10 @@ The catalog controls the home page, menus, priority groups and study guide. To a
 ## Navigation URL format
 
 - Home: `#/`
+- Previous-year additions in priority order: `#/answers/past`
+- Question audio for all five papers: `#/audio`
+- Administrative Law essay recordings: `#/subject/administrative/audio/B`
+- Compact and expanded Natural Justice essay: `#/subject/administrative/answer/natural/B`
 - Subject: `#/subject/administrative`
 - Topic: `#/subject/administrative/topic/natural`
 - Case: `#/subject/administrative/case/kraipak/natural` (optional trailing topic ID retains breadcrumb context)
@@ -314,7 +333,7 @@ For exam use, memorise the ratio first, then facts, legal foundation and relevan
 
 ## Updating an existing GitHub Pages deployment
 
-Replace the existing four subject JSON files and `data/catalog.json` with the new versions; optionally replace the README and add `scripts/expand_subjects.py`. Or copy the entire updated folder. The Administrative Law JSON and existing app code remain unchanged. Keep the same site origin and browser to retain local progress; export a progress backup before updating.
+Publish `index.html`, `sw.js`, `.nojekyll`, `assets/` and `data/` together so that each paper’s audio manifest points to the matching MP3s and script ZIP. Export a progress backup before updating. Keep the same site origin and browser profile to retain local progress.
 
 ## Legal transition notes
 

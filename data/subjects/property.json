@@ -2151,6 +2151,166 @@
       "case": "bachhaj",
       "analysis": "Duration alone is insufficient. Express permission makes the use permissive rather than as of right; A must establish a qualifying uninterrupted period of use as of right. A cannot establish prescription solely on the stated permissive use.",
       "source": "Supplementary practice problem"
+    },
+    {
+      "id": "pyq-no-possession",
+      "title": "A has an unregistered agreement to buy land. B denies the deed and never gives A possession. Can A demand possession under section 53A?",
+      "facts": "A has an unregistered agreement to buy land. B denies the deed and never gives A possession. Can A demand possession under section 53A?",
+      "topic": "part-performance",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "A has no possession to protect. Even proving B signed the writing would not make section 53A a means of obtaining possession. Section 49's proviso can permit the writing as evidence of a contract in a specific-performance suit. A should prove the agreement, readiness and willingness and seek specific performance and possession where available, subject to limitation and other defences."
+    },
+    {
+      "id": "pyq-building",
+      "title": "B takes a site absolutely, subject to a ban on building. Can A or A’s heirs enforce it against B or B’s heirs?",
+      "facts": "B takes a site absolutely, subject to a ban on building. Can A or A’s heirs enforce it against B or B’s heirs?",
+      "topic": "restraint",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Identify the land A kept and the benefit the restriction secures, such as access or light. A bare wish that a vacant site stay empty does not qualify. A limited setback protecting A’s adjoining land may qualify. Succession alone does not cure an invalid condition. B and the heirs may build under a bare repugnant direction. A or a successor to the benefited land can seek enforcement of a valid restriction on proof of its terms and benefit."
+    },
+    {
+      "id": "pyq-direct-unborn",
+      "title": "X transfers land directly to Y’s future child. Can the child take?",
+      "facts": "X transfers land directly to Y’s future child. Can the child take?",
+      "topic": "unborn",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "If the child has not been conceived, a direct transfer lacks a living transferee. A settlement can create a prior interest and give the child the whole remainder within the perpetuity limit. The child ordinarily acquires a vested interest on birth, even if possession is postponed. The bare direct transfer fails. A properly structured settlement can benefit the future child."
+    },
+    {
+      "id": "pyq-marry",
+      "title": "B will receive A’s land if he marries A’s daughter. B marries someone else. Can he claim the land?",
+      "facts": "B will receive A’s land if he marries A’s daughter. B marries someone else. Can he claim the land?",
+      "topic": "conditions",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "The paper makes marriage to a particular person a prerequisite. B can choose whom to marry, but marriage to someone else does not substantially perform that condition. A gift on a specified marriage differs from a general restraint on marriage or a condition requiring an unlawful marriage. Assuming a lawful marriage condition precedent, B takes no interest. If the instrument first makes an absolute grant, examine separately whether a later direction can divest it."
+    },
+    {
+      "id": "pyq-unregistered-sale",
+      "title": "A signs a sale deed and delivers possession but dies before registration. Can A’s heirs defeat B’s claim?",
+      "facts": "A signs a sale deed and delivers possession but dies before registration. Can A’s heirs defeat B’s claim?",
+      "topic": "sale",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "B may present the deed within time. If A's representative admits execution, registration can proceed. On denial, consider the Registrar procedure and, if refused, the statutory suit. A validly registered instrument generally operates from its date of execution under section 47. Death alone does not defeat the deed. Until registered B cannot rely on it as a completed conveyance. Specific performance against the estate may be available on proof of an enforceable agreement."
+    },
+    {
+      "id": "pyq-way-transfer",
+      "title": "Can a seller pass a right of way with the benefited land, or sell that right alone to someone else?",
+      "facts": "Can a seller pass a right of way with the benefited land, or sell that right alone to someone else?",
+      "topic": "easement",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "A purchaser of the benefited plot receives its appurtenant right of way, subject to its scope. If the owner conveys the plot to B and purports to sell only the easement to C, C has acquired no dominant land to which the right can attach. The right follows the benefited plot. The purported separate conveyance of the easement fails."
+    },
+    {
+      "id": "pyq-refused-gift",
+      "title": "Three donees receive a gift. Two accept during the donor’s lifetime and the third refuses. Does the whole gift fail?",
+      "facts": "Three donees receive a gift. Two accept during the donor’s lifetime and the third refuses. Does the whole gift fail?",
+      "topic": "gift",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Assuming valid execution and identifiable shares, the two acceptances complete the gift as to those shares. The third share does not pass simply because the other two accepted. The gift is void only as to the interest the refusing donee would have taken. That interest remains with the donor."
+    },
+    {
+      "id": "pyq-obstruction",
+      "title": "A stranger blocks the way over B’s land used by Akash as of right. Whom can Akash sue?",
+      "facts": "A stranger blocks the way over B’s land used by Akash as of right. Whom can Akash sue?",
+      "topic": "easement",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Akash should prove the right of way, its route and how the obstruction impaired access. The wrongdoer need not be the owner of the servient land. Ask for removal or restraint against the person causing the obstruction and prove any compensable loss. Akash can seek judicial protection of the way against the stranger. Section 36 bars abating the wrongful obstruction himself."
+    },
+    {
+      "id": "pyq-lease-structure",
+      "title": "Raj builds on land leased for 30 years. May he remain when the term expires?",
+      "facts": "Raj builds on land leased for 30 years. May he remain when the term expires?",
+      "topic": "determination",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Construction gives Raj no new term. Examine the lease for consent to the structure and section 108(h) for removal of things attached while he remains in possession, subject to restoring the property. Check applicable rent protection and any later assent. Absent renewal, holding over or statutory protection, Rahim can seek possession through lawful proceedings."
+    },
+    {
+      "id": "pyq-womb",
+      "title": "Can a gift benefit a child already in the womb on the date of transfer?",
+      "facts": "Can a gift benefit a child already in the womb on the date of transfer?",
+      "topic": "unborn",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "The paper says the child was already in the womb. Examine live birth, the terms of the grant and compliance with formalities including acceptance on behalf of a minor where required. An otherwise valid disposition can take effect for the child upon live birth. Calling the beneficiary unborn does not by itself invalidate it."
+    },
+    {
+      "id": "pyq-mortgage-heirs",
+      "title": "The mortgagee dies and the heirs deny the mortgage and refuse to return the land. What should the mortgagor do?",
+      "facts": "The mortgagee dies and the heirs deny the mortgage and refuse to return the land. What should the mortgagor do?",
+      "topic": "redemption",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "X should prove the mortgage and outstanding balance, tender the money, and demand the deed, reconveyance and possession where due. The heirs take subject to the mortgage. If they deny it, X may sue them for redemption and accounts under Order XXXIV CPC. If X proves the mortgage and meets the redemption terms within limitation, the heirs must restore the secured property and documents."
+    },
+    {
+      "id": "pyq-tribal",
+      "title": "Can Andhra Pradesh transfer Scheduled Area forest land to a private company over tribal objections?",
+      "facts": "Can Andhra Pradesh transfer Scheduled Area forest land to a private company over tribal objections?",
+      "topic": "nontransfer",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Check the notified area, the transferee, the purpose and whether a statutory exception applies. Government acquisition is not a general power to bypass tribal land protections. Forest diversion and forest rights may require separate approvals or processes. On the stated assumption of a protected area and an ineligible private transferee, the transfer is open to challenge under the Regulation and Samatha."
+    },
+    {
+      "id": "pyq-crops",
+      "title": "A land sale expressly reserves coconut trees and the standing crop to the seller. Is the deed valid?",
+      "facts": "A land sale expressly reserves coconut trees and the standing crop to the seller. Is the deed valid?",
+      "topic": "property-types",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Read the express reservation. Growing crops may be retained for harvest. Coconut trees intended to remain rooted differ from timber contracted for prompt severance. The terms must identify the retained rights, duration and any right of access. The express exclusion need not invalidate the land sale. Its effect on trees, produce and removal depends on the deed and intended use."
+    },
+    {
+      "id": "pyq-public-way",
+      "title": "After buying land, B discovers a public right of way. What remedies does B have against the seller?",
+      "facts": "After buying land, B discovers a public right of way. What remedies does B have against the seller?",
+      "topic": "buyer-seller",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Determine whether the public way was apparent on inspection, disclosed in the deed or concealed. A valid public way continues despite the sale. If the seller misrepresented exclusive access or concealed a qualifying defect, B can prove breach, reliance and loss. B may claim damages and, where the requirements for rescission are met, seek to undo the sale. Discovery alone gives no automatic right to close the public way or cancel the deed."
+    },
+    {
+      "id": "pyq-coowner-release",
+      "title": "A, B and C own the benefited house. A alone releases its easement. Whom does the release bind?",
+      "facts": "A, B and C own the benefited house. A alone releases its easement. Whom does the release bind?",
+      "topic": "extinction",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "A cannot speak for the other co-owners without authority. His express release binds his own interest and legal representative, while B and C retain the benefit for their interests. The servient owner cannot rely on A’s release to defeat B’s or C’s use of the easement."
+    },
+    {
+      "id": "pyq-survivor",
+      "title": "B has a life estate. The remainder is to C and D equally or to their survivor. C dies before B. Who takes?",
+      "facts": "B has a life estate. The remainder is to C and D equally or to their survivor. C dies before B. Who takes?",
+      "topic": "vested",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "The words providing for the survivor qualify the gift of equal shares. At the date B's life estate ends only D answers that description. A simple vested gift to C and D without that wording could pass C’s share to his estate. D takes the whole remainder when B dies."
     }
   ],
   "note": "AU syllabus p. 46; assignments p. 1; mid-sems pp. 1–2. Priority is study guidance. Cases and statute summaries supplement the university questions; historical cases may predate amendments."

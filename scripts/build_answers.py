@@ -2,6 +2,7 @@
 No network or dependencies. Existing topic/case/section IDs are preserved.
 """
 import json, pathlib, re
+from model_papers import add_paper_questions, question_list
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 
 def read_rows(name):
@@ -113,17 +114,18 @@ def answer(t,s,part,cs,ss,extra=(),override=None,source='Generated revision ques
                 blocks.remove(last);last['heading']='Conclusion and limitations';blocks.append(last)
     return {'part':part,'prompt':prompt or (('Write a short note on ' if part=='A' else 'Explain ')+t['title']+'.'),'blocks':blocks,'wordCount':count_blocks(blocks,cs,ss),'source':source,'topicIds':ids,'kind':'compact model answer'}
 
+subjects = {}
+banks = {}
 for s,notes in NOTES.items():
     d=json.loads((ROOT/'data'/'subjects'/f'{s}.json').read_text())
     topics_by_id={t['id']:t for t in d['topics']};cs={c['id']:c for c in d['cases']};ss={p['id']:p for p in d['sections']}
     # Preserve original records; append or regenerate only explicitly named supplementary entries.
     extra_ids={r[0] for r in EXTRA_PROBLEMS.get(s,[])}
-    d['problems']=[p for p in d['problems'] if p['id'] not in extra_ids]
+    d['problems']=[p for p in d['problems'] if p['id'] not in extra_ids and not p['id'].startswith('pyq-')]
     for pid,tid,title,facts,sec,cid,app,conclusion in EXTRA_PROBLEMS.get(s,[]):
         assert tid in topics_by_id and sec in ss and (not cid or cid in cs),(s,pid)
         d['problems'].append({'id':pid,'title':title,'facts':facts,'topic':tid,'section':sec,'case':cid or None,'analysis':app+' '+conclusion,'source':'Supplementary practice problem'})
         GUIDANCE[s][pid]=(app,conclusion)
-    (ROOT/'data'/'subjects'/f'{s}.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     ps={p['id']:p for p in d['problems']}
     assert set(notes)==set(topics_by_id),(s,'notes mismatch')
     assert set(GUIDANCE[s])==set(ps),(s,'problem mismatch')
@@ -142,5 +144,15 @@ for s,notes in NOTES.items():
         blocks=[b for b in blocks if b.get('text') or b.get('cases') or b.get('sections')]
         problem_answers[pid]={'part':'C','prompt':p['title'],'source':'Mid-semester problem (paraphrased)' if pid in MID_IDS[s] else 'Supplementary practice problem','topicIds':[t['id']],'blocks':blocks,'wordCount':count_blocks(blocks,cs,ss),'kind':'IRAC model answer'}
     result={'schemaVersion':1,'subject':s,'note':'Compact model answers supplement the AU questions and existing revision data. Not official answer keys or individually verified legal opinions. Word counts are approximate; linked provisions may be contextual. Historical labour-law and company-law procedures are identified in the subject notes. Source questions are lightly edited for readability.','topicAnswers':topic_answers,'questions':questions,'problemAnswers':problem_answers,'relatedProblems':related}
-    out=ROOT/'data'/'answers'/f'{s}.json';out.parent.mkdir(exist_ok=True);out.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    add_paper_questions(d, result, CLUSTERS[s])
+    subjects[s] = d
+    banks[s] = result
     print(s,len(topic_answers)*2,len(questions),len(problem_answers),'max A',max(a['A']['wordCount'] for a in topic_answers.values()),'max B',max(a['B']['wordCount'] for a in topic_answers.values()),'max source',max(q['wordCount'] for q in questions))
+
+metadata = json.loads((ROOT / 'data/catalog.json').read_text())['subjects']
+index = question_list(metadata, banks)
+for meta in metadata:
+    sid = meta['id']
+    for path, records in [(meta['file'], subjects[sid]), (meta['answersFile'], banks[sid])]:
+        (ROOT / path).write_text(json.dumps(records, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+(ROOT / 'PREVIOUS_YEAR_QUESTIONS.md').write_text(index, encoding='utf-8')

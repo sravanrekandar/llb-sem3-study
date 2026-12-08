@@ -103,6 +103,25 @@ def write_pack(paper, entries, path=None):
         tmp.unlink(missing_ok=True)
 
 
+def published_entries(path, planned):
+    """Validate retained recordings before adding new questions to a paper."""
+    if not path.exists():
+        return {}
+    existing = json.loads(path.read_text(encoding='utf-8'))
+    for key, entry in existing.items():
+        if key not in planned or [
+                {'title': part['title'], 'turns': part['turns']} for part in entry['parts']
+        ] != planned[key]['parts']:
+            raise ValueError(f'{path.name}/{key}: published dialogue changed; rebuild the paper')
+        for part in entry['parts']:
+            media = ROOT / part['src']
+            if not media.is_file():
+                raise ValueError(f'Missing published recording: {media}')
+            if part.get('revision') and hashlib.sha256(media.read_bytes()).hexdigest()[:12] != part['revision']:
+                raise ValueError(f'Published audio revision differs: {media}')
+    return existing
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('plan', type=Path)
@@ -110,6 +129,8 @@ def main():
     parser.add_argument('--workers', type=int, default=4)
     parser.add_argument('--paper', action='append', help='Package just this paper (repeatable)')
     parser.add_argument('--scripts-only', action='store_true')
+    parser.add_argument('--append', action='store_true',
+                        help='Retain verified existing recordings and package only new questions')
     args = parser.parse_args()
     plan = json.loads(args.plan.read_text())
     standalone = None
@@ -125,6 +146,8 @@ def main():
         if args.paper and args.paper != [subject['id']]:
             parser.error('The selected paper differs from the expanded essay')
         standalone = plan
+        if args.append:
+            parser.error('--append is for adding questions to a full paper')
         script_path = ROOT / standalone['scriptFile']
         plan = {subject['id']: {subject['expandedEssay']['key']: standalone}}
     for paper in args.paper or plan:
@@ -133,8 +156,11 @@ def main():
             write_pack(paper, entries, script_path)
             continue
         jobs = {}
-        result = {}
-        for key, entry in entries.items():
+        manifest = ROOT / 'data/audio' / f'{paper}-full.json'
+        result = published_entries(manifest, entries) if args.append else {}
+        additions = [key for key in entries if key not in result]
+        for key in additions:
+            entry = entries[key]
             parts = []
             for i, part in enumerate(entry['parts'], 1):
                 ids = tuple(scene_key(turn) for turn in part['turns'])
@@ -157,8 +183,8 @@ def main():
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
             durations = dict(pool.map(make_part, jobs.values()))
         revisions = {path: hashlib.sha256(path.read_bytes()).hexdigest()[:12] for path in durations}
-        for entry in result.values():
-            for part in entry['parts']:
+        for key in additions:
+            for part in result[key]['parts']:
                 path = ROOT / part['src']
                 part['seconds'] = durations[path]
                 part['revision'] = revisions[path]
@@ -167,9 +193,9 @@ def main():
             entry = next(iter(result.values()))
             save_json(args.plan, dict(standalone, parts=entry['parts']))
         else:
-            save_json(ROOT / 'data/audio' / f'{paper}-full.json', result)
+            save_json(manifest, result)
         label = 'question' if len(result) == 1 else 'questions'
-        print(f'{paper}: {len(result)} {label}, {len(durations)} MP3 files', flush=True)
+        print(f'{paper}: {len(result)} {label}, {len(durations)} MP3 files encoded', flush=True)
 
 
 if __name__ == '__main__':

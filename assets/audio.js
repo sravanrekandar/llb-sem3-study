@@ -2,6 +2,7 @@
 
 const audioGroups = {
   source: 'Internal questions',
+  past: 'Previous-year additions',
   A: 'Short answers',
   B: 'Essay answers',
   C: 'Problems'
@@ -120,6 +121,7 @@ function initialisePlaylist(section) {
 }
 
 function audioGroup(key) {
+  if (key.startsWith('pyq-') || key.startsWith('problem-pyq-')) return 'past';
   if (key.startsWith('problem-')) return 'C';
   if (key.startsWith('A-') || key.startsWith('B-')) return key[0];
   return 'source';
@@ -194,21 +196,19 @@ function expandedEssayText(essay) {
     <div class="answer-text">${sections}${sources ? `<h3>Primary sources</h3><ul>${sources}</ul>` : ''}</div></details>`;
 }
 
-function fullPlayer(parts, browse, earlier, {title = 'Listen to the full answer', expandedEssay} = {}) {
+function fullPlayer(parts, browse, {title = 'Listen to the full answer', expandedEssay} = {}) {
   const multi = parts.length > 1;
   const first = parts[0];
   const total = audioDuration(parts.reduce((sum, part) => sum + part.seconds, 0));
   const list = multi ? `<ol class="audio-parts">${parts.map((part, index) =>
     `<li><button type="button" data-audio-part="${esc(partMediaUrl(part))}"${index === 0 ? ' aria-current="true"' : ''}>${esc(partLabel(part, index))}</button>
-      <span class="count">${audioDuration(part.seconds)}</span>
-      <a href="${esc(partMediaUrl(part))}" download aria-label="Download part ${index + 1} as MP3">MP3 ↓</a></li>`).join('')}</ol>` : '';
+      <span class="count">${audioDuration(part.seconds)}</span></li>`).join('')}</ol>` : '';
   return `<section class="section question-audio" aria-label="${expandedEssay ? 'Expanded essay recording' : 'Full answer recording'}"${multi ? ' data-audio-playlist' : ''}>
     <h2>${esc(title)} <span class="count">${total}</span></h2>
     ${multi ? `<p>All ${parts.length} parts play in order.</p><div class="count" role="status" data-part-status>${esc(partLabel(first, 0))}</div>` : ''}
     ${audioControls(partMediaUrl(first), multi ? partLabel(first, 0) : 'Full model answer')}
     ${list}
-    <div class="audio-links">${multi ? '' : `<a href="${esc(partMediaUrl(first))}" download>Download full answer MP3</a>`}
-      ${earlier ? `<a href="${esc(earlier.src)}" download>Download earlier essay recording</a>` : ''}
+    <div class="audio-links">
       ${expandedEssay?.scriptFile ? `<a href="${esc(expandedEssay.scriptFile)}" download>Download expanded essay scripts</a>` : ''}
       ${browse}</div>
     ${expandedEssay ? expandedEssayText(expandedEssay) : ''}
@@ -226,9 +226,8 @@ function audioPanel(s, key) {
   const warning = fullAnswers === null || discussions === null ?
     '<p class="notice">Some question audio could not load. Reload this page to try again.</p>' : '';
   const showExpanded = key === subject(s).expandedEssay?.key && expandedEssay?.sections?.length && expandedEssay?.parts?.length;
-  const pilot = showExpanded ? fullPlayer(expandedEssay.parts, '', null, {title: 'Listen to the expanded essay', expandedEssay}) : '';
-  const full = pilot + (parts.length ? fullPlayer(parts, browse, earlier && !parts.some(part =>
-    part.src.split('?')[0] === earlier.src.split('?')[0]) ? earlier : null,
+  const pilot = showExpanded ? fullPlayer(expandedEssay.parts, '', {title: 'Listen to the expanded essay', expandedEssay}) : '';
+  const full = pilot + (parts.length ? fullPlayer(parts, browse,
     showExpanded ? {title: 'Listen to the compact answer'} : {}) : '');
   if (!clip) return full + warning;
   const file = discussionFile(s, key);
@@ -236,14 +235,23 @@ function audioPanel(s, key) {
     <h2>Listen to the exam discussion <span class="count">${audioDuration(clip.seconds)}</span></h2>
     <p>${esc(clip.description)}</p>
     ${audioControls(file, 'Exam discussion')}
-    <div class="audio-links"><a href="${esc(file)}" download>Download discussion MP3</a>
-    ${full ? '' : browse}</div><details><summary>Read discussion transcript</summary>${transcript(clip.turns.map((text, i) =>
+    ${full ? '' : `<div class="audio-links">${browse}</div>`}
+    <details><summary>Read discussion transcript</summary>${transcript(clip.turns.map((text, i) =>
       ({speaker: i % 2 ? 'Tutor' : 'Student', text})))}</details></section>` + warning;
 }
 
 function audioEntries(s, group) {
   const bank = answerBank(s);
-  if (group === 'source') return bank.questions.map(q => ({
+  if (group === 'past') {
+    const additions = [...bank.questions, ...Object.values(bank.problemAnswers)].filter(a => a.paperRefs);
+    return additions.map(a => ({
+      key: a.part === 'C' ? 'problem-' + a.id : a.id,
+      href: a.part === 'C' ? problemUrl(s, a.id) : questionUrl(s, a.id),
+      title: a.prompt, label: priority(a.priority) + ' · Part ' + a.part,
+      priority: a.priority, pages: new Set(a.paperRefs.map(r => r.page)).size, first: a.paperRefs[0]
+    })).sort(paperOrder);
+  }
+  if (group === 'source') return bank.questions.filter(q => !q.paperRefs).map(q => ({
     key: q.id, href: questionUrl(s, q.id), title: q.prompt, label: q.source + ' · Part ' + q.part
   }));
   if (group === 'C') return subjects[s].problems.map(p => ({
@@ -269,7 +277,7 @@ function audioPapers() {
 function audioIndex(s, requested) {
   const group = Object.hasOwn(audioGroups, requested) ? requested : 'source';
   breadcrumb([['Question audio', route('audio')], [subject(s).title, route('subject', s, 'audio', group)]]);
-  return header(subject(s).title, 'Question audio', 'Open a question to play or download its answer.') +
+  return header(subject(s).title, 'Question audio', 'Open a question to hear its answer.') +
     (audioBanks[s] ? audioIndexContent(s, group) : audioPlaceholder(s, null, group));
 }
 

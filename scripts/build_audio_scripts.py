@@ -30,10 +30,12 @@ def main():
     clips = json.loads((DIR / f'{SUBJECT}.json').read_text())
     bank = json.loads((ROOT / f'data/answers/{SUBJECT}.json').read_text())
     subject = json.loads((ROOT / f'data/subjects/{SUBJECT}.json').read_text())
-    prompts = {q['id']: q['prompt'] for q in bank['questions']}
+    # The separate short-discussion collection predates the previous-year additions.
+    prompts = {q['id']: q['prompt'] for q in bank['questions'] if not q.get('paperRefs')}
     prompts.update({f'{part}-{topic}': answer['prompt']
                     for topic, parts in bank['topicAnswers'].items() for part, answer in parts.items()})
-    prompts.update({'problem-' + p['id']: p['facts'] for p in subject['problems']})
+    prompts.update({'problem-' + p['id']: p['facts'] for p in subject['problems']
+                    if not bank['problemAnswers'][p['id']].get('paperRefs')})
     if set(clips) != set(prompts):
         raise ValueError('Audio coverage differs from the Administrative Law question bank')
 

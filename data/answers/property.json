@@ -4040,6 +4040,159 @@
       "kind": "compact model answer",
       "id": "q26",
       "topic": "property-types"
+    },
+    {
+      "id": "pyq-securities",
+      "part": "A",
+      "topic": "mortgage",
+      "topicIds": [
+        "mortgage"
+      ],
+      "prompt": "What are substituted securities for a mortgage debt?",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "If mortgaged land is compulsorily acquired, section 73(2) TPA lets the mortgagee claim the mortgage money out of the compensation. Section 73(1) similarly reaches surplus sale proceeds after a qualifying revenue sale. The mortgagee takes the place in the fund allowed by the statutory priorities. The debtor does not obtain the award free of the existing security merely because the land has gone."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 1,
+          "number": 4,
+          "part": "A",
+          "marks": "4",
+          "year": 2025,
+          "batch": "2022–23"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 64,
+      "kind": "compact model answer"
+    },
+    {
+      "id": "pyq-patent",
+      "part": "A",
+      "topic": "property-types",
+      "topicIds": [
+        "property-types"
+      ],
+      "prompt": "Why is a patent treated as property?",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "A patent is an intangible statutory right. Section 48 of the Patents Act gives the patentee exclusive rights over specified uses of the patented product or process, subject to the Act. It can be assigned, mortgaged or licensed. Under section 68 the arrangement must be in writing, contain the governing terms and be duly executed. Ownership of the patent is distinct from ownership of a physical article made using it."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 2,
+          "number": 5,
+          "part": "A",
+          "marks": "4",
+          "year": 2024,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "backup",
+      "source": "Previous-year paper",
+      "wordCount": 71,
+      "kind": "compact model answer"
+    },
+    {
+      "id": "pyq-instrument",
+      "part": "A",
+      "topic": "transfer",
+      "topicIds": [
+        "transfer"
+      ],
+      "prompt": "What is an instrument under the Transfer of Property Act?",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "Section 3 defines an instrument as a non-testamentary instrument. A sale deed operates during life, whereas a will takes effect on death. Calling a writing an instrument does not make it an effective conveyance. Check execution, attestation and compulsory registration for the particular transaction."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 5,
+          "number": 7,
+          "part": "A",
+          "marks": "4",
+          "year": 2022,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "backup",
+      "source": "Previous-year paper",
+      "wordCount": 45,
+      "kind": "compact model answer"
+    },
+    {
+      "id": "pyq-precautions",
+      "part": "B",
+      "topic": "sale",
+      "topicIds": [
+        "sale"
+      ],
+      "prompt": "What should a buyer check before agreeing to buy land?",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "Identify the seller, verify capacity and inspect the chain of title. If an agent signs, verify the scope and subsistence of the authority. Match the deed schedule and boundaries to the site, inspect possession and ask occupiers what rights they claim. Search registered encumbrances, pending title suits, acquisition notices and land-use restrictions. An encumbrance certificate alone cannot establish marketable title."
+        },
+        {
+          "heading": "Development",
+          "text": "Under sections 54 and 55 TPA, ask for title documents, answers about material defects, discharge of encumbrances and evidence of payment of public charges. Record the price, deposit, completion date, vacant possession, responsibility for clearing defects and remedies for default. An agreement for sale creates no interest in the land by itself. Complete the prescribed conveyance and registration before treating title as acquired."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 2,
+          "number": 12,
+          "part": "B",
+          "marks": "18",
+          "year": 2024,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 125,
+      "kind": "compact model answer"
+    },
+    {
+      "id": "pyq-elect-comp",
+      "part": "B",
+      "topic": "election",
+      "topicIds": [
+        "election"
+      ],
+      "prompt": "If the owner rejects an unauthorised transfer, when is the disappointed transferee compensated?",
+      "blocks": [
+        {
+          "heading": "Answer",
+          "text": "Under section 35 TPA a person purports to give away another's property while conferring a benefit on that owner in the same transaction. The owner can confirm the disposition and take the benefit or retain the property and give up the inconsistent benefit. Knowing acceptance, or conduct making restoration impossible, can amount to election."
+        },
+        {
+          "heading": "Development",
+          "text": "On dissent the relinquished benefit normally reverts to the transferor or representative. It is subject to a charge to make good the value of the property to the disappointed transferee if the transfer was for consideration, or if it was gratuitous and the transferor died or became incapable of making a fresh transfer before election. The charge attaches to the relinquished benefit. Dissent alone does not make the true owner personally liable for that value."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 5,
+          "number": 12,
+          "part": "B",
+          "marks": "18",
+          "year": 2022,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 131,
+      "kind": "compact model answer"
     }
   ],
   "problemAnswers": {
@@ -4685,23 +4838,802 @@
       ],
       "wordCount": 213,
       "kind": "IRAC model answer"
+    },
+    "pyq-no-possession": {
+      "id": "pyq-no-possession",
+      "part": "C",
+      "topic": "part-performance",
+      "topicIds": [
+        "part-performance"
+      ],
+      "prompt": "A has an unregistered agreement to buy land. B denies the deed and never gives A possession. Can A demand possession under section 53A?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A has an unregistered agreement to buy land. B denies the deed and never gives A possession. Can A demand possession under section 53A?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Can A demand possession under section 53A?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 53A TPA protects possession taken or continued in part performance of a sufficiently certain signed contract for consideration. The transferee must have performed or be willing to perform. Registration Act section 17(1A) also requires registration for this defence for contracts executed after its commencement in 2001."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "A has no possession to protect. Even proving B signed the writing would not make section 53A a means of obtaining possession. Section 49's proviso can permit the writing as evidence of a contract in a specific-performance suit."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "A should prove the agreement, readiness and willingness and seek specific performance and possession where available, subject to limitation and other defences."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 1,
+          "number": 13,
+          "part": "C",
+          "marks": "10",
+          "year": 2025,
+          "batch": "2022–23"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 147,
+      "kind": "IRAC model answer"
+    },
+    "pyq-building": {
+      "id": "pyq-building",
+      "part": "C",
+      "topic": "restraint",
+      "topicIds": [
+        "restraint"
+      ],
+      "prompt": "B takes a site absolutely, subject to a ban on building. Can A or A’s heirs enforce it against B or B’s heirs?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "B takes a site absolutely, subject to a ban on building. Can A or A’s heirs enforce it against B or B’s heirs?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Can A or A’s heirs enforce it against B or B’s heirs?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 11 TPA generally lets the transferee of an absolute interest enjoy it despite a repugnant direction. Its second paragraph preserves directions securing beneficial enjoyment of another piece of immovable property. Section 40 can bind a gratuitous transferee or one with notice where an obligation benefits other land."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Identify the land A kept and the benefit the restriction secures, such as access or light. A bare wish that a vacant site stay empty does not qualify. A limited setback protecting A’s adjoining land may qualify. Succession alone does not cure an invalid condition."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "B and the heirs may build under a bare repugnant direction. A or a successor to the benefited land can seek enforcement of a valid restriction on proof of its terms and benefit."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 1,
+          "number": 14,
+          "part": "C",
+          "marks": "10",
+          "year": 2025,
+          "batch": "2022–23"
+        },
+        {
+          "page": 2,
+          "number": 14,
+          "part": "C",
+          "marks": "10",
+          "year": 2024,
+          "batch": "2013–14"
+        },
+        {
+          "page": 5,
+          "number": 15,
+          "part": "C",
+          "marks": "10",
+          "year": 2022,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "must",
+      "source": "Previous-year paper",
+      "wordCount": 170,
+      "kind": "IRAC model answer"
+    },
+    "pyq-direct-unborn": {
+      "id": "pyq-direct-unborn",
+      "part": "C",
+      "topic": "unborn",
+      "topicIds": [
+        "unborn"
+      ],
+      "prompt": "X transfers land directly to Y’s future child. Can the child take?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "X transfers land directly to Y’s future child. Can the child take?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Can the child take?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Sections 5, 13, 14 and 20 TPA distinguish a direct conveyance to an existing person from creation of an interest for a future beneficiary."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "If the child has not been conceived, a direct transfer lacks a living transferee. A settlement can create a prior interest and give the child the whole remainder within the perpetuity limit. The child ordinarily acquires a vested interest on birth, even if possession is postponed."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The bare direct transfer fails. A properly structured settlement can benefit the future child."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 1,
+          "number": 15,
+          "part": "C",
+          "marks": "10",
+          "year": 2025,
+          "batch": "2022–23"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 109,
+      "kind": "IRAC model answer"
+    },
+    "pyq-marry": {
+      "id": "pyq-marry",
+      "part": "C",
+      "topic": "conditions",
+      "topicIds": [
+        "conditions"
+      ],
+      "prompt": "B will receive A’s land if he marries A’s daughter. B marries someone else. Can he claim the land?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "B will receive A’s land if he marries A’s daughter. B marries someone else. Can he claim the land?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Can he claim the land?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Sections 25 and 26 TPA test the validity and performance of a condition precedent. A condition contrary to law or public policy fails. The terms must be read to decide whether the gift is conditional or already absolute."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The paper makes marriage to a particular person a prerequisite. B can choose whom to marry, but marriage to someone else does not substantially perform that condition. A gift on a specified marriage differs from a general restraint on marriage or a condition requiring an unlawful marriage."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Assuming a lawful marriage condition precedent, B takes no interest. If the instrument first makes an absolute grant, examine separately whether a later direction can divest it."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 2,
+          "number": 15,
+          "part": "C",
+          "marks": "10",
+          "year": 2024,
+          "batch": "2013–14"
+        },
+        {
+          "page": 5,
+          "number": 16,
+          "part": "C",
+          "marks": "10",
+          "year": 2022,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "must",
+      "source": "Previous-year paper",
+      "wordCount": 145,
+      "kind": "IRAC model answer"
+    },
+    "pyq-unregistered-sale": {
+      "id": "pyq-unregistered-sale",
+      "part": "C",
+      "topic": "sale",
+      "topicIds": [
+        "sale"
+      ],
+      "prompt": "A signs a sale deed and delivers possession but dies before registration. Can A’s heirs defeat B’s claim?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A signs a sale deed and delivers possession but dies before registration. Can A’s heirs defeat B’s claim?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Can A’s heirs defeat B’s claim?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "For land requiring a registered sale deed under section 54 TPA, payment and possession alone do not pass title. Registration Act sections 23, 32, 34 and 35 govern presentation and admission of execution, including after the executant's death."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "B may present the deed within time. If A's representative admits execution, registration can proceed. On denial, consider the Registrar procedure and, if refused, the statutory suit. A validly registered instrument generally operates from its date of execution under section 47."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Death alone does not defeat the deed. Until registered B cannot rely on it as a completed conveyance. Specific performance against the estate may be available on proof of an enforceable agreement."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 2,
+          "number": 16,
+          "part": "C",
+          "marks": "10",
+          "year": 2024,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 144,
+      "kind": "IRAC model answer"
+    },
+    "pyq-way-transfer": {
+      "id": "pyq-way-transfer",
+      "part": "C",
+      "topic": "easement",
+      "topicIds": [
+        "easement"
+      ],
+      "prompt": "Can a seller pass a right of way with the benefited land, or sell that right alone to someone else?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Can a seller pass a right of way with the benefited land, or sell that right alone to someone else?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Can a seller pass a right of way with the benefited land, or sell that right alone to someone else?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "An easement serves the dominant heritage. Section 19 of the Easements Act and section 8 TPA normally pass it with that land. Section 6(c) TPA prohibits transfer of an easement apart from the dominant heritage."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "A purchaser of the benefited plot receives its appurtenant right of way, subject to its scope. If the owner conveys the plot to B and purports to sell only the easement to C, C has acquired no dominant land to which the right can attach."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The right follows the benefited plot. The purported separate conveyance of the easement fails."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 2,
+          "number": 17,
+          "part": "C",
+          "marks": "10",
+          "year": 2024,
+          "batch": "2013–14"
+        },
+        {
+          "page": 4,
+          "number": 14,
+          "part": "C",
+          "marks": "10",
+          "year": 2023,
+          "batch": "2013–14"
+        },
+        {
+          "page": 6,
+          "number": 17,
+          "part": "C",
+          "marks": "10",
+          "year": 2021,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "must",
+      "source": "Previous-year paper",
+      "wordCount": 143,
+      "kind": "IRAC model answer"
+    },
+    "pyq-refused-gift": {
+      "id": "pyq-refused-gift",
+      "part": "C",
+      "topic": "gift",
+      "topicIds": [
+        "gift"
+      ],
+      "prompt": "Three donees receive a gift. Two accept during the donor’s lifetime and the third refuses. Does the whole gift fail?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Three donees receive a gift. Two accept during the donor’s lifetime and the third refuses. Does the whole gift fail?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Does the whole gift fail?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Acceptance is essential under section 122 TPA. Section 125 expressly deals with a gift to several donees when one does not accept."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Assuming valid execution and identifiable shares, the two acceptances complete the gift as to those shares. The third share does not pass simply because the other two accepted."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The gift is void only as to the interest the refusing donee would have taken. That interest remains with the donor."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 3,
+          "number": 13,
+          "part": "C",
+          "marks": "10",
+          "year": 2023,
+          "batch": "2022–23"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 105,
+      "kind": "IRAC model answer"
+    },
+    "pyq-obstruction": {
+      "id": "pyq-obstruction",
+      "part": "C",
+      "topic": "easement",
+      "topicIds": [
+        "easement"
+      ],
+      "prompt": "A stranger blocks the way over B’s land used by Akash as of right. Whom can Akash sue?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A stranger blocks the way over B’s land used by Akash as of right. Whom can Akash sue?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Whom can Akash sue?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Under sections 32–35 of the Easements Act the dominant owner is entitled to enjoy the easement without disturbance. Substantial damage from disturbance can ground compensation, and an actual or threatened disturbance may justify an injunction."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Akash should prove the right of way, its route and how the obstruction impaired access. The wrongdoer need not be the owner of the servient land. Ask for removal or restraint against the person causing the obstruction and prove any compensable loss."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Akash can seek judicial protection of the way against the stranger. Section 36 bars abating the wrongful obstruction himself."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 3,
+          "number": 14,
+          "part": "C",
+          "marks": "10",
+          "year": 2023,
+          "batch": "2022–23"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 127,
+      "kind": "IRAC model answer"
+    },
+    "pyq-lease-structure": {
+      "id": "pyq-lease-structure",
+      "part": "C",
+      "topic": "determination",
+      "topicIds": [
+        "determination"
+      ],
+      "prompt": "Raj builds on land leased for 30 years. May he remain when the term expires?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Raj builds on land leased for 30 years. May he remain when the term expires?"
+        },
+        {
+          "heading": "Issue",
+          "text": "May he remain when the term expires?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 111(a) TPA determines a lease by expiry. Section 108(q) requires restoration of possession. Holding over under section 116 requires the lessor’s assent, which may be evidenced by accepting rent as rent."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Construction gives Raj no new term. Examine the lease for consent to the structure and section 108(h) for removal of things attached while he remains in possession, subject to restoring the property. Check applicable rent protection and any later assent."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "Absent renewal, holding over or statutory protection, Rahim can seek possession through lawful proceedings."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 3,
+          "number": 15,
+          "part": "C",
+          "marks": "10",
+          "year": 2023,
+          "batch": "2022–23"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 117,
+      "kind": "IRAC model answer"
+    },
+    "pyq-womb": {
+      "id": "pyq-womb",
+      "part": "C",
+      "topic": "unborn",
+      "topicIds": [
+        "unborn"
+      ],
+      "prompt": "Can a gift benefit a child already in the womb on the date of transfer?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Can a gift benefit a child already in the womb on the date of transfer?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Can a gift benefit a child already in the womb on the date of transfer?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "For a benefit, the law may treat a child already conceived as in existence, provided the child is subsequently born alive. Establish conception at the relevant date and distinguish an unconceived future beneficiary under section 13 TPA."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The paper says the child was already in the womb. Examine live birth, the terms of the grant and compliance with formalities including acceptance on behalf of a minor where required."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "An otherwise valid disposition can take effect for the child upon live birth. Calling the beneficiary unborn does not by itself invalidate it."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 3,
+          "number": 16,
+          "part": "C",
+          "marks": "10",
+          "year": 2023,
+          "batch": "2022–23"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 130,
+      "kind": "IRAC model answer"
+    },
+    "pyq-mortgage-heirs": {
+      "id": "pyq-mortgage-heirs",
+      "part": "C",
+      "topic": "redemption",
+      "topicIds": [
+        "redemption"
+      ],
+      "prompt": "The mortgagee dies and the heirs deny the mortgage and refuse to return the land. What should the mortgagor do?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "The mortgagee dies and the heirs deny the mortgage and refuse to return the land. What should the mortgagor do?"
+        },
+        {
+          "heading": "Issue",
+          "text": "What should the mortgagor do?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 60 TPA permits redemption once the debt is due, on payment or tender, unless lawfully extinguished. The mortgagee’s death alone leaves the security and the equity of redemption intact."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "X should prove the mortgage and outstanding balance, tender the money, and demand the deed, reconveyance and possession where due. The heirs take subject to the mortgage. If they deny it, X may sue them for redemption and accounts under Order XXXIV CPC."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "If X proves the mortgage and meets the redemption terms within limitation, the heirs must restore the secured property and documents."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 4,
+          "number": 15,
+          "part": "C",
+          "marks": "10",
+          "year": 2023,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 128,
+      "kind": "IRAC model answer"
+    },
+    "pyq-tribal": {
+      "id": "pyq-tribal",
+      "part": "C",
+      "topic": "nontransfer",
+      "topicIds": [
+        "nontransfer"
+      ],
+      "prompt": "Can Andhra Pradesh transfer Scheduled Area forest land to a private company over tribal objections?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "Can Andhra Pradesh transfer Scheduled Area forest land to a private company over tribal objections?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Can Andhra Pradesh transfer Scheduled Area forest land to a private company over tribal objections?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "The Fifth Schedule and the Andhra Pradesh Scheduled Areas Land Transfer Regulation restrict alienation of protected land. Samatha v State of Andhra Pradesh applied the Regulation to mining leases of government land in Scheduled Areas to non-tribal private companies."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Check the notified area, the transferee, the purpose and whether a statutory exception applies. Government acquisition is not a general power to bypass tribal land protections. Forest diversion and forest rights may require separate approvals or processes."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "On the stated assumption of a protected area and an ineligible private transferee, the transfer is open to challenge under the Regulation and Samatha."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 4,
+          "number": 16,
+          "part": "C",
+          "marks": "10",
+          "year": 2023,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 139,
+      "kind": "IRAC model answer"
+    },
+    "pyq-crops": {
+      "id": "pyq-crops",
+      "part": "C",
+      "topic": "property-types",
+      "topicIds": [
+        "property-types"
+      ],
+      "prompt": "A land sale expressly reserves coconut trees and the standing crop to the seller. Is the deed valid?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A land sale expressly reserves coconut trees and the standing crop to the seller. Is the deed valid?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Is the deed valid?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 8 TPA passes the land and its incidents unless a contrary intention appears. Section 3 excludes growing crops and standing timber from immovable property. A standing fruit tree maintained for recurring produce is ordinarily attached to the land."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Read the express reservation. Growing crops may be retained for harvest. Coconut trees intended to remain rooted differ from timber contracted for prompt severance. The terms must identify the retained rights, duration and any right of access."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The express exclusion need not invalidate the land sale. Its effect on trees, produce and removal depends on the deed and intended use."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 4,
+          "number": 17,
+          "part": "C",
+          "marks": "10",
+          "year": 2023,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 130,
+      "kind": "IRAC model answer"
+    },
+    "pyq-public-way": {
+      "id": "pyq-public-way",
+      "part": "C",
+      "topic": "buyer-seller",
+      "topicIds": [
+        "buyer-seller"
+      ],
+      "prompt": "After buying land, B discovers a public right of way. What remedies does B have against the seller?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "After buying land, B discovers a public right of way. What remedies does B have against the seller?"
+        },
+        {
+          "heading": "Issue",
+          "text": "What remedies does B have against the seller?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 55(1)(a) TPA requires disclosure of a material defect in property or title known to the seller, unknown to the buyer and undiscoverable by ordinary care. Section 55 also addresses implied title covenants and encumbrances, subject to the contract."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "Determine whether the public way was apparent on inspection, disclosed in the deed or concealed. A valid public way continues despite the sale. If the seller misrepresented exclusive access or concealed a qualifying defect, B can prove breach, reliance and loss."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "B may claim damages and, where the requirements for rescission are met, seek to undo the sale. Discovery alone gives no automatic right to close the public way or cancel the deed."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 5,
+          "number": 14,
+          "part": "C",
+          "marks": "10",
+          "year": 2022,
+          "batch": "2013–14"
+        },
+        {
+          "page": 6,
+          "number": 15,
+          "part": "C",
+          "marks": "10",
+          "year": 2021,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "must",
+      "source": "Previous-year paper",
+      "wordCount": 147,
+      "kind": "IRAC model answer"
+    },
+    "pyq-coowner-release": {
+      "id": "pyq-coowner-release",
+      "part": "C",
+      "topic": "extinction",
+      "topicIds": [
+        "extinction"
+      ],
+      "prompt": "A, B and C own the benefited house. A alone releases its easement. Whom does the release bind?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "A, B and C own the benefited house. A alone releases its easement. Whom does the release bind?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Whom does the release bind?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 38 of the Easements Act permits release to the servient owner only to the extent the releasor can alienate the dominant heritage. Its first illustration uses these co-ownership facts."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "A cannot speak for the other co-owners without authority. His express release binds his own interest and legal representative, while B and C retain the benefit for their interests."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "The servient owner cannot rely on A’s release to defeat B’s or C’s use of the easement."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 5,
+          "number": 17,
+          "part": "C",
+          "marks": "10",
+          "year": 2022,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 108,
+      "kind": "IRAC model answer"
+    },
+    "pyq-survivor": {
+      "id": "pyq-survivor",
+      "part": "C",
+      "topic": "vested",
+      "topicIds": [
+        "vested"
+      ],
+      "prompt": "B has a life estate. The remainder is to C and D equally or to their survivor. C dies before B. Who takes?",
+      "blocks": [
+        {
+          "heading": "Facts",
+          "text": "B has a life estate. The remainder is to C and D equally or to their survivor. C dies before B. Who takes?"
+        },
+        {
+          "heading": "Issue",
+          "text": "Who takes?"
+        },
+        {
+          "heading": "Applicable law",
+          "text": "Section 24 TPA ordinarily fixes survival at the end of the prior interest if a transfer is to the survivors among specified persons and no different period is identified."
+        },
+        {
+          "heading": "Application to the facts",
+          "text": "The words providing for the survivor qualify the gift of equal shares. At the date B's life estate ends only D answers that description. A simple vested gift to C and D without that wording could pass C’s share to his estate."
+        },
+        {
+          "heading": "Conclusion",
+          "text": "D takes the whole remainder when B dies."
+        }
+      ],
+      "paperRefs": [
+        {
+          "page": 6,
+          "number": 16,
+          "part": "C",
+          "marks": "10",
+          "year": 2021,
+          "batch": "2013–14"
+        }
+      ],
+      "priority": "important",
+      "source": "Previous-year paper",
+      "wordCount": 113,
+      "kind": "IRAC model answer"
     }
   },
   "relatedProblems": {
     "transfer": {
       "direct": [],
       "related": [
-        "possess"
+        "possess",
+        "pyq-no-possession",
+        "pyq-unregistered-sale",
+        "pyq-crops",
+        "pyq-public-way"
       ]
     },
     "property-types": {
-      "direct": [],
+      "direct": [
+        "pyq-crops"
+      ],
       "related": [
-        "possess"
+        "possess",
+        "pyq-no-possession",
+        "pyq-unregistered-sale",
+        "pyq-public-way"
       ]
     },
     "nontransfer": {
-      "direct": [],
+      "direct": [
+        "pyq-tribal"
+      ],
       "related": [
         "owner",
         "later-title"
@@ -4709,32 +5641,52 @@
     },
     "restraint": {
       "direct": [
-        "absolute-restraint"
+        "absolute-restraint",
+        "pyq-building"
       ],
       "related": []
     },
     "unborn": {
       "direct": [
-        "vesting"
+        "vesting",
+        "pyq-direct-unborn",
+        "pyq-womb"
       ],
-      "related": []
+      "related": [
+        "pyq-marry",
+        "pyq-survivor"
+      ]
     },
     "perpetuity": {
       "direct": [],
       "related": [
-        "vesting"
+        "vesting",
+        "pyq-direct-unborn",
+        "pyq-marry",
+        "pyq-womb",
+        "pyq-survivor"
       ]
     },
     "vested": {
-      "direct": [],
+      "direct": [
+        "pyq-survivor"
+      ],
       "related": [
-        "vesting"
+        "vesting",
+        "pyq-direct-unborn",
+        "pyq-marry",
+        "pyq-womb"
       ]
     },
     "conditions": {
-      "direct": [],
+      "direct": [
+        "pyq-marry"
+      ],
       "related": [
-        "vesting"
+        "vesting",
+        "pyq-direct-unborn",
+        "pyq-womb",
+        "pyq-survivor"
       ]
     },
     "election": {
@@ -4742,14 +5694,16 @@
         "elect"
       ],
       "related": [
-        "accepted-gift"
+        "accepted-gift",
+        "pyq-refused-gift"
       ]
     },
     "covenants": {
       "direct": [],
       "related": [
         "owner",
-        "later-title"
+        "later-title",
+        "pyq-tribal"
       ]
     },
     "ostensible": {
@@ -4757,7 +5711,8 @@
         "owner"
       ],
       "related": [
-        "later-title"
+        "later-title",
+        "pyq-tribal"
       ]
     },
     "feeding": {
@@ -4765,7 +5720,8 @@
         "later-title"
       ],
       "related": [
-        "owner"
+        "owner",
+        "pyq-tribal"
       ]
     },
     "lis": {
@@ -4778,32 +5734,49 @@
       "direct": [],
       "related": [
         "owner",
-        "later-title"
+        "later-title",
+        "pyq-tribal"
       ]
     },
     "part-performance": {
       "direct": [
-        "possess"
+        "possess",
+        "pyq-no-possession"
       ],
-      "related": []
+      "related": [
+        "pyq-unregistered-sale",
+        "pyq-crops",
+        "pyq-public-way"
+      ]
     },
     "sale": {
-      "direct": [],
+      "direct": [
+        "pyq-unregistered-sale"
+      ],
       "related": [
-        "possess"
+        "possess",
+        "pyq-no-possession",
+        "pyq-crops",
+        "pyq-public-way"
       ]
     },
     "buyer-seller": {
-      "direct": [],
+      "direct": [
+        "pyq-public-way"
+      ],
       "related": [
-        "possess"
+        "possess",
+        "pyq-no-possession",
+        "pyq-unregistered-sale",
+        "pyq-crops"
       ]
     },
     "mortgage": {
       "direct": [],
       "related": [
         "conditional",
-        "clog"
+        "clog",
+        "pyq-mortgage-heirs"
       ]
     },
     "conditional-sale": {
@@ -4811,12 +5784,14 @@
         "conditional"
       ],
       "related": [
-        "clog"
+        "clog",
+        "pyq-mortgage-heirs"
       ]
     },
     "redemption": {
       "direct": [
-        "clog"
+        "clog",
+        "pyq-mortgage-heirs"
       ],
       "related": [
         "conditional"
@@ -4826,57 +5801,66 @@
       "direct": [],
       "related": [
         "conditional",
-        "clog"
+        "clog",
+        "pyq-mortgage-heirs"
       ]
     },
     "marshalling": {
       "direct": [],
       "related": [
         "conditional",
-        "clog"
+        "clog",
+        "pyq-mortgage-heirs"
       ]
     },
     "subrogation": {
       "direct": [],
       "related": [
         "conditional",
-        "clog"
+        "clog",
+        "pyq-mortgage-heirs"
       ]
     },
     "charge": {
       "direct": [],
       "related": [
         "conditional",
-        "clog"
+        "clog",
+        "pyq-mortgage-heirs"
       ]
     },
     "lease": {
       "direct": [],
       "related": [
-        "merger"
+        "merger",
+        "pyq-lease-structure"
       ]
     },
     "lessor-lessee": {
       "direct": [],
       "related": [
-        "merger"
+        "merger",
+        "pyq-lease-structure"
       ]
     },
     "determination": {
       "direct": [
-        "merger"
+        "merger",
+        "pyq-lease-structure"
       ],
       "related": []
     },
     "tenancies": {
       "direct": [],
       "related": [
-        "merger"
+        "merger",
+        "pyq-lease-structure"
       ]
     },
     "gift": {
       "direct": [
-        "accepted-gift"
+        "accepted-gift",
+        "pyq-refused-gift"
       ],
       "related": [
         "elect"
@@ -4886,21 +5870,24 @@
       "direct": [],
       "related": [
         "elect",
-        "accepted-gift"
+        "accepted-gift",
+        "pyq-refused-gift"
       ]
     },
     "onerous": {
       "direct": [],
       "related": [
         "elect",
-        "accepted-gift"
+        "accepted-gift",
+        "pyq-refused-gift"
       ]
     },
     "mortis": {
       "direct": [],
       "related": [
         "elect",
-        "accepted-gift"
+        "accepted-gift",
+        "pyq-refused-gift"
       ]
     },
     "exchange": {
@@ -4916,10 +5903,14 @@
       "related": []
     },
     "easement": {
-      "direct": [],
+      "direct": [
+        "pyq-way-transfer",
+        "pyq-obstruction"
+      ],
       "related": [
         "way",
-        "right-of-way"
+        "right-of-way",
+        "pyq-coowner-release"
       ]
     },
     "necessity": {
@@ -4927,7 +5918,10 @@
         "way"
       ],
       "related": [
-        "right-of-way"
+        "right-of-way",
+        "pyq-way-transfer",
+        "pyq-obstruction",
+        "pyq-coowner-release"
       ]
     },
     "prescription": {
@@ -4935,14 +5929,21 @@
         "right-of-way"
       ],
       "related": [
-        "way"
+        "way",
+        "pyq-way-transfer",
+        "pyq-obstruction",
+        "pyq-coowner-release"
       ]
     },
     "extinction": {
-      "direct": [],
+      "direct": [
+        "pyq-coowner-release"
+      ],
       "related": [
         "way",
-        "right-of-way"
+        "right-of-way",
+        "pyq-way-transfer",
+        "pyq-obstruction"
       ]
     },
     "licence": {
@@ -4950,7 +5951,11 @@
       "related": [
         "merger",
         "way",
-        "right-of-way"
+        "right-of-way",
+        "pyq-way-transfer",
+        "pyq-obstruction",
+        "pyq-lease-structure",
+        "pyq-coowner-release"
       ]
     }
   }

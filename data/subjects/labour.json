@@ -1869,6 +1869,196 @@
       "section": "id33",
       "case": "jaipur",
       "analysis": "Under legacy Section 33(2)(b), approval requirement where applicable is mandatory; absent approval dismissal is inoperative."
+    },
+    {
+      "id": "pyq-gov-reference",
+      "title": "A State refers a dispute about allowances and permanent posts in a Central Government company with 1,000 workers. Is it the proper authority?",
+      "facts": "A State refers a dispute about allowances and permanent posts in a Central Government company with 1,000 workers. Is it the proper authority?",
+      "topic": "reference",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Verify the Central shareholding and whether the undertaking is a central public sector undertaking or otherwise within the central categories. Incorporation under the Companies Act, the headcount and the subject of the allowances do not settle jurisdiction. If the company qualifies as centrally owned under section 2(a), the Central Government is appropriate and the State reference is vulnerable. Otherwise examine the residual State category."
+    },
+    {
+      "id": "pyq-retrench-order",
+      "title": "Ten workers are retrenched out of seniority order. Is the selection valid?",
+      "facts": "Ten workers are retrenched out of seniority order. Is the selection valid?",
+      "topic": "retrenchment",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Compare seniority among workers in the same category, confirm the termination was retrenchment, and ask for the recorded reason for retaining juniors. Establishing notice and compensation under section 25F does not decide this separate issue. Unexplained departure can invalidate the selection. A relevant, recorded reason or applicable agreement can justify a different order."
+    },
+    {
+      "id": "pyq-conciliation-strike",
+      "title": "Workers at a shoe factory strike during conciliation. Does the employer’s objection make the strike illegal?",
+      "facts": "Workers at a shoe factory strike during conciliation. Does the employer’s objection make the strike illegal?",
+      "topic": "strike",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Identify the forum, dates, service classification and any binding settlement or reference. Ordinary shoe manufacture is not shown to be a public utility. Informal talks or officer conciliation in an ordinary establishment do not alone trigger the historical board bar. A statutory prohibition, if proved, makes the strike illegal under section 24. The employer’s declaration alone is insufficient. The Industrial Relations Code has a different, wider notice regime."
+    },
+    {
+      "id": "pyq-water-fines",
+      "title": "The Bangalore Water Supply Board fines workers for misconduct. Is it an industry and may it deduct the fines?",
+      "facts": "The Bangalore Water Supply Board fines workers for misconduct. Is it an industry and may it deduct the fines?",
+      "topic": "industry",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Under the historical Payment of Wages Act section 8, check coverage, an approved and notified act or omission, opportunity to explain, the statutory cap and records. A pending labour dispute may add restrictions under section 33 of the ID Act depending on its connection with the charge. The Board qualifies under the historical industry test. Recovery requires a lawful ground and procedure. Industry status alone does not authorise deduction."
+    },
+    {
+      "id": "pyq-promotion",
+      "title": "A clerk claims promotion on merit and management refuses. Can the clerk alone raise an industrial dispute?",
+      "facts": "A clerk claims promotion on merit and management refuses. Can the clerk alone raise an industrial dispute?",
+      "topic": "dispute",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "The clerk remains employed. Promotion is a service condition, but section 2A does not extend to every individual grievance. Check whether a union or a sufficient body of fellow workmen has adopted the claim, and what service rules govern promotion. Without espousal, the stated individual claim ordinarily fails as an industrial dispute. Espousal opens an adjudicatory route and does not guarantee promotion."
+    },
+    {
+      "id": "pyq-gardeners",
+      "title": "Assembly gardeners are refused union registration as domestic staff. Is the refusal justified?",
+      "facts": "Assembly gardeners are refused union registration as domestic staff. Is the refusal justified?",
+      "topic": "registration",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "An Assembly campus and a private household serve different functions. Ascertain the employer, the actual work and whether the gardeners form part of a separately organised service or purely domestic establishment. A government address by itself does not decide the issue. The household precedent supports refusal only if its material facts apply. Gardeners in a qualifying organised undertaking who satisfy registration requirements may challenge a blanket refusal."
+    },
+    {
+      "id": "pyq-union-funds",
+      "title": "Seven members and the secretary sign dissolution notice. The rules say nothing about funds. May the Registrar refuse distribution?",
+      "facts": "Seven members and the secretary sign dissolution notice. The rules say nothing about funds. May the Registrar refuse distribution?",
+      "topic": "amalgamation",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Verify receipt within fourteen days and registration. Once dissolution takes effect, silence activates the statutory direction to divide the funds among members in the prescribed manner. It is not a ground for leaving the fund undistributed. The Registrar should administer distribution in the prescribed manner after accounting for liabilities. The members need not invent a distribution clause."
+    },
+    {
+      "id": "pyq-fixed-term",
+      "title": "A three-year appointment expires and the employer declines renewal. Can workers claim reinstatement as retrenched workers?",
+      "facts": "A three-year appointment expires and the employer declines renewal. Can workers claim reinstatement as retrenched workers?",
+      "topic": "retrenchment",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Read the agreement and compare actual service with its dates. No separate dismissal order is needed for genuine expiry. Repeated artificial breaks, premature removal outside the contract or an arrangement concealing continuing posts may undermine the employer’s case. Genuine expiry does not give an automatic claim to retrenchment relief or continuity. A sham or different mode of termination can be challenged on evidence."
+    },
+    {
+      "id": "pyq-union-conviction",
+      "title": "Can a union leader hold office five or seven years after release from imprisonment for an offence involving moral turpitude?",
+      "facts": "Can a union leader hold office five or seven years after release from imprisonment for an offence involving moral turpitude?",
+      "topic": "rights",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Count from release, not conviction or sentence. After five full years the waiting period has expired. In the Burma variant also check whether the convicting court fell within the statutory words “court in India” at the material time. After the stated five or seven full years the time bar is spent. Check age, union rules and any independent disqualification."
+    },
+    {
+      "id": "pyq-strike-notice",
+      "title": "A union gives strike notice and management objects. Can management veto the strike?",
+      "facts": "A union gives strike notice and management objects. Can management veto the strike?",
+      "topic": "strike",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Determine whether the service is a public utility, whether board or adjudication proceedings are pending and whether a binding settlement covers the matter. The union may use conciliation to resolve demands and check the legality of any proposed action. Management’s objection is no statutory veto. Notice alone cannot legalise a strike on a prohibited date."
+    },
+    {
+      "id": "pyq-defamation",
+      "title": "Does union immunity protect defamatory allegations made at a wage protest?",
+      "facts": "Does union immunity protect defamatory allegations made at a wage protest?",
+      "topic": "rights",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "A wage dispute explains the protest but does not automatically immunise a defamatory factual allegation. Identify the words, publication, persons responsible and any defence such as truth or privilege under the applicable law. Union liability also depends on agency and the statutory conditions. The employer may pursue a properly founded action. Neither a protest nor the mere filing of an action establishes liability."
+    },
+    {
+      "id": "pyq-pens",
+      "title": "Bank employees sit at their desks but collectively refuse to write. Is this a strike?",
+      "facts": "Bank employees sit at their desks but collectively refuse to write. Is this a strike?",
+      "topic": "strike",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "A coordinated refusal to use pens stops the employees’ ordinary work, unlike merely slowing production. Check the bank’s relevant public-utility status and applicable notification, notice, dates, pending proceedings and any binding settlement. The conduct can be a pen-down strike. Illegality depends on breach of a statutory restriction and cannot be inferred merely from remaining on the premises."
+    },
+    {
+      "id": "pyq-research",
+      "title": "Is a textile research association serving member businesses an industry?",
+      "facts": "Is a textile research association serving member businesses an industry?",
+      "topic": "industry",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "The institute employs staff to improve textile techniques for its members’ businesses. Research is the service delivered. Its scientific character does not place the activity outside industry. The institute qualifies on these facts under the historical law. Purely sovereign activity would require a different analysis."
+    },
+    {
+      "id": "pyq-subscription",
+      "title": "A worker refuses a union’s annual subscription of ₹10 but claims automatic membership. Is the claim sound?",
+      "facts": "A worker refuses a union’s annual subscription of ₹10 but claims automatic membership. Is the claim sound?",
+      "topic": "registration",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Ascertain the worker’s category and the rules. ₹10 met the former minima of ₹1 or ₹3 for the first two categories but fell short of the ₹12 minimum for other workers under the amended Act. A defect should be raised with the Registrar or proper forum. Employment alone does not confer membership. Neither a challenge to the rules nor a defective rate creates a personal exemption from lawful admission and payment requirements."
+    },
+    {
+      "id": "pyq-absence",
+      "title": "After five years’ absence, a worker’s name is struck off the muster roll. Is retrenchment compensation due?",
+      "facts": "After five years’ absence, a worker’s name is struck off the muster roll. Is retrenchment compensation due?",
+      "topic": "retrenchment",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Five years away is strong evidence to investigate. Examine sanctioned leave, communications, standing orders, notice and any opportunity to explain. D.K. Yadav v J.M.A. Industries illustrates why automatic striking-off clauses cannot bypass fairness. Neither compensation nor its denial follows from the register entry alone. The employer should establish the true ground, fair procedure and the worker's service record."
+    },
+    {
+      "id": "pyq-school",
+      "title": "A school dismisses a teacher and a bus driver after the same strike. Can both invoke industrial dispute remedies?",
+      "facts": "A school dismisses a teacher and a bus driver after the same strike. Can both invoke industrial dispute remedies?",
+      "topic": "workman",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "The teacher’s main duty is instruction. The driver performs skilled or operational work and ordinarily qualifies unless an exclusion applies. Participation in an illegal strike concerns misconduct and relief, not occupational classification. The driver can normally invoke the individual dismissal route. The teacher must look to applicable education, service or contractual remedies. Neither classification itself decides whether dismissal was justified."
+    },
+    {
+      "id": "pyq-officer-union",
+      "title": "Can IAS, IPS or judicial officers obtain registration of their service association as a trade union?",
+      "facts": "Can IAS, IPS or judicial officers obtain registration of their service association as a trade union?",
+      "topic": "registration",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Judicial adjudication, policing and core administration are sovereign service functions. Examine the officers’ actual cadre, service or conduct rules and any special constitutional restrictions applicable to police. Do not assume all public-sector workers share that status. Such officers may have a service association under applicable rules. An association of officers performing the stated sovereign functions does not thereby qualify for industrial trade-union registration."
+    },
+    {
+      "id": "pyq-layoff-pay",
+      "title": "Management withholds regular salary during lay-off. Are the workers entitled to payment?",
+      "facts": "Management withholds regular salary during lay-off. Are the workers entitled to payment?",
+      "topic": "layoff",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "Check the establishment’s coverage, attendance for work, any suitable alternative employment, duration and agreement, and the special prior-permission rules where applicable. An unlawful lay-off may have different wage consequences. Full salary does not automatically follow a lawful lay-off. Denying compensation that is due can be challenged. An unfair labour practice requires facts meeting a separate statutory description."
+    },
+    {
+      "id": "pyq-extend-reference",
+      "title": "May the government add other steel establishments to a pending industrial reference even though no dispute exists there?",
+      "facts": "May the government add other steel establishments to a pending industrial reference even though no dispute exists there?",
+      "topic": "reference",
+      "case": null,
+      "section": null,
+      "source": "Previous-year paper",
+      "analysis": "The common industry is relevant, but the government must form the statutory opinion that the other establishments may be affected. Verify similarity, timing and connection with the original issues. A separate dispute in each added establishment was expressly unnecessary. A properly supported addition before the award is valid. An unrelated industry or a post-award addition falls outside this power."
     }
   ],
   "note": "AU syllabus pp. 48–50; assignments p. 2; mid-sems pp. 3–4. Historical exam provisions explicitly labelled: Trade Unions Act 1926, Standing Orders Act 1946 and ID Act 1947 repealed effective 21 Nov 2025; IRC 2020 s104 savings and transitional arrangements apply. Source: Gazette S.O. 465(E), 2 Feb 2026, https://egazette.gov.in/WriteReadData/2026/269764.pdf ; updated code https://indiacode.gov.in/server/api/core/bitstreams/3445e64d-acb1-432d-9684-028ab37cb788/content . Check applicable rules and dates."

@@ -1,0 +1,32 @@
+# PDF page | one token per printed question in order. An asterisk uses the matching .refs entry.
+# Prefix qNN is an internal question, # refers to a worked problem, and bare IDs are topics. Plus joins companion answers.
+1|transfer buyer-seller lease * actionable+#assignment-debt q06 q12 revocation transfer+q07 q18 q01+q13 q25 * * * #litigation
+2|property-types q23 unborn q04 * property-types gift q26 fraud redemption+#clog q08 * easement+necessity+prescription * * * *
+3|vested q22 onerous mortgage q17 q21 q20 licence mortgagee q07 q24 q09 * * * *
+4|q16 property-types q11 q05 q10 q03 q06 tenancies onerous q18 q24 lis q02 * * * *
+5|q03 q15 q04 easement fraud property-types * marshalling onerous transfer+q07 q19 * q01 * * * *
+6|q03 q23 redemption property-types q09 mortis q14 q12 conditions q18 unborn q19 q01 #vesting * * *
+7|* q09 q21 * * * q04 q11 * * q19 q01 * * * *
+8|* q06 q09 q20 q17 * q11 machinery lockout * q07 q01 * * * * *
+9|q09 q23 enquiry welfare q17 q04 q22 q03 q26+q08 * q01 machinery * * * #dismiss+#retrench-prob
+10|q16 * q09 lockout welfare q10 q15 * q03 q18 * q01 q08 * * * *
+11|q06 standing dispute q16 q12 q24 q05 * q10 * q26 q02 machinery #strike-wage * * *
+12|q10 q14 q03 q13 q24 q05 amalgamation q04 * q25 * q01 q26 * * * *
+13|q04 q12 q09 international q11 q18 q06 q23 intro+literal q07 constitutional legislation+punishment * * * *
+14|q17 repeal q26 * internal q04 * codifying * jurisdiction+international q08 q02 prevent * * * *
+15|q04 q09 q12 q11 q24 q06 q13 international internal q01 literal+harmonious q18 * * * *
+16|q14 q20 waiver q09 q15 retrospective q06 q11 golden q26+literal mischief stare punishment * * * #safeguards
+17|pith q03 q13 q05 q04 residuary * penal legislation q26 q08+penal q19 intro+restraint * * #safeguards *
+18|q20 q13 q25 q09 q22 punishment q06 legislation q23 intro+literal q07+constitutional q25 q01 * * * *
+19|q12 q15 merger q03 winding audit q24 q23 q18 q25 q26 oppression * * * *
+20|prospectus * q21 q06 * * q22 preinc * * q01 * veil * #pre-contract * *
+21|unregistered directors * * winding q03 q20 q12 q01+q18 transfer veil * * * #misstate *
+22|q09 q13 prospectus q11 * q06 * * managerial q19+forms * * q08 * * * *
+23|q05 q16 q15 q09 transfer managerial q11 * q10 q18 * q07 allotment #loan-prob * moa *
+24|audit q04 * q03 q13 unregistered investigation q14 majority+oppression veil q01 moa q02 majority * * *
+25|* * q12 q22 hearing q04 q13 q11 * q07 delegation+excessive discretion * * * *
+26|discretion tort q09 hearing laches q10 delegation q04 q20 delegation+excessive q07+hearing q19 * q01 * * #promise *
+27|lokpal * review bias tort q21 tribunal rti q07 delegation+excessive q23 q08 * * * *
+28|q10 q08 * * tribunal * lokpal delegation q11 q08 q24 * q07 #damage * * *
+29|quo laches q05 vigilance * q14 q10 q06 q17 q18 q01 discretion q02 * * * *
+30|q03 q04 q13 quasijudicial q14 inquiry bias q10 vigilance q07 quasijudicial q08 q18 * * * *
