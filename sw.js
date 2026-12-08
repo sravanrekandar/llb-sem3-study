@@ -5,7 +5,7 @@ const shellCache = 'sem3-study:shell:v1:' + root;
 const audioCache = 'sem3-study:recordings:' + root;
 const atRoot = path => new URL(path, root).href;
 const index = atRoot('index.html');
-const shellFiles = ['index.html', 'assets/style.css', 'assets/app.js', 'assets/answers.js', 'assets/audio.js', 'assets/offline.js'];
+const shellFiles = ['index.html', 'assets/style.css', 'assets/app.js', 'assets/case-briefs.js', 'assets/answers.js', 'assets/audio.js', 'assets/offline.js'];
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {

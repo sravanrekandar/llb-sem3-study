@@ -763,23 +763,26 @@
   "cases": [
     {
       "id": "anand",
-      "title": "Anand Behera v. State of Orissa",
+      "title": "Ananda Behera v. State of Orissa",
       "year": 1955,
       "court": "Supreme Court of India",
-      "facts": "Rights to catch and carry away fish from a lake were granted orally.",
-      "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 3",
-      "judgment": "The claimed right was treated as a benefit arising out of land requiring registration.",
-      "ratio": "Profit a prendre may constitute immovable property.",
+      "facts": "Behera paid for future fishing rights in Chilka Lake under an oral grant.",
+      "foundation": "General Clauses Act, section 3(26), and Transfer of Property Act, sections 3 and 54.",
+      "judgment": "The oral sale passed no title to the fishing rights. The petition failed.",
+      "ratio": "The right to enter and take fish is a benefit arising from land.",
       "relevance": "Transfer of property and competence; Kinds of property and notice",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Anand Behera v. State of Orissa 1955 judgment",
+      "otherDescription": "The receipt recorded payment. Section 54 required a registered instrument to sell this right.",
+      "verification": "Checked against [1955] 2 SCR 919, pp. 921–924.",
+      "sourceQuery": "Ananda Behera v. State of Orissa 1955 judgment",
       "relatedSections": [
-        "s3"
+        "s3",
+        "s54"
       ],
       "foundationSections": [
-        "s3"
-      ]
+        "s3",
+        "s54"
+      ],
+      "caseId": "ananda-behera-v-state-of-orissa"
     },
     {
       "id": "shantabai",
@@ -788,18 +791,19 @@
       "court": "Supreme Court of India",
       "facts": "A document granted rights to enter forest land and cut trees over an extended term.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 3",
-      "judgment": "The Court distinguished standing timber from rights in growing trees and considered registration.",
-      "ratio": "Nature and duration of rights determine whether they are immovable property.",
+      "judgment": "The unregistered grant gave Shantabai no enforceable interest in the forest against the State.",
+      "ratio": "An enduring right to take produce from another’s land can be an interest in immovable property. The nature of the trees, intended severance and duration of the grant matter.",
       "relevance": "Kinds of property and notice",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Shantabai v. State of Bombay 1958 judgment",
       "relatedSections": [
         "s3"
       ],
       "foundationSections": [
         "s3"
-      ]
+      ],
+      "caseId": "shantabai-v-state-of-bombay"
     },
     {
       "id": "jumma",
@@ -808,11 +812,11 @@
       "court": "Supreme Court of India",
       "facts": "Transferors purported to sell property as owners before acquiring an interest by succession.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 6; Transfer of Property Act, 1882 Section 43",
-      "judgment": "The Court allowed Section 43 to operate if the statutory requirements were met.",
-      "ratio": "Section 43 can feed a later-acquired interest despite Section 6(a), where transfer was of represented ownership.",
+      "judgment": "The purchaser could claim the title the sellers later acquired because he had relied on their representation of present ownership.",
+      "ratio": "Section 6(a) bars a transfer of a mere chance of succession. Section 43 lets a buyer who relied on a representation of present authority elect to take a later-acquired interest while the contract subsists.",
       "relevance": "Property which cannot be transferred; Feeding grant by estoppel",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Jumma Masjid, Mercara v. Kodimaniandra Deviah 1962 judgment",
       "relatedSections": [
         "s6",
@@ -821,20 +825,21 @@
       "foundationSections": [
         "s6",
         "s43"
-      ]
+      ],
+      "caseId": "jumma-masjid-mercara-v-kodimaniandra-deviah"
     },
     {
       "id": "tagore",
       "title": "Tagore v. Tagore",
       "year": 1872,
-      "court": "Privy Council",
-      "facts": "A Hindu testator attempted to create successive estates unknown to Hindu law.",
+      "court": "Judicial Committee of the Privy Council",
+      "facts": "Prosonocoomar Tagore made a will directing a succession of male beneficiaries to hold his property.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 13; Transfer of Property Act, 1882 Section 14",
-      "judgment": "The novel estates were not recognised.",
-      "ratio": "Transfers to unborn persons and successive estates must conform to legally permitted interests.",
+      "judgment": "The Privy Council recognised the first beneficiary’s valid life interest but rejected the attempted chain of estates unknown to that law.",
+      "ratio": "Under the law then applicable, a will could not create a novel hereditary estate. The invalid later limitations had to be distinguished from the valid gift to an existing beneficiary.",
       "relevance": "Property which cannot be transferred; Restraint on alienation and enjoyment; Transfer to unborn person; Rule against perpetuity",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Tagore v. Tagore 1872 judgment",
       "relatedSections": [
         "s13",
@@ -843,20 +848,21 @@
       "foundationSections": [
         "s13",
         "s14"
-      ]
+      ],
+      "caseId": "tagore-v-tagore"
     },
     {
       "id": "sopher",
       "title": "Sopher v. Administrator-General of Bengal",
       "year": 1944,
-      "court": "Privy Council",
-      "facts": "A testamentary disposition created successive interests for unborn beneficiaries.",
+      "court": "Judicial Committee of the Privy Council",
+      "facts": "Sopher’s will gave his widow income and arranged further life interests for his children.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 13; Transfer of Property Act, 1882 Section 14",
-      "judgment": "The disposition was tested against the rule requiring the entire remaining interest.",
-      "ratio": "An unborn beneficiary must receive the whole remaining interest under the analogous testamentary rule.",
+      "judgment": "The Privy Council held that the limitations in favour of the unborn grandchildren failed.",
+      "ratio": "For a testamentary gift to an unborn person following a prior interest, section 113 requires the whole remaining interest. Read the conditions and gifts over as well as the word “absolutely”.",
       "relevance": "Transfer to unborn person; Rule against perpetuity",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Sopher v. Administrator-General of Bengal 1944 judgment",
       "relatedSections": [
         "s13",
@@ -865,21 +871,22 @@
       "foundationSections": [
         "s13",
         "s14"
-      ]
+      ],
+      "caseId": "sopher-v-administrator-general-of-bengal"
     },
     {
       "id": "rajes",
       "title": "Rajes Kanta Roy v. Santi Debi",
-      "year": 1957,
+      "year": 1956,
       "court": "Supreme Court of India",
-      "facts": "A trust deed postponed enjoyment of interests until debts were discharged.",
+      "facts": "Rajes Kanta Roy’s father put the family property into a trust, allotted identified property to his sons and directed that income first discharge debts.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 19; Transfer of Property Act, 1882 Section 21",
-      "judgment": "The Court construed the instrument as creating vested interests.",
-      "ratio": "Postponement of enjoyment alone does not make an interest contingent.",
+      "judgment": "The interest vested despite deferred enjoyment and could therefore be reached in execution.",
+      "ratio": "Read the instrument as a whole. An existing entitlement with possession postponed is vested. An entitlement dependent on an uncertain condition may be contingent.",
       "relevance": "Vested and contingent interests; Condition precedent and subsequent",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Rajes Kanta Roy v. Santi Debi 1957 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Rajes Kanta Roy v. Santi Debi 1956 judgment",
       "relatedSections": [
         "s19",
         "s21"
@@ -887,67 +894,71 @@
       "foundationSections": [
         "s19",
         "s21"
-      ]
+      ],
+      "caseId": "rajes-kanta-roy-v-santi-debi"
     },
     {
       "id": "codrington",
       "title": "Codrington v. Codrington",
       "year": 1875,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "A beneficiary asserted rights inconsistent with a testamentary disposition conferring benefits.",
+      "court": "House of Lords",
+      "facts": "Helen Jane Codrington claimed benefits under her marriage settlement.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 35",
-      "judgment": "The equitable obligation to elect was recognised.",
-      "ratio": "A beneficiary cannot both accept a benefit and defeat the same instrument's inconsistent disposition.",
+      "judgment": "The House of Lords upheld the requirement that she elect.",
+      "ratio": "Where one instrument purports to dispose of a person’s property and confers a benefit on that person, equity may require an election between inconsistent rights.",
       "relevance": "Doctrine of election",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Codrington v. Codrington 1875 judgment",
       "relatedSections": [
         "s35"
       ],
       "foundationSections": [
         "s35"
-      ]
+      ],
+      "caseId": "codrington-v-codrington"
     },
     {
       "id": "cbeep",
-      "title": "C. Beepathuma v. Velasari Shankaranarayana Kadambolithaya",
-      "year": 1965,
+      "title": "C. Beepathumma v. V.S. Kadambolithaya",
+      "year": 1963,
       "court": "Supreme Court of India",
-      "facts": "Parties sought to accept benefits while disputing obligations under a transaction.",
+      "facts": "Beepathumma and other successors held interests on the mortgagee’s side of an old usufructuary mortgage.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 35",
-      "judgment": "The Court applied the doctrine of election.",
-      "ratio": "One who accepts a benefit under an instrument must accept its accompanying burden where election applies.",
+      "judgment": "The Supreme Court upheld the application of election to the disputed mortgage share.",
+      "ratio": "A person who elects to take a benefit under an instrument cannot reject the accompanying terms necessary to the same transaction. Successors claiming through that interest take it subject to that election.",
       "relevance": "Doctrine of election",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "C. Beepathuma v. Velasari Shankaranarayana Kadambolithaya 1965 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "C. Beepathumma v. V.S. Kadambolithaya 1963 judgment",
       "relatedSections": [
         "s35"
       ],
       "foundationSections": [
         "s35"
-      ]
+      ],
+      "caseId": "c-beepathumma-v-v-s-kadambolithaya"
     },
     {
       "id": "ramcoomar",
       "title": "Ramcoomar Koondoo v. Macqueen",
       "year": 1872,
-      "court": "Privy Council",
+      "court": "Judicial Committee of the Privy Council",
       "facts": "A real owner allowed another to appear as owner and a purchaser dealt with that apparent owner.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 41",
-      "judgment": "Equity protected a purchaser meeting the requisite conditions.",
-      "ratio": "A real owner who permits apparent ownership may be estopped against a bona fide purchaser after inquiry.",
+      "judgment": "The Privy Council allowed the purchasers’ appeal. The person asserting the concealed title failed to show facts sufficient to displace the good-faith purchase for value.",
+      "ratio": "Where a real owner allows another to appear as owner, a purchaser for value may be protected unless aware of the true title or put on inquiry by the circumstances.",
       "relevance": "Covenants and acquiescence; Transfer by ostensible owner",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Ramcoomar Koondoo v. Macqueen 1872 judgment",
       "relatedSections": [
         "s41"
       ],
       "foundationSections": [
         "s41"
-      ]
+      ],
+      "caseId": "ramcoomar-koondoo-v-macqueen"
     },
     {
       "id": "hardev",
@@ -956,11 +967,11 @@
       "court": "Supreme Court of India",
       "facts": "A disputed transfer was challenged on the basis of the transferor's title and representations.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 41; Transfer of Property Act, 1882 Section 43",
-      "judgment": "The Court distinguished protection under Sections 41 and 43.",
-      "ratio": "Sections 41 and 43 operate on different prerequisites; establish each element separately.",
+      "judgment": "The Supreme Court dismissed the appeal. A sale during litigation remained subordinate to its outcome, but was not void for that reason.",
+      "ratio": "Section 41 and section 43 have distinct conditions. Failure under section 41 does not automatically defeat reliance on a representation of title under section 43.",
       "relevance": "Transfer by ostensible owner; Feeding grant by estoppel",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Hardev Singh v. Gurmail Singh 2007 judgment",
       "relatedSections": [
         "s41",
@@ -969,120 +980,126 @@
       "foundationSections": [
         "s41",
         "s43"
-      ]
+      ],
+      "caseId": "hardev-singh-v-gurmail-singh"
     },
     {
       "id": "bellamy",
       "title": "Bellamy v. Sabine",
       "year": 1857,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "An interest was transferred while litigation over property was pending.",
+      "court": "Court of Chancery",
+      "facts": "John Bellamy claimed a lien on land that Sabine had acquired under family transactions.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 52",
-      "judgment": "The transferee was bound by the outcome of the litigation.",
-      "ratio": "Lis pendens rests on necessity of effective adjudication, not actual notice.",
+      "judgment": "The court distinguished the decree in the pending suit from the separate lien.",
+      "ratio": "A person taking from a party during a property suit is bound by its result so that judgment remains effective. Pendency does not give constructive notice of every collateral claim mentioned in the record.",
       "relevance": "Lis pendens",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Bellamy v. Sabine 1857 judgment",
       "relatedSections": [
         "s52"
       ],
       "foundationSections": [
         "s52"
-      ]
+      ],
+      "caseId": "bellamy-v-sabine"
     },
     {
       "id": "jayaram",
       "title": "Jayaram Mudaliar v. Ayyaswami",
       "year": 1972,
       "court": "Supreme Court of India",
-      "facts": "Rights in property were asserted through dealings during pending litigation.",
+      "facts": "Jayaram Mudaliar bought property affected by litigation for partition of a joint family estate.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 52",
-      "judgment": "The Court explained why litigation must bind persons claiming through parties.",
-      "ratio": "A pendente lite transferee takes subject to the result of litigation.",
+      "judgment": "The Supreme Court dismissed the purchaser’s appeal. Rights taken from a party during the suit remained subject to the partition.",
+      "ratio": "Lis pendens keeps transfers by litigants subordinate to the decree. A sale enforcing an independent pre-existing charge must be examined on the footing of that charge.",
       "relevance": "Lis pendens",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Jayaram Mudaliar v. Ayyaswami 1972 judgment",
       "relatedSections": [
         "s52"
       ],
       "foundationSections": [
         "s52"
-      ]
+      ],
+      "caseId": "jayaram-mudaliar-v-ayyaswami"
     },
     {
       "id": "thomson",
       "title": "Thomson Press (India) Ltd. v. Nanak Builders & Investors Pvt. Ltd.",
       "year": 2013,
       "court": "Supreme Court of India",
-      "facts": "Property was purchased during a specific performance suit.",
+      "facts": "Nanak Builders sued to enforce an agreement to buy land.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 52",
-      "judgment": "The transferee could be impleaded but remained bound by the outcome.",
-      "ratio": "A pendente lite sale is not automatically void; it is subordinate to the decree.",
+      "judgment": "The Supreme Court allowed Thomson to be added with limits on the defences it could raise.",
+      "ratio": "A transfer pendente lite is subordinate to the decree. A court may add the transferee where that helps resolve the dispute, while preserving the original parties’ rights.",
       "relevance": "Lis pendens",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Thomson Press (India) Ltd. v. Nanak Builders & Investors Pvt. Ltd. 2013 judgment",
       "relatedSections": [
         "s52"
       ],
       "foundationSections": [
         "s52"
-      ]
+      ],
+      "caseId": "thomson-press-india-ltd-v-nanak-builders-and-investors-pvt-ltd"
     },
     {
       "id": "craig",
       "title": "Musahar Sahu v. Hakim Lal",
       "year": 1915,
-      "court": "Privy Council",
-      "facts": "A debtor preferred one creditor over others by a transfer.",
+      "court": "Judicial Committee of the Privy Council",
+      "facts": "Musahar Sahu was a creditor of Kishun Benode.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 53",
-      "judgment": "The preference was not automatically treated as a fraudulent transfer.",
-      "ratio": "A genuine preference is distinct from a transfer intended to defeat or delay creditors.",
+      "judgment": "The Privy Council dismissed Musahar’s appeal. Each deed had to be assessed on its own evidence.",
+      "ratio": "Outside an applicable insolvency avoidance rule, a genuine preference for one creditor does not by itself prove a fraudulent transfer under section 53.",
       "relevance": "Fraudulent transfer",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Musahar Sahu v. Hakim Lal 1915 judgment",
       "relatedSections": [
         "s53"
       ],
       "foundationSections": [
         "s53"
-      ]
+      ],
+      "caseId": "musahar-sahu-v-hakim-lal"
     },
     {
       "id": "nathulal",
       "title": "Nathulal v. Phoolchand",
-      "year": 1970,
+      "year": 1969,
       "court": "Supreme Court of India",
       "facts": "A purchaser in possession sought protection while obligations under an agreement remained outstanding.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 53A",
-      "judgment": "The Court examined readiness and willingness under Section 53A.",
-      "ratio": "Part performance requires compliance or willingness to perform the transferee's obligations.",
+      "judgment": "The Supreme Court upheld Phoolchand’s defence. The buyer was ready and able to pay, while the seller had yet to put the revenue record in order and secure permission.",
+      "ratio": "A transferee invoking section 53A must have performed or be willing to perform his part. A buyer need not complete a step before the seller fulfils a contractual prerequisite.",
       "relevance": "Doctrine of part performance",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Nathulal v. Phoolchand 1970 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Nathulal v. Phoolchand 1969 judgment",
       "relatedSections": [
         "s53a"
       ],
       "foundationSections": [
         "s53a"
-      ]
+      ],
+      "caseId": "nathulal-v-phoolchand"
     },
     {
       "id": "rambhau",
       "title": "Rambhau Namdeo Gajre v. Narayan Bapuji Dhotra",
       "year": 2004,
       "court": "Supreme Court of India",
-      "facts": "Possession was claimed on the basis of part performance and subsequent dealings.",
+      "facts": "Rambhau claimed possession through a man who had agreed to buy land from Narayan’s side.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 53A; Transfer of Property Act, 1882 Section 54",
-      "judgment": "The Court held Section 53A does not convey ownership.",
-      "ratio": "Part performance is a shield for possession, not a source of title.",
+      "judgment": "The Supreme Court dismissed Rambhau’s appeal. Section 53A could protect the first buyer against his own transferor in the proper circumstances.",
+      "ratio": "Part performance can protect qualifying possession against the transferor and persons claiming under him. It does not itself convey ownership to the person in possession.",
       "relevance": "Doctrine of part performance",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Rambhau Namdeo Gajre v. Narayan Bapuji Dhotra 2004 judgment",
       "relatedSections": [
         "s53a",
@@ -1091,21 +1108,22 @@
       "foundationSections": [
         "s53a",
         "s54"
-      ]
+      ],
+      "caseId": "rambhau-namdeo-gajre-v-narayan-bapuji-dhotra"
     },
     {
       "id": "suraj",
       "title": "Suraj Lamp & Industries v. State of Haryana",
-      "year": 2012,
+      "year": 2011,
       "court": "Supreme Court of India",
       "facts": "Property was commonly conveyed through sale agreements, powers of attorney and wills instead of conveyances.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 54; Registration Act, 1908 Section 17(1A)",
-      "judgment": "The Court clarified that such arrangements do not convey title as sales.",
-      "ratio": "A valid conveyance is required for transfer of ownership; genuine agency arrangements are distinct.",
+      "judgment": "The Court held that the package cannot complete a sale or serve as a conveyance of title.",
+      "ratio": "A sale requiring a registered conveyance transfers title through that conveyance. A sale agreement, authority to act and a will have distinct legal effects.",
       "relevance": "Transfer of property and competence; Doctrine of part performance; Sale and agreement to sell",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Suraj Lamp & Industries v. State of Haryana 2012 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Suraj Lamp & Industries v. State of Haryana 2011 judgment",
       "relatedSections": [
         "s54",
         "r17"
@@ -1113,21 +1131,22 @@
       "foundationSections": [
         "s54",
         "r17"
-      ]
+      ],
+      "caseId": "suraj-lamp-and-industries-v-state-of-haryana"
     },
     {
       "id": "narandas",
       "title": "Narandas Karsondas v. S.A. Kamtam",
-      "year": 1977,
+      "year": 1976,
       "court": "Supreme Court of India",
-      "facts": "A mortgagee arranged a sale of mortgaged property before a completed conveyance.",
+      "facts": "Narandas Karsondas was the highest bidder when a mortgagee auctioned a housing society’s property.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 54; Transfer of Property Act, 1882 Section 60",
-      "judgment": "The Court held redemption had not been extinguished merely by the contract of sale.",
-      "ratio": "Agreement to sell creates no interest; redemption survives until legally extinguished.",
+      "judgment": "The Supreme Court upheld redemption. The private power of sale gave rise to a contract with the bidder, but a contract for sale did not itself transfer an interest in the property.",
+      "ratio": "In a sale under the mortgagee’s private power considered here, the right to redeem continues until legally extinguished. A contract for sale alone does not extinguish it.",
       "relevance": "Sale and agreement to sell; Rights and duties of buyer and seller; Mortgage: definition and six kinds; Right of redemption and clog; Mortgagee rights and liabilities",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Narandas Karsondas v. S.A. Kamtam 1977 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Narandas Karsondas v. S.A. Kamtam 1976 judgment",
       "relatedSections": [
         "s54",
         "s60"
@@ -1135,20 +1154,21 @@
       "foundationSections": [
         "s54",
         "s60"
-      ]
+      ],
+      "caseId": "narandas-karsondas-v-s-a-kamtam"
     },
     {
       "id": "kaliaperumal",
       "title": "Kaliaperumal v. Rajagopal",
       "year": 2009,
       "court": "Supreme Court of India",
-      "facts": "A registered sale deed was executed but the purchase price was disputed.",
+      "facts": "Kaliaperumal relied on a registered sale deed from Rajagopal and another vendor.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 54; Transfer of Property Act, 1882 Section 55",
-      "judgment": "The Court examined the parties' intention regarding passing of title.",
-      "ratio": "Payment of entire price is not invariably essential to title passing; intention governs.",
+      "judgment": "The Supreme Court upheld the vendors’ title. Registration usually points towards a completed transfer, but the deed and conduct showed that payment of the balance was a condition precedent.",
+      "ratio": "A sale can be for a price paid or promised. Whether unpaid price prevents title passing depends on the parties’ intention, particularly any condition in the deed.",
       "relevance": "Sale and agreement to sell; Rights and duties of buyer and seller",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Kaliaperumal v. Rajagopal 2009 judgment",
       "relatedSections": [
         "s54",
@@ -1157,101 +1177,106 @@
       "foundationSections": [
         "s54",
         "s55"
-      ]
+      ],
+      "caseId": "kaliaperumal-v-rajagopal"
     },
     {
       "id": "chunchun",
       "title": "Chunchun Jha v. Ebadat Ali",
       "year": 1954,
       "court": "Supreme Court of India",
-      "facts": "A deed appeared to sell property subject to a condition of reconveyance.",
+      "facts": "Chunchun Jha claimed through the original owner's title and sought redemption.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 58",
-      "judgment": "The Court construed the document to distinguish sale with repurchase from mortgage.",
-      "ratio": "For mortgage by conditional sale, the condition must be in the same document; intention is decisive.",
+      "judgment": "The Supreme Court construed the document as a mortgage by conditional sale.",
+      "ratio": "For section 58(c), the condition must appear in the document effecting or purporting to effect the sale. That formal requirement is necessary, but the court must still determine the intention expressed in the instrument.",
       "relevance": "Mortgage: definition and six kinds; Mortgage by conditional sale; Charge versus mortgage",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Chunchun Jha v. Ebadat Ali 1954 judgment",
       "relatedSections": [
         "s58"
       ],
       "foundationSections": [
         "s58"
-      ]
+      ],
+      "caseId": "chunchun-jha-v-ebadat-ali"
     },
     {
       "id": "ganga",
       "title": "Ganga Dhar v. Shankar Lal",
       "year": 1958,
       "court": "Supreme Court of India",
-      "facts": "A mortgage included restrictive redemption terms.",
+      "facts": "Ganga Dhar claimed through a mortgagor whose deed postponed redemption for 85 years and then allowed only a short window to recover the property.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 60",
-      "judgment": "The Court assessed whether the terms were a clog on redemption.",
-      "ratio": "A mortgage cannot contain a term that destroys the right to redeem.",
+      "judgment": "The Supreme Court dismissed the early claim. On the evidence the 85-year postponement was not shown to have been imposed through an unconscionable bargain.",
+      "ratio": "A mortgage cannot destroy the equity of redemption. A long postponement must be assessed in its setting, including whether the lender exploited the borrower’s position.",
       "relevance": "Right of redemption and clog; Mortgagee rights and liabilities",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Ganga Dhar v. Shankar Lal 1958 judgment",
       "relatedSections": [
         "s60"
       ],
       "foundationSections": [
         "s60"
-      ]
+      ],
+      "caseId": "ganga-dhar-v-shankar-lal"
     },
     {
       "id": "noakes",
       "title": "Noakes & Co. v. Rice",
-      "year": 1902,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "A mortgage required a continuing trade tie even after repayment.",
+      "year": 1901,
+      "court": "House of Lords",
+      "facts": "Rice mortgaged the lease of his public house to the brewers Noakes & Co.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 60",
-      "judgment": "The continuing restraint was held invalid.",
-      "ratio": "A collateral advantage cannot improperly fetter redemption after the debt is discharged.",
+      "judgment": "The House of Lords held the continuing restraint unenforceable. Repayment should restore the property mortgaged, a house free to buy elsewhere.",
+      "ratio": "A mortgage term cannot leave the redeemed property subject to a restriction inconsistent with returning the interest originally given as security.",
       "relevance": "Right of redemption and clog",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Noakes & Co. v. Rice 1902 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Noakes & Co. v. Rice 1901 judgment",
       "relatedSections": [
         "s60"
       ],
       "foundationSections": [
         "s60"
-      ]
+      ],
+      "caseId": "noakes-and-co-v-rice"
     },
     {
       "id": "knight",
       "title": "Kreglinger v. New Patagonia Meat and Cold Storage Co.",
-      "year": 1914,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "A loan was accompanied by a commercial option to purchase sheepskins.",
+      "year": 1913,
+      "court": "House of Lords",
+      "facts": "Kreglinger, a firm of wool brokers, lent money to New Patagonia Meat.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 60",
-      "judgment": "The collateral option was upheld on its facts.",
-      "ratio": "Independent collateral advantages may survive if not unfair or inconsistent with redemption.",
+      "judgment": "The House of Lords upheld the continuing buying right. On the terms of this bargain it was a separate commercial advantage, fairly agreed, and it did not interfere with recovery of the security on repayment.",
+      "ratio": "A collateral advantage may survive redemption if it is neither unfair or unconscionable nor a penalty nor inconsistent with the right to redeem.",
       "relevance": "Right of redemption and clog",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Kreglinger v. New Patagonia Meat and Cold Storage Co. 1914 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Kreglinger v. New Patagonia Meat and Cold Storage Co. 1913 judgment",
       "relatedSections": [
         "s60"
       ],
       "foundationSections": [
         "s60"
-      ]
+      ],
+      "caseId": "kreglinger-v-new-patagonia-meat-and-cold-storage-co"
     },
     {
       "id": "ganeshi",
       "title": "Ganeshi Lal v. Joti Pershad",
-      "year": 1953,
+      "year": 1952,
       "court": "Supreme Court of India",
       "facts": "One co-mortgagor redeemed a common mortgage for less than the amount due and sought contribution from the others.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 82; Transfer of Property Act, 1882 Section 92",
-      "judgment": "Applying equitable principles rather than the TPA in that jurisdiction, the Court limited recovery to the others’ proportionate shares of the amount actually paid.",
-      "ratio": "Equitable subrogation secures reimbursement of actual excess payment, not a profit on redemption.",
+      "judgment": "The Supreme Court upheld the Punjab High Court. Contribution depended on each claimant’s share of the amount actually paid.",
+      "ratio": "Equitable subrogation puts a redeeming co-mortgagor in the creditor’s position so far as necessary to reimburse the outlay beyond his own share.",
       "relevance": "Marshalling and contribution; Legal and conventional subrogation",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Ganeshi Lal v. Joti Pershad 1953 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Ganeshi Lal v. Joti Pershad 1952 judgment",
       "relatedSections": [
         "s82",
         "s92"
@@ -1259,7 +1284,8 @@
       "foundationSections": [
         "s82",
         "s92"
-      ]
+      ],
+      "caseId": "ganeshi-lal-v-joti-pershad"
     },
     {
       "id": "associated",
@@ -1268,11 +1294,11 @@
       "court": "Supreme Court of India",
       "facts": "A hotel granted use of rooms for business purposes and disputed tenancy status.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 105; Indian Easements Act, 1882 Section 52",
-      "judgment": "The Court set out tests distinguishing lease and licence.",
-      "ratio": "Intention and creation of an interest matter; exclusive possession is relevant but not conclusive.",
+      "judgment": "S.K. Das and Subba Rao JJ regarded the arrangement as a lease.",
+      "ratio": "The substance and intended legal effect of the arrangement determine lease or licence. Exclusive possession is important evidence. For this rent remedy, the statutory exclusion for hotel rooms independently controlled the outcome.",
       "relevance": "Lease, formalities and licence; Rights and liabilities of lessor and lessee; Licence versus easement",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Associated Hotels of India Ltd. v. R.N. Kapoor 1959 judgment",
       "relatedSections": [
         "s105",
@@ -1281,20 +1307,21 @@
       "foundationSections": [
         "s105",
         "e52"
-      ]
+      ],
+      "caseId": "associated-hotels-of-india-ltd-v-r-n-kapoor"
     },
     {
       "id": "delta",
       "title": "Delta International Ltd. v. Shyam Sundar Ganeriwalla",
       "year": 1999,
       "court": "Supreme Court of India",
-      "facts": "An occupation agreement was disputed as lease or licence.",
+      "facts": "Delta’s side held premises as a tenant and ran a petrol station.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 105; Indian Easements Act, 1882 Section 52",
-      "judgment": "The Court examined the agreement as a whole and parties' intention.",
-      "ratio": "Labels are not decisive; determine whether an interest in property is created.",
+      "judgment": "The Supreme Court held the existing arrangement was a licence and restored the single judge’s order.",
+      "ratio": "Determine from the transaction as a whole whether the parties intended present transfer of a right to enjoy the land. Apparent labels may be tested against the circumstances when camouflage is alleged.",
       "relevance": "Lease, formalities and licence; Licence versus easement",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Delta International Ltd. v. Shyam Sundar Ganeriwalla 1999 judgment",
       "relatedSections": [
         "s105",
@@ -1303,7 +1330,8 @@
       "foundationSections": [
         "s105",
         "e52"
-      ]
+      ],
+      "caseId": "delta-international-ltd-v-shyam-sundar-ganeriwalla"
     },
     {
       "id": "antony",
@@ -1312,91 +1340,95 @@
       "court": "Supreme Court of India",
       "facts": "A lease deed requiring registration was unregistered, but the occupant was inducted and paid rent.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 107",
-      "judgment": "The Court recognised that a periodic tenancy could arise independently of the unregistered deed.",
-      "ratio": "An ineffective long-term lease deed does not necessarily exclude a valid periodic tenancy.",
+      "judgment": "The Supreme Court held that the document could not establish the stipulated five-year lease.",
+      "ratio": "An ineffective written long lease does not exclude a periodic tenancy independently created by possession and payment and acceptance of rent.",
       "relevance": "Lease, formalities and licence; Rights and liabilities of lessor and lessee; Tenancy at will, sufferance and holding over",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Anthony v. K.C. Ittoop & Sons 2000 judgment",
       "relatedSections": [
         "s107"
       ],
       "foundationSections": [
         "s107"
-      ]
+      ],
+      "caseId": "anthony-v-k-c-ittoop-and-sons"
     },
     {
       "id": "bhawanji",
       "title": "Bhawanji Lakhamshi v. Himatlal Jamnadas Dani",
-      "year": 1972,
+      "year": 1971,
       "court": "Supreme Court of India",
-      "facts": "An occupant remained after a lease expired.",
+      "facts": "Bhawanji Lakhamshi and other lessees remained on a Bombay plot after their fixed lease expired.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 116",
-      "judgment": "The Court explained the requirement of landlord assent.",
-      "ratio": "Holding over requires bilateral assent, not mere continued possession.",
+      "judgment": "The Supreme Court rejected that inference on the facts. Remaining in possession under statutory protection explained both occupation and payment.",
+      "ratio": "Holding over under section 116 requires possession after determination and the landlord’s assent to a new relationship. Statutory protection can account for acts otherwise suggestive of assent.",
       "relevance": "Determination of lease; Tenancy at will, sufferance and holding over",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Bhawanji Lakhamshi v. Himatlal Jamnadas Dani 1972 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Bhawanji Lakhamshi v. Himatlal Jamnadas Dani 1971 judgment",
       "relatedSections": [
         "s116"
       ],
       "foundationSections": [
         "s116"
-      ]
+      ],
+      "caseId": "bhawanji-lakhamshi-v-himatlal-jamnadas-dani"
     },
     {
       "id": "shanti",
       "title": "Shanti Prasad Devi v. Shankar Mahto",
       "year": 2005,
       "court": "Supreme Court of India",
-      "facts": "Rent was accepted after a fixed lease expired amid a renewal dispute.",
+      "facts": "Shanti Prasad Devi’s side ran a petrol pump under a fixed lease from Shankar Mahto’s side.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 116",
-      "judgment": "The Court found mere acceptance insufficient in the circumstances to establish renewal.",
-      "ratio": "Holding over depends on assent and contractual circumstances.",
+      "judgment": "The Supreme Court upheld ejectment and rejected the claim for specific performance of renewal.",
+      "ratio": "An agreed renewal procedure and the parties’ conduct govern whether a fresh tenancy arose. Acceptance of rent after expiry does not by itself override an unfulfilled option.",
       "relevance": "Tenancy at will, sufferance and holding over",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Shanti Prasad Devi v. Shankar Mahto 2005 judgment",
       "relatedSections": [
         "s116"
       ],
       "foundationSections": [
         "s116"
-      ]
+      ],
+      "caseId": "shanti-prasad-devi-v-shankar-mahto"
     },
     {
       "id": "pramod",
       "title": "Pramod Kumar Jaiswal v. Bibi Husn Bano",
       "year": 2005,
       "court": "Supreme Court of India",
-      "facts": "A tenant acquired only part of the landlord's interest.",
+      "facts": "Pramod Kumar Jaiswal and other tenants acquired the interests of some, but not all, of their co-owner landlords.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 111",
-      "judgment": "The Court held the tenancy was not extinguished by merger.",
-      "ratio": "Merger requires complete unity of the relevant interests in the same right.",
+      "judgment": "The Supreme Court rejected the tenants’ objection. Other owners still held parts of the reversion, the interest left to the landlord after granting the tenancy.",
+      "ratio": "Merger under section 111(d) requires the whole interests of lessor and lessee in the whole property to vest at the same time in one person in the same right.",
       "relevance": "Determination of lease",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Pramod Kumar Jaiswal v. Bibi Husn Bano 2005 judgment",
       "relatedSections": [
         "s111"
       ],
       "foundationSections": [
         "s111"
-      ]
+      ],
+      "caseId": "pramod-kumar-jaiswal-v-bibi-husn-bano"
     },
     {
       "id": "renikuntla",
       "title": "Renikuntla Rajamma v. K. Sarwanamma",
       "year": 2014,
       "court": "Supreme Court of India",
-      "facts": "A donor executed a registered gift while reserving enjoyment for life.",
+      "facts": "Rajamma executed a registered gift deed in favour of Sarwanamma while reserving enjoyment of the property and its rents for her own lifetime.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 122; Transfer of Property Act, 1882 Section 123",
-      "judgment": "The gift was upheld if accepted and otherwise valid.",
-      "ratio": "Delivery of physical possession is not essential for an immovable gift; life enjoyment may be reserved.",
+      "judgment": "The Supreme Court upheld the gift. A registered instrument properly executed and attested, together with acceptance, could transfer title even while the donor kept lifetime enjoyment.",
+      "ratio": "A present gift of ownership in immovable property may reserve a life interest to the donor. Acceptance and statutory execution are essential, but immediate physical possession is not.",
       "relevance": "Gift: essentials and acceptance; Conditional and revocable gifts",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Renikuntla Rajamma v. K. Sarwanamma 2014 judgment",
       "relatedSections": [
         "s122",
@@ -1405,21 +1437,22 @@
       "foundationSections": [
         "s122",
         "s123"
-      ]
+      ],
+      "caseId": "renikuntla-rajamma-v-k-sarwanamma"
     },
     {
       "id": "kbal",
       "title": "K. Balakrishnan v. K. Kamalam",
-      "year": 2004,
+      "year": 2003,
       "court": "Supreme Court of India",
-      "facts": "A gift was made to a minor and later disputed.",
+      "facts": "Balakrishnan’s mother executed a registered gift in favour of him and his sister Kamalam while he was a minor.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 122; Transfer of Property Act, 1882 Section 126",
-      "judgment": "The Court recognised acceptance in the circumstances and restricted revocation.",
-      "ratio": "A beneficial gift to a minor may be accepted on the minor's behalf.",
+      "judgment": "The Supreme Court upheld Balakrishnan’s claim. The family relationship and beneficial nature of the transfer supported an inference of acceptance.",
+      "ratio": "A minor can receive a gift. Acceptance on the minor’s behalf may be inferred from the facts, particularly for a beneficial gift from a parent.",
       "relevance": "Gift: essentials and acceptance; Conditional and revocable gifts; Onerous gift and universal donee",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "K. Balakrishnan v. K. Kamalam 2004 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "K. Balakrishnan v. K. Kamalam 2003 judgment",
       "relatedSections": [
         "s122",
         "s126"
@@ -1427,47 +1460,50 @@
       "foundationSections": [
         "s122",
         "s126"
-      ]
+      ],
+      "caseId": "k-balakrishnan-v-k-kamalam"
     },
     {
       "id": "hafeeza",
       "title": "Hafeeza Bibi v. Shaikh Farid",
       "year": 2011,
       "court": "Supreme Court of India",
-      "facts": "A Muslim gift was disputed for want of registration.",
+      "facts": "In a family partition suit, a son said his father had already given him property by a Muslim gift, or hiba, and put him in possession.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 129",
-      "judgment": "The Court recognised the distinct requirements of Muslim law.",
-      "ratio": "Declaration, acceptance and delivery of possession govern a valid hiba; a writing is not always constitutive.",
+      "judgment": "The Supreme Court restored the trial court’s decision upholding the gift.",
+      "ratio": "Section 129 preserves Muslim law on gifts. A valid hiba requires declaration, acceptance and delivery of possession. The existence of a writing alone does not turn it into a registrable gift instrument.",
       "relevance": "Donatio mortis causa and Muslim gift",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Hafeeza Bibi v. Shaikh Farid 2011 judgment",
       "relatedSections": [
         "s129"
       ],
       "foundationSections": [
         "s129"
-      ]
+      ],
+      "caseId": "hafeeza-bibi-v-shaikh-farid"
     },
     {
       "id": "vasudev",
       "title": "Vasudev Ramchandra Shelat v. Pranlal Jayanand Thakar",
       "year": 1974,
       "court": "Supreme Court of India",
-      "facts": "A donor executed a gift of shares but formal transfer remained incomplete.",
+      "facts": "A donor executed a registered deed giving company shares to Vasudev Shelat.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 122",
-      "judgment": "The Court examined completion of the gift between parties.",
-      "ratio": "A donor who has done what is required to transfer a gift may create enforceable beneficial rights.",
+      "judgment": "The Supreme Court upheld the donee’s entitlement. The donor had completed the relevant acts on her side.",
+      "ratio": "A completed gift between the parties and recognition of membership by the company are distinct. A donor who has done everything necessary on her side may have transferred the beneficial interest before registration.",
       "relevance": "Gift: essentials and acceptance",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Vasudev Ramchandra Shelat v. Pranlal Jayanand Thakar 1974 judgment",
       "relatedSections": [
         "s122"
       ],
       "foundationSections": [
         "s122"
-      ]
+      ],
+      "caseId": "vasudev-ramchandra-shelat-v-pranlal-jayanand-thakar"
     },
     {
       "id": "hero",
@@ -1476,11 +1512,11 @@
       "court": "Supreme Court of India",
       "facts": "A right of way was disputed as an easement of necessity or a grant.",
       "foundation": "Revision foundation: Indian Easements Act, 1882 Section 13; Indian Easements Act, 1882 Sections 37–48",
-      "judgment": "The Court distinguished necessity from express grant.",
-      "ratio": "An easement of necessity ends when necessity ceases; a grant may continue.",
+      "judgment": "The Supreme Court upheld Seshammal’s right of way and dismissed the appeal.",
+      "ratio": "A right of way created by grant continues on the terms of the grant. An easement arising solely from necessity ends when the necessity ceases.",
       "relevance": "Easements and kinds; Easement of necessity and quasi-easement; Termination of easement",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Hero Vinoth v. Seshammal 2006 judgment",
       "relatedSections": [
         "e13",
@@ -1489,20 +1525,21 @@
       "foundationSections": [
         "e13",
         "e37"
-      ]
+      ],
+      "caseId": "hero-vinoth-v-seshammal"
     },
     {
       "id": "bachhaj",
       "title": "Bachhaj Nahar v. Nilima Mandal",
       "year": 2008,
       "court": "Supreme Court of India",
-      "facts": "A court granted an easement despite inadequate pleadings on that basis.",
+      "facts": "Nilima Mandal and another claimant sued Bachhaj Nahar over a strip of land, asserting ownership and encroachment.",
       "foundation": "Revision foundation: Indian Easements Act, 1882 Section 4; Indian Easements Act, 1882 Section 15",
-      "judgment": "The Court set aside relief not founded on pleadings and proof.",
-      "ratio": "An easement must be specifically pleaded and proved according to its type.",
+      "judgment": "The Supreme Court set aside the easement relief and restored dismissal of the suit.",
+      "ratio": "Relief must be founded on the case pleaded and tried. A court cannot convert a failed title claim into an untried easement claim merely because both concern the same strip of land.",
       "relevance": "Easements and kinds; Easement of necessity and quasi-easement; Easement by prescription",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Bachhaj Nahar v. Nilima Mandal 2008 judgment",
       "relatedSections": [
         "e4",
@@ -1511,40 +1548,42 @@
       "foundationSections": [
         "e4",
         "e15"
-      ]
+      ],
+      "caseId": "bachhaj-nahar-v-nilima-mandal"
     },
     {
       "id": "justin",
       "title": "Justiniano Antao v. Bernadette B. Pereira",
-      "year": 2005,
+      "year": 2004,
       "court": "Supreme Court of India",
-      "facts": "A claimant asserted a prescriptive right of way.",
+      "facts": "Bernadette Pereira sought a declaration that she had acquired a right of access across land belonging to Justiniano Antao and other defendants in Goa.",
       "foundation": "Revision foundation: Indian Easements Act, 1882 Section 15",
-      "judgment": "The claim failed for lack of proof of statutory enjoyment.",
-      "ratio": "Prescription requires clear proof of as-of-right enjoyment for the statutory period.",
+      "judgment": "The Supreme Court allowed the owners’ appeal and restored the first appellate decision.",
+      "ratio": "A claimed prescriptive easement requires proof of the prescribed period of use as of right. General statements that people have long walked across the land do not establish those elements.",
       "relevance": "Easement by prescription",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Justiniano Antao v. Bernadette B. Pereira 2005 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Justiniano Antao v. Bernadette B. Pereira 2004 judgment",
       "relatedSections": [
         "e15"
       ],
       "foundationSections": [
         "e15"
-      ]
+      ],
+      "caseId": "justiniano-antao-v-bernadette-b-pereira"
     },
     {
       "id": "ram",
       "title": "Ram Sarup Gupta v. Bishun Narain Inter College",
       "year": 1987,
       "court": "Supreme Court of India",
-      "facts": "A school carried out permanent work on land under permission.",
+      "facts": "The owner of premises used by a school described them as his permanent rent-free contribution.",
       "foundation": "Revision foundation: Indian Easements Act, 1882 Section 52; Indian Easements Act, 1882 Section 60",
-      "judgment": "The Court recognised irrevocability of licence on the facts.",
-      "ratio": "Permanent work and expenditure in reliance on licence may make it irrevocable.",
+      "judgment": "The Supreme Court upheld the school’s right to remain under the licence.",
+      "ratio": "A licensee who, acting on the licence, executes work of a permanent character and incurs expense in doing so can claim statutory protection against revocation.",
       "relevance": "Licence versus easement",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Ram Sarup Gupta v. Bishun Narain Inter College 1987 judgment",
       "relatedSections": [
         "e52",
@@ -1553,7 +1592,8 @@
       "foundationSections": [
         "e52",
         "e60"
-      ]
+      ],
+      "caseId": "ram-sarup-gupta-v-bishun-narain-inter-college"
     },
     {
       "id": "jugalkishore",
@@ -1562,18 +1602,19 @@
       "court": "Supreme Court of India",
       "facts": "An assignment of a debt was followed by a decree and enforcement dispute.",
       "foundation": "Revision foundation: Transfer of Property Act, 1882 Section 130",
-      "judgment": "The Court considered the effect of written assignment and procedural enforcement.",
-      "ratio": "Assignment of actionable claims and execution rights must be distinguished.",
+      "judgment": "The Supreme Court allowed execution. The majority held that the written assignment of the debt was not itself an assignment of an existing decree under Order XXI rule 16. Raw Cotton could nevertheless proceed under section 146 as a person claiming under the decree-holder.",
+      "ratio": "Identify the right transferred on the date of the assignment. A person who acquired the debt may claim through the later decree-holder under section 146 even without a written assignment of the decree itself.",
       "relevance": "Actionable claims and assignment",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Jugalkishore Saraf v. Raw Cotton Co. Ltd. 1955 judgment",
       "relatedSections": [
         "s130"
       ],
       "foundationSections": [
         "s130"
-      ]
+      ],
+      "caseId": "jugalkishore-saraf-v-raw-cotton-co-ltd"
     }
   ],
   "sections": [

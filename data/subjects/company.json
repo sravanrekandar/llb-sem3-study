@@ -706,157 +706,161 @@
     {
       "id": "salomon",
       "title": "Salomon v. A. Salomon & Co. Ltd.",
-      "year": 1897,
-      "court": "United Kingdom (historical common-law authority)",
+      "year": 1896,
+      "court": "House of Lords",
       "facts": "A sole trader incorporated his business and held most shares and secured debentures; creditors sought personal liability.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 9",
-      "judgment": "House of Lords upheld separate corporate personality and the company's obligations.",
-      "ratio": "A validly incorporated company is separate from its members even if one person controls it.",
+      "judgment": "The company owed its own debts. Its liquidator could not recover from Salomon merely because he controlled it.",
+      "ratio": "A validly incorporated company has a legal identity separate from its members, even where one person controls it.",
       "relevance": "Company: meaning, characteristics and incorporation; Corporate personality and perpetual succession; Private, public, government, holding and subsidiary companies; Debentures and floating charge",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Salomon v. A. Salomon & Co. Ltd. 1897 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Salomon v. A. Salomon & Co. Ltd. 1896 judgment",
       "relatedSections": [
         "s9"
       ],
       "foundationSections": [
         "s9"
-      ]
+      ],
+      "caseId": "salomon-v-a-salomon-and-co-ltd"
     },
     {
       "id": "lee",
       "title": "Lee v. Lee's Air Farming Ltd.",
-      "year": 1961,
-      "court": "Privy Council",
+      "year": 1960,
+      "court": "Judicial Committee of the Privy Council",
       "facts": "Controlling shareholder and director also worked as pilot and died in an accident.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 9",
-      "judgment": "The Board recognised a valid employment relationship with the company.",
-      "ratio": "A controller can contract with the distinct corporate entity.",
+      "judgment": "Lee could be the company's employee as well as its controlling shareholder, enabling his widow's compensation claim.",
+      "ratio": "Control of a company is compatible with employment by it under a genuine contract of service.",
       "relevance": "Company: meaning, characteristics and incorporation; Corporate personality and perpetual succession",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Lee v. Lee's Air Farming Ltd. 1961 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Lee v. Lee's Air Farming Ltd. 1960 judgment",
       "relatedSections": [
         "s9"
       ],
       "foundationSections": [
         "s9"
-      ]
+      ],
+      "caseId": "lee-v-lees-air-farming-ltd"
     },
     {
       "id": "macaura",
       "title": "Macaura v. Northern Assurance Co. Ltd.",
       "year": 1925,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Shareholder insured timber owned by his company in his own name.",
+      "court": "House of Lords",
+      "facts": "Gerald Macaura transferred timber to a company in which he held essentially all the shares.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 9",
-      "judgment": "Insurance claim failed for lack of his own insurable interest.",
-      "ratio": "Shareholders do not own corporate assets merely by owning shares.",
+      "judgment": "The insurers owed Macaura nothing on his personal policies because the company owned the timber.",
+      "ratio": "A shareholder or ordinary unsecured creditor has no interest in a specific company asset merely by holding the shares or debt.",
       "relevance": "Company: meaning, characteristics and incorporation; Corporate personality and perpetual succession; Shares, share capital and share certificate",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Macaura v. Northern Assurance Co. Ltd. 1925 judgment",
       "relatedSections": [
         "s9"
       ],
       "foundationSections": [
         "s9"
-      ]
+      ],
+      "caseId": "macaura-v-northern-assurance-co-ltd"
     },
     {
       "id": "bacha",
       "title": "Bacha F. Guzdar v. CIT",
-      "year": 1955,
+      "year": 1954,
       "court": "Supreme Court of India",
-      "facts": "Shareholder claimed dividend from a tea company was agricultural income.",
-      "foundation": "Revision foundation: Companies Act, 2013 Section 9; Companies Act, 2013 Sections 123–127",
-      "judgment": "Court distinguished company income from shareholder dividend.",
-      "ratio": "Shareholder has no proprietary interest in company's underlying assets.",
+      "facts": "Guzdar claimed an agricultural-income exemption for dividends from two tea companies.",
+      "foundation": "Indian Income-tax Act 1922, sections 2(1) and 4(3)(viii). The Companies Act 2013 provisions are modern study references.",
+      "judgment": "The dividends were taxable in full under the 1922 Act.",
+      "ratio": "Shareholders own shares. The company owns its underlying assets.",
       "relevance": "Company: meaning, characteristics and incorporation; Corporate personality and perpetual succession; Shares, share capital and share certificate; Dividends and bonus shares",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Bacha F. Guzdar v. CIT 1955 judgment",
+      "otherDescription": "The Supreme Court decided the appeal in October 1954. The Supreme Court Reports published it in 1955.",
+      "verification": "Checked against [1955] 1 SCR 876, pp. 878–886.",
+      "sourceQuery": "Bacha F. Guzdar v. CIT 1954 judgment",
       "relatedSections": [
         "s9",
         "s123"
       ],
-      "foundationSections": [
-        "s9",
-        "s123"
-      ]
+      "foundationSections": [],
+      "caseId": "bacha-f-guzdar-v-cit"
     },
     {
       "id": "gilford",
       "title": "Gilford Motor Co. Ltd. v. Horne",
       "year": 1933,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Former employee used a company to circumvent a non-solicitation covenant.",
+      "court": "Court of Appeal of England and Wales",
+      "facts": "Edward Horne agreed as managing director of Gilford Motor that he would refrain from soliciting its customers after he left.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 9",
-      "judgment": "Injunction extended to the company used as a device.",
-      "ratio": "Veil may be disregarded to prevent evasion of an existing legal obligation.",
+      "judgment": "The Court of Appeal upheld the restriction as reasonably necessary to protect Gilford's trade and restrained both Horne and the company.",
+      "ratio": "A court can restrain the use of a controlled company to evade an enforceable obligation already binding its controller.",
       "relevance": "Lifting corporate veil",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Gilford Motor Co. Ltd. v. Horne 1933 judgment",
       "relatedSections": [
         "s9"
       ],
       "foundationSections": [
         "s9"
-      ]
+      ],
+      "caseId": "gilford-motor-co-ltd-v-horne"
     },
     {
       "id": "jones",
       "title": "Jones v. Lipman",
-      "year": 1962,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Vendor transferred contracted land to his company to avoid specific performance.",
+      "year": 1961,
+      "court": "High Court of Justice, Chancery Division",
+      "facts": "David James Jones and his wife Martha Ann agreed to buy Benny Lipman’s house for £5,250 and certain movable items for another £750. Before completion Lipman transferred the house to Alamed Ltd, a company he controlled, for £3,000. He offered the buyers damages.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 9",
-      "judgment": "Court ordered specific performance against vendor and company.",
-      "ratio": "Company cannot be used as a mask to evade an existing obligation.",
+      "judgment": "Russell J granted summary judgment. Lipman could cause Alamed to transfer the house, and had used the company to frustrate the sale.",
+      "ratio": "A vendor cannot use a controlled company to frustrate specific performance of an existing obligation where the company took the land for that purpose.",
       "relevance": "Lifting corporate veil",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Jones v. Lipman 1962 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Jones v. Lipman 1961 judgment",
       "relatedSections": [
         "s9"
       ],
       "foundationSections": [
         "s9"
-      ]
+      ],
+      "caseId": "jones-v-lipman"
     },
     {
       "id": "lic",
       "title": "LIC of India v. Escorts Ltd.",
-      "year": 1986,
+      "year": 1985,
       "court": "Supreme Court of India",
-      "facts": "Dispute over share purchases and corporate control raised separate personality issues.",
+      "facts": "Escorts resisted registration of shares bought by overseas companies controlled by the Caparo group.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 9",
-      "judgment": "Court discussed circumstances for looking behind corporate personality.",
-      "ratio": "Veil lifting depends on statute, fraud, improper conduct or other recognised grounds, not mere control.",
+      "judgment": "The Supreme Court accepted that the Reserve Bank could grant permission after purchase under the foreign-exchange law then in force.",
+      "ratio": "The reason for looking behind a company determines how far the inquiry goes. A statutory nationality or ownership condition can justify identifying the persons behind it.",
       "relevance": "Lifting corporate veil; Private, public, government, holding and subsidiary companies",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "LIC of India v. Escorts Ltd. 1986 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "LIC of India v. Escorts Ltd. 1985 judgment",
       "relatedSections": [
         "s9"
       ],
       "foundationSections": [
         "s9"
-      ]
+      ],
+      "caseId": "lic-of-india-v-escorts-ltd"
     },
     {
       "id": "dda",
       "title": "Delhi Development Authority v. Skipper Construction Co.",
       "year": 1996,
       "court": "Supreme Court of India",
-      "facts": "Corporate entities were used in fraudulent dealings to evade obligations.",
+      "facts": "Skipper Construction bought a Delhi Development Authority plot at auction, repeatedly defaulted on the price and took money from people promised space in a proposed building.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 9; Companies Act, 2013 Section 447",
-      "judgment": "Court looked beyond corporate structures to prevent fraud.",
-      "ratio": "Corporate form cannot shield fraud or defeat justice.",
+      "judgment": "The Supreme Court traced the wrongdoing through the controlled entities and ordered attachment of property to make funds available for the people defrauded.",
+      "ratio": "Courts can look behind entities used as fronts for fraud and prevent a contemnor from keeping the benefit of disobedience to court orders.",
       "relevance": "Lifting corporate veil; Investigation, defunct companies and strike-off",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Delhi Development Authority v. Skipper Construction Co. 1996 judgment",
       "relatedSections": [
         "s9",
@@ -865,41 +869,43 @@
       "foundationSections": [
         "s9",
         "s447"
-      ]
+      ],
+      "caseId": "delhi-development-authority-v-skipper-construction-co"
     },
     {
       "id": "ashbury",
       "title": "Ashbury Railway Carriage and Iron Co. v. Riche",
       "year": 1875,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Company contracted to finance railway construction outside its objects.",
+      "court": "House of Lords",
+      "facts": "Ashbury made railway carriages.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 4",
-      "judgment": "Contract was held ultra vires and incapable of shareholder ratification.",
-      "ratio": "Act beyond company's objects is void under the classic doctrine.",
+      "judgment": "The House of Lords held that the contract fell outside the stated objects.",
+      "ratio": "Under the historical objects doctrine, a transaction outside the company’s capacity was ultra vires and could not be ratified by shareholders.",
       "relevance": "Memorandum and alteration; MOA versus AOA; Doctrine of ultra vires",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Ashbury Railway Carriage and Iron Co. v. Riche 1875 judgment",
       "relatedSections": [
         "s4"
       ],
       "foundationSections": [
         "s4"
-      ]
+      ],
+      "caseId": "ashbury-railway-carriage-and-iron-co-v-riche"
     },
     {
       "id": "lakh",
       "title": "A. Lakshmanaswami Mudaliar v. LIC of India",
-      "year": 1963,
+      "year": 1962,
       "court": "Supreme Court of India",
       "facts": "Company funds were donated to a trust without sufficient connection to authorised objects.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 4; Companies Act, 2013 Section 6",
-      "judgment": "Court held donation beyond corporate powers.",
-      "ratio": "Corporate funds must be applied to authorised objects and reasonably incidental purposes.",
+      "judgment": "The directors had to restore company money donated beyond the powers in its memorandum.",
+      "ratio": "An incidental expenditure must reasonably advance an authorised object. An enabling clause or a vote of shareholders cannot validate a gift outside the company’s capacity under the law applied.",
       "relevance": "Memorandum and alteration; Doctrine of ultra vires",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "A. Lakshmanaswami Mudaliar v. LIC of India 1963 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "A. Lakshmanaswami Mudaliar v. LIC of India 1962 judgment",
       "relatedSections": [
         "s4",
         "s6"
@@ -907,100 +913,105 @@
       "foundationSections": [
         "s4",
         "s6"
-      ]
+      ],
+      "caseId": "a-lakshmanaswami-mudaliar-v-lic-of-india"
     },
     {
       "id": "attorney",
       "title": "Attorney-General v. Great Eastern Railway Co.",
       "year": 1880,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Statutory corporation's incidental activities were questioned.",
+      "court": "House of Lords",
+      "facts": "The Attorney-General challenged arrangements under which railway companies supplied rolling stock for the operation of a railway.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 4",
-      "judgment": "Court accepted powers reasonably incidental to authorised purposes.",
-      "ratio": "Express objects include powers reasonably incidental to their fulfilment.",
+      "judgment": "The House of Lords accepted that the arrangement could be made.",
+      "ratio": "A statutory undertaking may take steps reasonably incidental to its express powers unless the statute prohibits them.",
       "relevance": "Memorandum and alteration; Doctrine of ultra vires",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Attorney-General v. Great Eastern Railway Co. 1880 judgment",
       "relatedSections": [
         "s4"
       ],
       "foundationSections": [
         "s4"
-      ]
+      ],
+      "caseId": "attorney-general-v-great-eastern-railway-co"
     },
     {
       "id": "eley",
       "title": "Eley v. Positive Government Security Life Assurance Co.",
       "year": 1876,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Articles named a solicitor who sued to enforce the appointment.",
+      "court": "Court of Appeal of England and Wales",
+      "facts": "Eley, a solicitor, drafted articles naming him as the insurer’s solicitor.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 10",
-      "judgment": "Court rejected claim based solely on articles in outsider capacity.",
-      "ratio": "Articles bind members in membership capacity, not every outsider right.",
+      "judgment": "The Court of Appeal dismissed his claim. The appointment concerned his work as a solicitor.",
+      "ratio": "The articles bind members in their capacity as members. An outsider’s professional appointment requires its own enforceable basis.",
       "relevance": "Articles and binding force",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Eley v. Positive Government Security Life Assurance Co. 1876 judgment",
       "relatedSections": [
         "s10"
       ],
       "foundationSections": [
         "s10"
-      ]
+      ],
+      "caseId": "eley-v-positive-government-security-life-assurance-co"
     },
     {
       "id": "hickman",
       "title": "Hickman v. Kent or Romney Marsh Sheep-Breeders' Association",
       "year": 1915,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Member brought proceedings despite articles requiring arbitration.",
+      "court": "High Court of Justice, Chancery Division",
+      "facts": "Hickman joined an association of sheep breeders on terms requiring disputes connected with membership to go to arbitration.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 10",
-      "judgment": "Court enforced arbitration requirement against member.",
-      "ratio": "Articles bind company and members concerning membership rights.",
+      "judgment": "The court stayed the proceedings so that the dispute could go to arbitration.",
+      "ratio": "The articles can bind a member and the incorporated association in a dispute concerning the rights and obligations of membership.",
       "relevance": "Articles and binding force; MOA versus AOA",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Hickman v. Kent or Romney Marsh Sheep-Breeders' Association 1915 judgment",
       "relatedSections": [
         "s10"
       ],
       "foundationSections": [
         "s10"
-      ]
+      ],
+      "caseId": "hickman-v-kent-or-romney-marsh-sheep-breeders-association"
     },
     {
       "id": "allen",
       "title": "Allen v. Gold Reefs of West Africa Ltd.",
       "year": 1900,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Company altered articles to extend lien on shares.",
+      "court": "Court of Appeal of England and Wales",
+      "facts": "Gold Reefs had a lien, a right to retain shares as security, on partly paid shares for debts owed by their holder.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 13–14",
-      "judgment": "Alteration was upheld under bona fide benefit test.",
-      "ratio": "Articles may be altered bona fide for benefit of company as a whole.",
+      "judgment": "The Court of Appeal upheld the alteration. Securing debts owed to the company could serve the membership as a whole, even though the amendment immediately affected one estate.",
+      "ratio": "A power to alter articles must be exercised in good faith for the benefit of the company as a whole, within the limits of the statute.",
       "relevance": "Articles and binding force; Calls, forfeiture, surrender and lien",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Allen v. Gold Reefs of West Africa Ltd. 1900 judgment",
       "relatedSections": [
         "s13"
       ],
       "foundationSections": [
         "s13"
-      ]
+      ],
+      "caseId": "allen-v-gold-reefs-of-west-africa-ltd"
     },
     {
       "id": "kotla",
       "title": "Kotla Venkataswamy v. Chinta Ramamurthy",
       "year": 1934,
       "court": "Madras High Court",
-      "facts": "Mortgage lacked signatures required by registered articles.",
+      "facts": "Venkamma advanced ₹1,000 on a mortgage bond from the South Indian Agricultural and Industrial Improvement Company.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 5; Companies Act, 2013 Section 10",
-      "judgment": "Company was not bound by the defective execution.",
-      "ratio": "Outsider is deemed aware of public constitutional documents and obvious non-compliance.",
+      "judgment": "The Madras High Court rejected the claim on the mortgage.",
+      "ratio": "A person dealing with a company is taken to know the registered constitutional terms under the doctrine applied here. Indoor management does not supply a visibly missing signature.",
       "relevance": "Constructive notice; Indoor management and exceptions",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Kotla Venkataswamy v. Chinta Ramamurthy 1934 judgment",
       "relatedSections": [
         "s5",
@@ -1009,20 +1020,21 @@
       "foundationSections": [
         "s5",
         "s10"
-      ]
+      ],
+      "caseId": "kotla-venkataswamy-v-chinta-ramamurthy"
     },
     {
       "id": "turq",
       "title": "Royal British Bank v. Turquand",
       "year": 1856,
-      "court": "United Kingdom (historical common-law authority)",
+      "court": "Court of Exchequer Chamber",
       "facts": "Company borrowed under authority requiring an internal resolution; lender could not see whether it passed.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 5; Companies Act, 2013 Sections 179–180",
-      "judgment": "Court protected lender acting within apparent authority.",
-      "ratio": "Outsiders may assume internal formalities have been complied with.",
+      "judgment": "The court upheld the bank’s claim. The public constitution showed that the directors could borrow with approval, and the bank could assume that the required internal step had occurred.",
+      "ratio": "An outsider dealing in good faith with a company may assume regular internal approval where the outward transaction is within apparent authority.",
       "relevance": "Constructive notice; Indoor management and exceptions; Borrowing powers, charges and mortgages",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Royal British Bank v. Turquand 1856 judgment",
       "relatedSections": [
         "s5",
@@ -1031,40 +1043,42 @@
       "foundationSections": [
         "s5",
         "s179"
-      ]
+      ],
+      "caseId": "royal-british-bank-v-turquand"
     },
     {
       "id": "mahony",
       "title": "Mahony v. East Holyford Mining Co.",
       "year": 1875,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Bank dealt with apparent directors whose appointments were defective.",
+      "court": "House of Lords",
+      "facts": "A bank paid cheques drawn on the East Holyford Mining Company’s account.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 5",
-      "judgment": "Court protected dealings with officers appearing duly appointed.",
-      "ratio": "Outsider may assume regularity of internal appointments.",
+      "judgment": "The House of Lords protected the bank. People who appeared publicly to hold the relevant offices gave the instructions, and nothing in the ordinary conduct of the account called for investigation of their appointments.",
+      "ratio": "An outsider may assume regular appointment of apparent company officers when the outward transaction is regular and there is no notice of a defect.",
       "relevance": "Indoor management and exceptions",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Mahony v. East Holyford Mining Co. 1875 judgment",
       "relatedSections": [
         "s5"
       ],
       "foundationSections": [
         "s5"
-      ]
+      ],
+      "caseId": "mahony-v-east-holyford-mining-co"
     },
     {
       "id": "howard",
       "title": "Howard v. Patent Ivory Manufacturing Co.",
       "year": 1888,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Directors advanced money knowing borrowing required shareholder approval.",
+      "court": "High Court of Justice, Chancery Division",
+      "facts": "Howard sued on behalf of holders of 35 debentures issued as part of the price of property bought by Patent Ivory.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 5; Companies Act, 2013 Sections 179–180",
-      "judgment": "Protection was denied beyond authorised amount.",
-      "ratio": "Indoor management does not protect persons with actual knowledge of irregularity.",
+      "judgment": "Kay J found a fresh agreement after incorporation and a genuine debt to the vendors.",
+      "ratio": "The indoor-management rule cannot protect a person who knows that a required authorisation is missing.",
       "relevance": "Indoor management and exceptions; Borrowing powers, charges and mortgages",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Howard v. Patent Ivory Manufacturing Co. 1888 judgment",
       "relatedSections": [
         "s5",
@@ -1073,20 +1087,21 @@
       "foundationSections": [
         "s5",
         "s179"
-      ]
+      ],
+      "caseId": "howard-v-patent-ivory-manufacturing-co"
     },
     {
       "id": "ruben",
       "title": "Ruben v. Great Fingall Consolidated",
       "year": 1906,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Secretary issued a share certificate bearing forged signatures.",
+      "court": "House of Lords",
+      "facts": "A company secretary used the company seal and forged directors’ signatures on a share certificate.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 5; Companies Act, 2013 Sections 43–48",
-      "judgment": "Company was not bound by forgery.",
-      "ratio": "Indoor management does not validate forgery.",
+      "judgment": "The House of Lords rejected the claim against the company.",
+      "ratio": "Indoor management can excuse a failure of internal procedure in a genuine act. It cannot make a forged corporate instrument genuine.",
       "relevance": "Indoor management and exceptions",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Ruben v. Great Fingall Consolidated 1906 judgment",
       "relatedSections": [
         "s5",
@@ -1095,21 +1110,22 @@
       "foundationSections": [
         "s5",
         "s43"
-      ]
+      ],
+      "caseId": "ruben-v-great-fingall-consolidated"
     },
     {
       "id": "anand",
-      "title": "Anand Bihari Lal v. Dinshaw & Co.",
+      "title": "Anand Behari Lal v. Dinshaw & Co. (Bankers) Ltd.",
       "year": 1942,
-      "court": "Allahabad High Court",
-      "facts": "Accountant purported to transfer company property without evident authority.",
+      "court": "Chief Court of Oudh",
+      "facts": "Anand Behari Lal claimed through a purported transfer of a bank’s interest in a mortgage decree.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 5; Companies Act, 2013 Sections 179–180",
-      "judgment": "Court denied protection to purchaser.",
-      "ratio": "Suspicious or clearly unusual authority requires inquiry.",
+      "judgment": "The Oudh court rejected the claim. The alleged authority was not satisfactorily established, and an official in Balak Ram’s position had no ordinary authority to dispose of this asset merely by virtue of his post.",
+      "ratio": "A person relying on an unusual disposition by a company employee must establish authority for that kind of transaction. Assuming regular internal procedure cannot supply the missing authority.",
       "relevance": "Indoor management and exceptions",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Anand Bihari Lal v. Dinshaw & Co. 1942 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Anand Behari Lal v. Dinshaw & Co. (Bankers) Ltd. 1942 judgment",
       "relatedSections": [
         "s5",
         "s179"
@@ -1117,161 +1133,169 @@
       "foundationSections": [
         "s5",
         "s179"
-      ]
+      ],
+      "caseId": "anand-behari-lal-v-dinshaw-and-co-bankers-ltd"
     },
     {
       "id": "derry",
       "title": "Derry v. Peek",
       "year": 1889,
-      "court": "United Kingdom (historical common-law authority)",
+      "court": "House of Lords",
       "facts": "Prospectus stated company could use steam power, but required consent was not obtained.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 34–35",
-      "judgment": "Fraud claim failed without proof of fraudulent intent.",
-      "ratio": "Common-law deceit requires knowing falsity, lack of belief or recklessness; statutory liability may be broader.",
+      "judgment": "The directors honestly believed the statement. Their error did not establish the fraud required for deceit.",
+      "ratio": "Deceit requires a false representation made knowingly, without belief in its truth, or recklessly as to its truth.",
       "relevance": "Prospectus: issue, contents and misstatement",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Derry v. Peek 1889 judgment",
       "relatedSections": [
         "s34"
       ],
       "foundationSections": [
         "s34"
-      ]
+      ],
+      "caseId": "derry-v-peek"
     },
     {
       "id": "reese",
       "title": "Reese River Silver Mining Co. v. Smith",
       "year": 1869,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Investor subscribed after misleading statements about mining property.",
+      "court": "House of Lords",
+      "facts": "Joseph Mackrill Smith subscribed for shares after a prospectus described mines as operating and making substantial returns.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 34–35",
-      "judgment": "Rescission was allowed.",
-      "ratio": "Material prospectus misrepresentation inducing subscription can justify rescission.",
+      "judgment": "The House of Lords upheld Smith’s claim to rescind and remove his name from the list of contributories, the people liable to contribute in winding up.",
+      "ratio": "A material misrepresentation inducing a share subscription can make the contract voidable at the subscriber’s election. Timing and conduct matter when rescission is sought.",
       "relevance": "Prospectus: issue, contents and misstatement",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Reese River Silver Mining Co. v. Smith 1869 judgment",
       "relatedSections": [
         "s34"
       ],
       "foundationSections": [
         "s34"
-      ]
+      ],
+      "caseId": "reese-river-silver-mining-co-v-smith"
     },
     {
       "id": "edg",
       "title": "Edgington v. Fitzmaurice",
       "year": 1885,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Directors misrepresented intended use of subscription money.",
+      "court": "Court of Appeal of England and Wales",
+      "facts": "Edgington bought debentures after directors said the money would expand the business.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 34–35",
-      "judgment": "Court treated dishonest statement of intention as misstatement of fact.",
-      "ratio": "False intention can be actionable misrepresentation if it materially induces investment.",
+      "judgment": "The Court of Appeal upheld liability. The prospectus misstated what the directors actually intended at the time.",
+      "ratio": "A dishonest statement of present intention is a false representation of fact. It need only be a real inducement, alongside other reasons for the decision.",
       "relevance": "Prospectus: issue, contents and misstatement",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Edgington v. Fitzmaurice 1885 judgment",
       "relatedSections": [
         "s34"
       ],
       "foundationSections": [
         "s34"
-      ]
+      ],
+      "caseId": "edgington-v-fitzmaurice"
     },
     {
       "id": "kelner",
       "title": "Kelner v. Baxter",
       "year": 1866,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Promoters contracted to buy wine for company not yet incorporated.",
+      "court": "Court of Common Pleas",
+      "facts": "Kelner supplied wine following an agreement signed by Baxter and others for a hotel company that had yet to be incorporated.",
       "foundation": "Revision foundation: Specific Relief Act, 1963 Sections 15(h), 19(e)",
-      "judgment": "Promoters were personally liable on construction of contract.",
-      "ratio": "Nonexistent company cannot contract through agents or ratify at common law; statutory adoption is distinct.",
+      "judgment": "The court held the signatories personally liable on the wording and circumstances.",
+      "ratio": "A promoter signing for a proposed company may incur personal liability. Ratification requires a principal in existence when the contract was made.",
       "relevance": "Promoters: status, duties and liability; Pre-incorporation contracts",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Kelner v. Baxter 1866 judgment",
       "relatedSections": [
         "sra"
       ],
       "foundationSections": [
         "sra"
-      ]
+      ],
+      "caseId": "kelner-v-baxter"
     },
     {
       "id": "erlanger",
       "title": "Erlanger v. New Sombrero Phosphate Co.",
       "year": 1878,
-      "court": "United Kingdom (historical common-law authority)",
+      "court": "House of Lords",
       "facts": "Promoters acquired property and resold at profit to company without adequate independent disclosure.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 3–7",
-      "judgment": "Rescission was allowed.",
-      "ratio": "Promoters owe fiduciary duties and must disclose material interests and profits.",
+      "judgment": "The House of Lords upheld rescission. The promoters had placed themselves on both sides of the purchase without securing informed approval by an independent company decision-maker.",
+      "ratio": "Promoters dealing with the company they bring into existence owe fiduciary duties. A sale affected by an undisclosed conflict may be set aside where restoration is practicable.",
       "relevance": "Promoters: status, duties and liability",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Erlanger v. New Sombrero Phosphate Co. 1878 judgment",
       "relatedSections": [
         "s3"
       ],
       "foundationSections": [
         "s3"
-      ]
+      ],
+      "caseId": "erlanger-v-new-sombrero-phosphate-co"
     },
     {
       "id": "gluck",
       "title": "Gluckstein v. Barnes",
       "year": 1900,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Promoters disclosed one profit but concealed an additional gain from discounted securities.",
+      "court": "House of Lords",
+      "facts": "Montague Gluckstein and three associates acquired the Olympia exhibition property and resold it to a new company they promoted.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 3–7",
-      "judgment": "Court required accounting for secret profit.",
-      "ratio": "Promoters must disclose all material secret profits to an independent company body or members.",
+      "judgment": "The House of Lords upheld the order requiring Gluckstein to pay £6,341 with interest to the liquidator.",
+      "ratio": "A promoter who profits from the promotion must disclose the material gain to an independent decision-maker or the properly informed membership.",
       "relevance": "Promoters: status, duties and liability",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Gluckstein v. Barnes 1900 judgment",
       "relatedSections": [
         "s3"
       ],
       "foundationSections": [
         "s3"
-      ]
+      ],
+      "caseId": "gluckstein-v-barnes"
     },
     {
       "id": "bajaj",
       "title": "Bajaj Auto Ltd. v. N.K. Firodia",
-      "year": 1971,
+      "year": 1970,
       "court": "Supreme Court of India",
-      "facts": "Directors refused registration of share transfers under articles.",
+      "facts": "A group led by N.K. Firodia bought Bajaj Auto shares and sought registration.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 56–59",
-      "judgment": "Court required exercise of discretion in good faith for proper company purposes.",
-      "ratio": "Refusal to register transfer cannot be arbitrary or motivated by collateral interests.",
+      "judgment": "The board's refusal to register the transfers lacked a proper basis, so the direction to register stood.",
+      "ratio": "Directors exercising a discretion to refuse transfers must act honestly for the company's benefit and for a proper purpose. Their reasons can be examined.",
       "relevance": "Transfer and transmission of shares",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Bajaj Auto Ltd. v. N.K. Firodia 1971 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Bajaj Auto Ltd. v. N.K. Firodia 1970 judgment",
       "relatedSections": [
         "s56"
       ],
       "foundationSections": [
         "s56"
-      ]
+      ],
+      "caseId": "bajaj-auto-ltd-v-n-k-firodia"
     },
     {
       "id": "rangaraj",
       "title": "V.B. Rangaraj v. V.B. Gopalakrishnan",
-      "year": 1992,
+      "year": 1991,
       "court": "Supreme Court of India",
-      "facts": "Private arrangement restricted share transfers beyond articles.",
+      "facts": "Two branches of a family held equal shares in a private company.",
       "foundation": "Revision foundation: Companies Act, 2013 Section 5; Companies Act, 2013 Sections 56–59",
-      "judgment": "Court held restrictions not in articles not binding in the manner claimed.",
-      "ratio": "Distinguish corporate enforceability of transfer restrictions from inter-party contract; later law must be considered.",
+      "judgment": "The Supreme Court rejected the challenge based on the unincorporated restriction.",
+      "ratio": "Under the legislation and arrangement considered, a restriction relied on as a corporate bar to transfer had to be found in the articles.",
       "relevance": "Transfer and transmission of shares",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "V.B. Rangaraj v. V.B. Gopalakrishnan 1992 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "V.B. Rangaraj v. V.B. Gopalakrishnan 1991 judgment",
       "relatedSections": [
         "s5",
         "s56"
@@ -1279,21 +1303,22 @@
       "foundationSections": [
         "s5",
         "s56"
-      ]
+      ],
+      "caseId": "v-b-rangaraj-v-v-b-gopalakrishnan"
     },
     {
       "id": "dale",
       "title": "Dale & Carrington Investment Pvt. Ltd. v. P.K. Prathapan",
-      "year": 2005,
+      "year": 2004,
       "court": "Supreme Court of India",
-      "facts": "Managing director allotted shares to himself to obtain control.",
+      "facts": "P.K. Prathapan and his side held a majority in a private company.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 61–63; Companies Act, 2013 Sections 164–169; Companies Act, 2013 Sections 241–244",
-      "judgment": "Court set aside improper allotment.",
-      "ratio": "Share issue power is fiduciary and cannot be used solely to acquire control.",
+      "judgment": "The Supreme Court upheld the setting aside of the allotments.",
+      "ratio": "The power to issue shares is fiduciary. Directors of a private company cannot use it to manufacture a majority for themselves.",
       "relevance": "Allotment and private placement; Alteration, reduction, rights issue and buy-back; Directors: appointment, powers, duties and liability; Oppression and mismanagement",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Dale & Carrington Investment Pvt. Ltd. v. P.K. Prathapan 2005 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Dale & Carrington Investment Pvt. Ltd. v. P.K. Prathapan 2004 judgment",
       "relatedSections": [
         "s61",
         "s164",
@@ -1303,20 +1328,21 @@
         "s61",
         "s164",
         "s241"
-      ]
+      ],
+      "caseId": "dale-and-carrington-investment-pvt-ltd-v-p-k-prathapan"
     },
     {
       "id": "howard-smith",
       "title": "Howard Smith Ltd. v. Ampol Petroleum Ltd.",
       "year": 1974,
-      "court": "Privy Council",
-      "facts": "Directors issued shares to alter voting control during takeover contest.",
+      "court": "Judicial Committee of the Privy Council",
+      "facts": "Two shareholders, including Ampol, controlled enough votes in a target company to block Howard Smith's takeover bid.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 61–63; Companies Act, 2013 Sections 164–169",
-      "judgment": "Board held issue improper despite claimed good faith.",
-      "ratio": "Directors must use share issue powers for proper purposes.",
+      "judgment": "The Privy Council upheld the setting aside of the allotment.",
+      "ratio": "Directors must exercise an allotment power for a proper purpose. A court can examine the substantial purpose even when directors acted in good faith.",
       "relevance": "Allotment and private placement; Alteration, reduction, rights issue and buy-back; Directors: appointment, powers, duties and liability",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Howard Smith Ltd. v. Ampol Petroleum Ltd. 1974 judgment",
       "relatedSections": [
         "s61",
@@ -1325,80 +1351,84 @@
       "foundationSections": [
         "s61",
         "s164"
-      ]
+      ],
+      "caseId": "howard-smith-ltd-v-ampol-petroleum-ltd"
     },
     {
       "id": "regal",
       "title": "Regal (Hastings) Ltd. v. Gulliver",
       "year": 1942,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Directors profited personally from shares acquired through their position.",
+      "court": "House of Lords",
+      "facts": "Regal wanted to acquire cinema leases through a subsidiary.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 164–169",
-      "judgment": "They were required to account for profits.",
-      "ratio": "Fiduciaries must account for profits obtained by reason of office absent proper authorisation.",
+      "judgment": "The House of Lords required the directors who made the relevant profits to account to Regal.",
+      "ratio": "A director must account for an unauthorised profit obtained by reason of office. Proof of fraud or a loss to the company is unnecessary.",
       "relevance": "Directors: appointment, powers, duties and liability",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Regal (Hastings) Ltd. v. Gulliver 1942 judgment",
       "relatedSections": [
         "s164"
       ],
       "foundationSections": [
         "s164"
-      ]
+      ],
+      "caseId": "regal-hastings-ltd-v-gulliver"
     },
     {
       "id": "aberdeen",
       "title": "Aberdeen Railway Co. v. Blaikie Brothers",
       "year": 1854,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Director had an interest in a contract with company.",
+      "court": "House of Lords",
+      "facts": "Thomas Blaikie was both a partner in Blaikie Brothers, which sold iron fittings, and a director of Aberdeen Railway, which agreed to buy them.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 184–188",
-      "judgment": "Court applied strict conflict rule.",
-      "ratio": "Director must avoid conflicts between duty and personal interest unless validly authorised.",
+      "judgment": "The House of Lords allowed the railway to resist enforcement.",
+      "ratio": "A fiduciary must avoid an unauthorised position of conflicting duty and interest. Fair terms alone do not remove the conflict.",
       "relevance": "Directors: appointment, powers, duties and liability",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Aberdeen Railway Co. v. Blaikie Brothers 1854 judgment",
       "relatedSections": [
         "s184"
       ],
       "foundationSections": [
         "s184"
-      ]
+      ],
+      "caseId": "aberdeen-railway-co-v-blaikie-brothers"
     },
     {
       "id": "percival",
       "title": "Percival v. Wright",
       "year": 1902,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Directors bought shares from shareholders without disclosing negotiations.",
+      "court": "High Court of Justice, Chancery Division",
+      "facts": "Shareholders approached their company's directors to sell their shares at a price proposed by the sellers.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 164–169",
-      "judgment": "Court declined to impose general fiduciary duty directly to individual shareholders on those facts.",
-      "ratio": "Directors ordinarily owe fiduciary duties to company; special relationships may alter duty.",
+      "judgment": "The court dismissed the claim. The directors’ office carried duties to the company, and the circumstances did not establish a separate fiduciary relationship with the selling members.",
+      "ratio": "Directorship alone does not make a director a fiduciary for every shareholder in a private purchase of shares. A special relationship or separate rule can change the result.",
       "relevance": "Directors: appointment, powers, duties and liability",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Percival v. Wright 1902 judgment",
       "relatedSections": [
         "s164"
       ],
       "foundationSections": [
         "s164"
-      ]
+      ],
+      "caseId": "percival-v-wright"
     },
     {
       "id": "foss",
       "title": "Foss v. Harbottle",
       "year": 1843,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Minority shareholders sued for alleged wrong to company.",
+      "court": "High Court of Chancery",
+      "facts": "Richard Foss and Edward Turton held shares in the Victoria Park Company.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 241–244; Companies Act, 2013 Section 245",
-      "judgment": "Court held company ordinarily proper plaintiff for corporate wrong.",
-      "ratio": "Majority rule and proper plaintiff principle subject to recognised exceptions and statutory remedies.",
+      "judgment": "The court declined to let the two shareholders maintain this action.",
+      "ratio": "The company ordinarily brings the claim for a wrong to its property. Members generally cannot displace a lawful majority decision about a matter capable of ratification.",
       "relevance": "Majority rule and minority protection",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Foss v. Harbottle 1843 judgment",
       "relatedSections": [
         "s241",
@@ -1407,20 +1437,21 @@
       "foundationSections": [
         "s241",
         "s245"
-      ]
+      ],
+      "caseId": "foss-v-harbottle"
     },
     {
       "id": "edwards",
       "title": "Edwards v. Halliwell",
       "year": 1950,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Union members challenged levy without prescribed special majority.",
+      "court": "Court of Appeal of England and Wales",
+      "facts": "Members of a trade union including Edwards challenged an increase in their contributions.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 241–244; Companies Act, 2013 Section 245",
-      "judgment": "Action allowed despite internal majority rule.",
-      "ratio": "Exceptions include infringement of personal rights, special majority failures and fraud on minority where applicable.",
+      "judgment": "The union's members could enforce the voting requirement for a contribution increase that lacked the required majority.",
+      "ratio": "A member can enforce an individual membership right. An ordinary majority cannot cure failure to obtain a special approval required by the constitution.",
       "relevance": "Majority rule and minority protection",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Edwards v. Halliwell 1950 judgment",
       "relatedSections": [
         "s241",
@@ -1429,40 +1460,42 @@
       "foundationSections": [
         "s241",
         "s245"
-      ]
+      ],
+      "caseId": "edwards-v-halliwell"
     },
     {
       "id": "shanti",
       "title": "Shanti Prasad Jain v. Kalinga Tubes Ltd.",
       "year": 1965,
       "court": "Supreme Court of India",
-      "facts": "Shareholder alleged oppressive conduct in company management.",
+      "facts": "Shanti Prasad Jain joined two business groups in Kalinga Tubes under an arrangement about sharing control.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 241–244",
-      "judgment": "Court explained threshold of oppression.",
-      "ratio": "Oppression requires burdensome, harsh and wrongful conduct involving lack of probity; mere disagreement insufficient.",
+      "judgment": "The Supreme Court dismissed the appeal. Loss of confidence and failure to preserve the earlier understanding did not, on these facts, establish the continuing unfair conduct required for relief.",
+      "ratio": "Oppression under the provision then in force required burdensome, harsh or wrongful conduct involving a lack of fair dealing towards members. A dispute about management alone was insufficient.",
       "relevance": "Oppression and mismanagement",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Shanti Prasad Jain v. Kalinga Tubes Ltd. 1965 judgment",
       "relatedSections": [
         "s241"
       ],
       "foundationSections": [
         "s241"
-      ]
+      ],
+      "caseId": "shanti-prasad-jain-v-kalinga-tubes-ltd"
     },
     {
       "id": "needle",
       "title": "Needle Industries (India) Ltd. v. Needle Industries Newey (India) Holding Ltd.",
       "year": 1981,
       "court": "Supreme Court of India",
-      "facts": "Share allotment and control dispute led to oppression petition.",
+      "facts": "A foreign holding company owned shares in Needle Industries India.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 241–244; Companies Act, 2013 Sections 61–63",
-      "judgment": "Court distinguished illegality from oppression and fashioned equitable relief.",
-      "ratio": "Not every illegal act is oppression; fairness and continuing conduct matter.",
+      "judgment": "The Supreme Court rejected the finding of oppression in the circumstances of the required dilution.",
+      "ratio": "A procedural illegality does not by itself establish oppression. Its purpose, effect on membership and evidence of lack of fair dealing must be assessed.",
       "relevance": "Majority rule and minority protection; Oppression and mismanagement",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Needle Industries (India) Ltd. v. Needle Industries Newey (India) Holding Ltd. 1981 judgment",
       "relatedSections": [
         "s241",
@@ -1471,140 +1504,147 @@
       "foundationSections": [
         "s241",
         "s61"
-      ]
+      ],
+      "caseId": "needle-industries-india-ltd-v-needle-industries-newey-india-holding-ltd"
     },
     {
       "id": "tata",
       "title": "Tata Consultancy Services Ltd. v. Cyrus Investments Pvt. Ltd.",
       "year": 2021,
       "court": "Supreme Court of India",
-      "facts": "Removal of executive chairman led to oppression and mismanagement claims.",
+      "facts": "Cyrus Investments and another company from the Shapoorji Pallonji group held a minority stake in Tata Sons.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 241–244",
-      "judgment": "Court set aside NCLAT relief on facts and statutory grounds.",
-      "ratio": "Removal from office alone does not establish oppression; statutory conditions must be proved.",
+      "judgment": "The Supreme Court set aside the appellate tribunal's orders and dismissed the minority group's case.",
+      "ratio": "A tribunal must connect the conduct complained of to oppression or prejudice and apply the statutory conditions for relief. Removal from an executive office alone is insufficient.",
       "relevance": "Oppression and mismanagement",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Tata Consultancy Services Ltd. v. Cyrus Investments Pvt. Ltd. 2021 judgment",
       "relatedSections": [
         "s241"
       ],
       "foundationSections": [
         "s241"
-      ]
+      ],
+      "caseId": "tata-consultancy-services-ltd-v-cyrus-investments-pvt-ltd"
     },
     {
       "id": "miheer",
       "title": "Miheer H. Mafatlal v. Mafatlal Industries Ltd.",
-      "year": 1997,
+      "year": 1996,
       "court": "Supreme Court of India",
-      "facts": "Minority shareholder objected to proposed amalgamation scheme.",
+      "facts": "Miheer Mafatlal, a shareholder, objected to an amalgamation involving Mafatlal Industries.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 230–232",
-      "judgment": "Court upheld scheme within limited sanction review.",
-      "ratio": "Court checks statutory compliance, fairness and legality, not commercial wisdom of informed majority.",
+      "judgment": "The Supreme Court upheld sanction. The shareholders received the same offer in their capacity as equity holders.",
+      "ratio": "The sanctioning court examines legality, fair representation, adequate information and basic fairness. It does not renegotiate a commercially reasonable scheme approved by the required majority.",
       "relevance": "Reconstruction and amalgamation",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Miheer H. Mafatlal v. Mafatlal Industries Ltd. 1997 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Miheer H. Mafatlal v. Mafatlal Industries Ltd. 1996 judgment",
       "relatedSections": [
         "s230"
       ],
       "foundationSections": [
         "s230"
-      ]
+      ],
+      "caseId": "miheer-h-mafatlal-v-mafatlal-industries-ltd"
     },
     {
       "id": "hindustan",
       "title": "Hindustan Lever Employees' Union v. Hindustan Lever Ltd.",
-      "year": 1995,
+      "year": 1994,
       "court": "Supreme Court of India",
-      "facts": "Employees challenged merger and valuation.",
+      "facts": "The Hindustan Lever Employees’ Union and other objectors challenged the merger of Tata Oil Mills with Hindustan Lever.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 230–232",
-      "judgment": "Court examined fairness and statutory process.",
-      "ratio": "Valuation is primarily expert judgment subject to review for unfairness or illegality.",
+      "judgment": "The Supreme Court upheld sanction. The experts had used recognised considerations, and the objections did not establish statutory illegality or unfairness warranting interference.",
+      "ratio": "Valuation for an amalgamation calls for expert judgment. A supported valuation accepted through the statutory process can stand unless material error, unfairness or illegality is shown.",
       "relevance": "Reconstruction and amalgamation",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Hindustan Lever Employees' Union v. Hindustan Lever Ltd. 1995 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Hindustan Lever Employees' Union v. Hindustan Lever Ltd. 1994 judgment",
       "relatedSections": [
         "s230"
       ],
       "foundationSections": [
         "s230"
-      ]
+      ],
+      "caseId": "hindustan-lever-employees-union-v-hindustan-lever-ltd"
     },
     {
       "id": "nclt",
       "title": "Union of India v. R. Gandhi, President, Madras Bar Association",
       "year": 2010,
       "court": "Supreme Court of India",
-      "facts": "Tribunalisation of company jurisdiction was constitutionally challenged.",
+      "facts": "R. Gandhi, president of the Madras Bar Association, challenged amendments to the Companies Act 1956. They proposed transferring functions, including work previously done by High Courts, to a National Company Law Tribunal and an appellate tribunal.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 408–421",
-      "judgment": "Court accepted tribunal framework subject to independence safeguards.",
-      "ratio": "Company tribunals must preserve judicial independence and appropriate composition.",
-      "relevance": "NCLT and NCLAT",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "judgment": "Parliament could create the tribunals, but their membership and independence safeguards required amendment.",
+      "ratio": "Moving judicial functions to a tribunal requires commensurate competence, independence and security. The legislature's choice of forum remains subject to those constitutional requirements.",
+      "relevance": "Explain why company disputes could move from High Courts to the NCLT and which safeguards had to accompany the transfer.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Union of India v. R. Gandhi, President, Madras Bar Association 2010 judgment",
       "relatedSections": [
         "s408"
       ],
       "foundationSections": [
         "s408"
-      ]
+      ],
+      "caseId": "union-of-india-v-r-gandhi-president-madras-bar-association"
     },
     {
       "id": "ebrahimi",
       "title": "Ebrahimi v. Westbourne Galleries Ltd.",
-      "year": 1973,
-      "court": "United Kingdom (historical common-law authority)",
-      "facts": "Former partners operated through company and one was excluded from management.",
+      "year": 1972,
+      "court": "House of Lords",
+      "facts": "Ebrahimi and Nazar ran a carpet business as partners before incorporating Westbourne Galleries.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 270–273",
-      "judgment": "Just and equitable winding up was granted.",
-      "ratio": "Equitable considerations may apply in quasi-partnership companies.",
+      "judgment": "The House of Lords ordered winding up on the just and equitable ground.",
+      "ratio": "Equitable considerations may qualify the exercise of strict corporate rights where a personal association rests on mutual confidence and participation in management.",
       "relevance": "Winding up: grounds and modes",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Ebrahimi v. Westbourne Galleries Ltd. 1973 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Ebrahimi v. Westbourne Galleries Ltd. 1972 judgment",
       "relatedSections": [
         "s270"
       ],
       "foundationSections": [
         "s270"
-      ]
+      ],
+      "caseId": "ebrahimi-v-westbourne-galleries-ltd"
     },
     {
       "id": "hindover",
       "title": "Hind Overseas Pvt. Ltd. v. Raghunath Prasad Jhunjhunwalla",
-      "year": 1976,
+      "year": 1975,
       "court": "Supreme Court of India",
-      "facts": "Shareholder sought winding up on just and equitable ground.",
+      "facts": "Raghunath Prasad Jhunjhunwalla and his associates held the smaller share in Hind Overseas, an iron and steel business formed after discussions about working together.",
       "foundation": "Revision foundation: Companies Act, 2013 Sections 270–273",
-      "judgment": "Court cautioned against winding up where alternative remedies exist and conditions absent.",
-      "ratio": "Just and equitable winding up is exceptional, not a substitute for ordinary shareholder disputes.",
+      "judgment": "The shareholder dispute did not justify winding up the company on the just and equitable ground.",
+      "ratio": "Partnership principles are relevant only where the facts justify them. A private company is not automatically wound up whenever mutual confidence declines.",
       "relevance": "Winding up: grounds and modes",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Hind Overseas Pvt. Ltd. v. Raghunath Prasad Jhunjhunwalla 1976 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Hind Overseas Pvt. Ltd. v. Raghunath Prasad Jhunjhunwalla 1975 judgment",
       "relatedSections": [
         "s270"
       ],
       "foundationSections": [
         "s270"
-      ]
+      ],
+      "caseId": "hind-overseas-pvt-ltd-v-raghunath-prasad-jhunjhunwalla"
     },
     {
       "id": "swiss",
       "title": "Swiss Ribbons Pvt. Ltd. v. Union of India",
       "year": 2019,
       "court": "Supreme Court of India",
-      "facts": "IBC classification and process faced constitutional challenge.",
+      "facts": "Swiss Ribbons and other petitioners challenged parts of the Insolvency and Bankruptcy Code.",
       "foundation": "Revision foundation: Insolvency and Bankruptcy Code, 2016 Sections 7, 9, 10; Insolvency and Bankruptcy Code, 2016 Sections 33, 53",
-      "judgment": "Court upheld the core insolvency framework.",
-      "ratio": "IBC prioritises resolution and revival rather than mere recovery; liquidation is last resort.",
+      "judgment": "The Supreme Court upheld the challenged statutory framework. The roles of financial lenders in evaluating viability and restructuring debt justified different treatment in the resolution process.",
+      "ratio": "A classification between creditor groups can constitutionally serve the Code’s objective of resolving insolvency and preserving viable businesses when the differences bear a rational connection to those aims.",
       "relevance": "Winding up: grounds and modes; Liquidator, contributories and preferential payments",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Swiss Ribbons Pvt. Ltd. v. Union of India 2019 judgment",
       "relatedSections": [
         "ibc",
@@ -1613,7 +1653,8 @@
       "foundationSections": [
         "ibc",
         "ibc33"
-      ]
+      ],
+      "caseId": "swiss-ribbons-pvt-ltd-v-union-of-india"
     }
   ],
   "sections": [

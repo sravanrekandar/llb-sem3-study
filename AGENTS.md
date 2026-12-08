@@ -5,10 +5,11 @@ This repository serves the Andhra University Semester III LL.B. study guide as a
 ## Navigation and study content
 
 - `index.html` loads the shared shell. The home view and hash router live in `assets/app.js`. Edit `data/catalog.json` for paper names, menus and file paths. Use relative asset paths so the site works under a GitHub Pages project path and in the Android app.
-- Study material lives in `data/subjects/` and `data/answers/`. Preserve record IDs and hash routes when revising an existing entry. Bookmarks, study progress and audio manifests refer to those IDs.
-- For generated answer changes, edit the corresponding inputs under `scripts/` and run `python3 scripts/build_answers.py`. Review the changes to both JSON directories. The older `build_data.py` and `expand_subjects.py` scripts overwrite subject data with seed content.
+- Written prose lives in `content/`. Keep one case brief and its exam card in `content/cases/<shared-id>.md`. Reuse it through each paper’s `cases.md` and preserve the local route IDs. The app reads `data/subjects/`, `data/answers/` and the generated case bundle. Preserve record IDs and hash routes when revising an existing entry. Bookmarks, study progress and audio manifests refer to those IDs.
+- For new or expanded case briefs, use the [write-case-brief skill](.agents/skills/write-case-brief/SKILL.md) and [case law page standard](docs/case-law/README.md). Edit the Markdown, then run `python3 scripts/case_briefs.py build` and `python3 scripts/case_briefs.py check` in the case-authoring environment.
+- For exam answers, use the [write-exam-answer skill](.agents/skills/write-exam-answer/SKILL.md) and [content standard](content/README.md). Edit the paper’s Markdown in `content/`. Use the [written-content batch](docs/content-build.md) to build the static reading edition and check generated app data. The older `build_data.py` and `expand_subjects.py` scripts overwrite subject data with seed content.
 
-- Previous-year answer text and page/question references live in the matching `.txt` and `.refs` files in `scripts/past_papers/`. Keep `coverage.txt` in printed question order. Rebuilding the answer bank also regenerates the priority list and complete paper index in `PREVIOUS_YEAR_QUESTIONS.md`.
+- Previous-year answer text lives in `content/<paper>/past-papers.md`. Keep its page/question references in `scripts/past_papers/<paper>.refs` and `coverage.txt` in printed question order. Rebuilding the answer bank also regenerates the priority list and complete paper index in `PREVIOUS_YEAR_QUESTIONS.md`.
 
 ## Audio
 

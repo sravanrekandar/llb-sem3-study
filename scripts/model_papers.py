@@ -1,6 +1,8 @@
 """Import the curated gaps from the Semester III model-paper collection."""
 import re
 from pathlib import Path
+from written_sources import entries
+from answer_words import count_blocks
 
 INPUT = Path(__file__).resolve().parent / "past_papers"
 PAPERS = ["property", "labour", "interpretation", "company", "administrative"]
@@ -42,37 +44,61 @@ def rank(refs):
     return "backup"
 
 
-def entries_for(subject):
-    def rows(ext):
-        return [line.split("|") for line in (INPUT / f"{subject}.{ext}").read_text().splitlines()
-                if line.strip() and not line.startswith("#")]
-
-    questions = rows("txt")
-    sources = rows("refs")
+def entries_for(subject, records):
+    cases = {c["id"]: c for c in records["cases"]}
+    sections = {p["id"]: p for p in records["sections"]}
+    sources = [line.split("|") for line in (INPUT / f"{subject}.refs").read_text().splitlines()
+               if line.strip() and not line.startswith("#")]
     refs = {slug: [source_ref(subject, ref) for ref in cites.split(",")] for slug, cites in sources}
+    questions = list(entries(subject, "past-papers.md"))
     ids = {row[0] for row in questions}
-    if len(ids) != len(questions) or ids != set(refs) or len(refs) != len(sources):
+    if ids != set(refs) or len(refs) != len(sources):
         raise ValueError(f"{subject}: question and reference IDs differ: {ids ^ set(refs)}")
-    for slug, topic, prompt, *paragraphs in questions:
+    for slug, metadata, headings, values in questions:
+        match = re.fullmatch(r"<!-- topic: ([a-z0-9-]+) -->"
+                             r"(?:\s*<!-- cases: ([a-z0-9,-]*) \| sections: ([a-z0-9,-]*) -->)?", metadata)
+        if not match:
+            raise ValueError(f"{subject}/{slug}: expected topic comment")
+        topic = match[1]
+        prompt, *paragraphs = values
         citations = refs[slug]
         part = max(r["part"] for r in citations)
+        body_headings = (["Applicable law", "Application to the facts", "Conclusion"] if part == "C"
+                         else ["Answer"] + ["Development"] * (len(paragraphs) - 1))
+        issue = None
+        if part == "C" and headings[1:2] == ["Issue"]:
+            issue, *paragraphs = paragraphs
+            body_headings.insert(0, "Issue")
+        if headings != ["Question", *body_headings]:
+            raise ValueError(f"{subject}/{slug}: expected Question followed by {body_headings}")
         if part == "C":
             if len(paragraphs) != 3 or any(r["part"] != "C" for r in citations):
                 raise ValueError(f"{subject}/{slug}: expected one rule, application and conclusion")
-            issue = re.split(r"(?<=[.!?])\s+", prompt)[-1]
+            issue = issue or re.split(r"(?<=[.!?])\s+", prompt)[-1]
             blocks = list(zip(["Facts", "Issue", "Applicable law", "Application to the facts", "Conclusion"],
                               [prompt, issue, *paragraphs]))
         else:
             blocks = [("Answer" if i == 0 else "Development", para) for i, para in enumerate(paragraphs)]
+        blocks = [dict(heading=h, text=t) for h, t in blocks]
+        case_ids = match[2].split(",") if match[2] else []
+        section_ids = match[3].split(",") if match[3] else []
+        if set(case_ids) - cases.keys() or set(section_ids) - sections.keys():
+            raise ValueError(f"{subject}/{slug}: unknown authority ID")
+        if section_ids:
+            rule = next((b for b in blocks if b["heading"] == "Applicable law"), blocks[0])
+            rule["sections"] = section_ids
+        if case_ids:
+            position = len(blocks) - 2 if part == "C" else len(blocks)
+            blocks.insert(position, dict(heading="Case laws", cases=case_ids, detail=part != "A"))
         yield dict(id="pyq-" + slug, part=part, topic=topic, topicIds=[topic], prompt=prompt,
-                   blocks=[dict(heading=h, text=t) for h, t in blocks], paperRefs=citations,
+                   blocks=blocks, paperRefs=citations,
                    priority=rank(citations), source=SOURCE,
-                   wordCount=sum(len(h.split()) + len(t.split()) for h, t in blocks),
+                   wordCount=count_blocks(blocks, cases, sections),
                    kind="IRAC model answer" if part == "C" else "compact model answer")
 
 
 def add_paper_questions(subject, bank, clusters):
-    for answer in entries_for(subject["id"]):
+    for answer in entries_for(subject["id"], subject):
         key, topic = answer["id"], answer["topic"]
         if topic not in bank["topicAnswers"]:
             raise ValueError(f'{subject["id"]}/{key}: unknown topic {topic}')

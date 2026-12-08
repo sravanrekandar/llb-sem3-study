@@ -6,6 +6,10 @@ A mobile-first, dark-mode static study app for Andhra University, 3-year LL.B., 
 
 **Run and maintain:** [Local preview](#local-preview) · [Android build](#build-the-offline-android-app) · [Google Vids pacing](#control-generation-pace) · [Contributor instructions](AGENTS.md)
 
+## Author and build written content
+
+Use the [exam content standard](content/README.md) for source ownership, Part A/B/C answers and in-question case law. Review the Markdown, then run the [written-content batch](docs/content-build.md) for a standalone HTML reading edition and the app’s generated data. For a full judgment page, use the [case brief workflow](docs/case-law/README.md).
+
 ## Build the offline Android app
 
 From the project folder, run:
@@ -110,7 +114,7 @@ Then visit `http://localhost:8000/`. Do not rely on double-clicking `index.html`
 ## What is included
 
 - All five Semester III papers are populated and available from the home screen and menus. This release preserves Administrative Law record IDs and the original browser progress storage format.
-- Across the five papers: 194 topics, 330 subject-specific case records, 230 provision entries and 76 worked Part C problems. A case used across multiple subjects can appear in each relevant subject. Within a subject, shared cases are stored once and cross-linked.
+- Across the five papers: 194 topics, 322 distinct decisions linked from 330 paper entries, 230 provision entries and 76 worked Part C problems. The [case library](content/cases/README.md) stores one brief per decision. The global index lists each judgment once, and each paper links to it with its own syllabus context.
 
 | Subject | Topics | Cases | Provisions | Problems | Questions with full audio |
 |---|---:|---:|---:|---:|---:|
@@ -151,11 +155,11 @@ sem3-study/
       interpretation.json        Interpretation content
   data/answers/                  One answer-bank JSON per subject
   data/audio/                    Audio manifests, transcripts and script ZIPs
+  content/                       Per-paper exam prose and focused answers in Markdown
+  docs/case-law/                 Authored master briefs
   scripts/
-    answer_notes.txt             Curated topic-specific answer prose
+    study_content.py             Build/check derived data and standalone reading HTML
     question_aliases.txt         Internal questions and topic mappings
-    problem_guidance.txt         Worked application and conclusion notes
-    extra_problems.txt           New supplementary problem records
     build_answers.py             Regenerate answer banks and append new problems
     validate_answers.py          Answer coverage and reference/word-budget validation
     build_data.py                Optional initial Administrative Law data generator
@@ -164,7 +168,7 @@ sem3-study/
   README.md                      This guide
 ```
 
-`data/subjects/*.json` is the runtime source of truth. `build_data.py` is provided for the initial dataset only; running it again overwrites `administrative.json` with the original seed, so **do not run it after manually editing that JSON** unless you intend to reset the seed. `expand_subjects.py` similarly overwrites the other four subject JSON files. Back up custom edits before running either generator. GitHub Pages serves the app directly; no Python script runs in the browser or is required for deployment.
+`data/subjects/*.json` combines the structured index with prose compiled from Markdown. Edit the Markdown for prose and the index for relationships. `build_data.py` is provided for the initial dataset only; running it again overwrites `administrative.json` with the original seed, so **do not run it after manually editing that JSON** unless you intend to reset the seed. `expand_subjects.py` similarly overwrites the other four subject JSON files. Back up custom edits before running either generator. GitHub Pages serves the app directly; no Python script runs in the browser or is required for deployment.
 
 ## Answer data schema and maintenance
 
@@ -198,7 +202,7 @@ Each catalog subject has `answersFile`, such as `data/answers/property.json`. A 
 }
 ```
 
-The example is abbreviated; real records are complete. `blocks` are ordered reading sections. `text` is plain prose, `sections` references provision IDs, `cases` references case IDs and `detail` determines whether facts and judgment are displayed in addition to ratio. `questions` contains the same answer fields plus a stable `id` and primary `topic`; `problemAnswers` uses the problem ID as key. `relatedProblems` holds explicit direct and related IDs. Problem `case` may be null for purely statutory scenarios; do not invent an authority. Add both A/B entries when adding a topic; maintain all reference IDs. To edit content, either modify runtime JSON directly or update the curated text files and rerun `python scripts/build_answers.py`; the latter overwrites generated answer JSON, so back up manual edits first. The legacy seed generators reset the original subject datasets; if deliberately regenerating those, run `build_answers.py` afterwards to restore the supplementary problems and answers. For custom topics, extend `answer_notes.txt` before regenerating.
+The example is abbreviated; real records are complete. `blocks` are ordered reading sections. `text` is plain prose, `sections` references provision IDs, `cases` references case IDs and `detail` determines whether facts and judgment are displayed in addition to ratio. `questions` contains the same answer fields plus a stable `id` and primary `topic`; `problemAnswers` uses the problem ID as key. `relatedProblems` holds explicit direct and related IDs. Problem `case` may be null for purely statutory scenarios; do not invent an authority. Add both A/B entries when adding a topic; maintain all reference IDs. Edit the [Markdown sources](content/README.md) and regenerate with `python scripts/study_content.py build`. For new topic answers, add the topic to the subject data and its matching notes to `content/<paper>/topics.md`. The legacy seed generators reset the original subject datasets.
 
 Validate changes locally:
 
@@ -213,7 +217,7 @@ The application has no runtime build requirement. The validators check record co
 
 ## Add or revise content without touching HTML or JavaScript
 
-Edit a subject's JSON file with a text editor. Keep valid JSON (double quotes, no trailing commas). The subject ID must match `catalog.json`. Change `status` from `placeholder` to `ready` once there is study material. The same generic screens handle every paper. The topic arrays determine study ordering inside each priority group.
+Edit prose in the [Markdown sources](content/README.md). For IDs, priorities and reference relationships, edit the subject JSON. Keep valid JSON (double quotes, no trailing commas). The subject ID must match `catalog.json`. Change `status` from `placeholder` to `ready` once there is study material. The same generic screens handle every paper. The topic arrays determine study ordering inside each priority group.
 
 ### Subject schema
 
@@ -245,6 +249,8 @@ Edit a subject's JSON file with a text editor. Keep valid JSON (double quotes, n
 ```
 
 ### Case record
+
+The [case-writing workflow](docs/case-law/README.md#start-build-and-check-a-brief) includes the repository skill, reusable Markdown and HTML templates, and commands to start, build and validate a case page. The [worked Kraipak brief](content/cases/a-k-kraipak-v-union-of-india.md) shows how to explain a judgment, its significance and its application in plain English. The JSON below describes the runtime format. Author the judgment and compact exam card together in [the shared case library](content/cases/README.md). Each paper’s `cases.md` maps its existing local IDs to those shared files.
 
 ```json
 {

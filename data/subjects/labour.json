@@ -616,36 +616,37 @@
     {
       "id": "allindia",
       "title": "All India Bank Employees' Association v. National Industrial Tribunal",
-      "year": 1962,
+      "year": 1961,
       "court": "Supreme Court of India",
-      "facts": "Bank employees challenged restrictions affecting union activities.",
+      "facts": "The All India Bank Employees’ Association wanted information about banks’ undisclosed reserves during industrial adjudication.",
       "foundation": "Revision foundation: Constitution of India Article 19(1)(c)",
-      "judgment": "The Court distinguished the freedom to form a union from guaranteed achievement of its aims.",
-      "ratio": "Article 19(1)(c) does not itself guarantee collective bargaining, recognition or strike.",
+      "judgment": "The Court dismissed the challenge. The bank employees remained free to organise.",
+      "ratio": "The constitutional right to form an association does not by itself guarantee recognition, successful collective bargaining or every form of industrial action. Specific legislation can confer further rights.",
       "relevance": "Trade union: meaning, movement and objectives; Trade union registration; Union rights, liabilities, funds and immunity; Recognition and multiplicity of unions; Unfair labour practices",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "All India Bank Employees' Association v. National Industrial Tribunal 1962 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "All India Bank Employees' Association v. National Industrial Tribunal 1961 judgment",
       "relatedSections": [
         "a19"
       ],
       "foundationSections": [
         "a19"
-      ]
+      ],
+      "caseId": "all-india-bank-employees-association-v-national-industrial-tribunal"
     },
     {
       "id": "br",
       "title": "B.R. Singh v. Union of India",
-      "year": 1990,
+      "year": 1989,
       "court": "Supreme Court of India",
-      "facts": "Employees faced action connected with industrial protest.",
+      "facts": "B.R. Singh and fellow employees of the Trade Fair Authority of India challenged disciplinary action after protests over housing, pay and regularisation of casual workers.",
       "foundation": "Revision foundation: Constitution of India Article 19(1)(c); Industrial Disputes Act, 1947 (historical syllabus law) Sections 22–24",
-      "judgment": "The Court discussed the importance of collective action while recognising statutory restrictions.",
-      "ratio": "Strike is a significant industrial weapon, not an unrestricted fundamental right.",
+      "judgment": "The Court examined what each group of workers had done, the statutory restrictions actually applicable and the procedure used.",
+      "ratio": "A strike is a recognised means of collective bargaining subject to legal restrictions. Participation alone does not establish every charge or justify dispensing with a disciplinary inquiry.",
       "relevance": "Collective bargaining; Negotiation and pressure techniques; Strike: kinds, restrictions and wages",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "B.R. Singh v. Union of India 1990 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "B.R. Singh v. Union of India 1989 judgment",
       "relatedSections": [
         "a19",
         "id22"
@@ -653,20 +654,21 @@
       "foundationSections": [
         "a19",
         "id22"
-      ]
+      ],
+      "caseId": "b-r-singh-v-union-of-india"
     },
     {
       "id": "pudr",
       "title": "People's Union for Democratic Rights v. Union of India",
       "year": 1982,
       "court": "Supreme Court of India",
-      "facts": "Workers on Asian Games projects were paid below statutory minimum wages.",
+      "facts": "The People's Union for Democratic Rights sent investigators to the construction sites for the Asian Games in Delhi.",
       "foundation": "Revision foundation: Constitution of India Article 23; Constitution of India Articles 38, 39, 41–43A",
-      "judgment": "The Court enforced labour protections under Article 23.",
-      "ratio": "Labour for less than minimum wage due to economic compulsion can be forced labour.",
-      "relevance": "Labour welfare: laissez-faire to welfare State; Unorganised and vulnerable labour",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "judgment": "The Court entertained the letter under Article 32. It held that economic compulsion can force a worker to accept less than the legal minimum.",
+      "ratio": "Article 23 reaches forced labour imposed by private persons as well as the State. Paying below the minimum for labour extracted under economic compulsion engages that protection.",
+      "relevance": "Follow the wage from the contractor through the intermediary to the worker when testing economic compulsion under Article 23.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "People's Union for Democratic Rights v. Union of India 1982 judgment",
       "relatedSections": [
         "a23",
@@ -675,41 +677,43 @@
       "foundationSections": [
         "a23",
         "a39"
-      ]
+      ],
+      "caseId": "peoples-union-for-democratic-rights-v-union-of-india"
     },
     {
       "id": "sanjit",
       "title": "Sanjit Roy v. State of Rajasthan",
       "year": 1983,
       "court": "Supreme Court of India",
-      "facts": "Famine relief workers were paid below minimum wage.",
-      "foundation": "Revision foundation: Constitution of India Article 23",
-      "judgment": "The Court held relief work did not justify payment below minimum wage.",
-      "ratio": "Public welfare projects cannot evade Article 23 wage protection.",
+      "facts": "Rajasthan reduced drought-relief workers’ daily pay when their gang missed its roadbuilding target.",
+      "foundation": "Minimum Wages Act 1948 notification and section 3 of the Rajasthan relief-work exemption Act. The two opinions relied on Articles 23 and 14 respectively.",
+      "judgment": "Rajasthan had to pay the shortfall. Both judges agreed on the order.",
+      "ratio": "Famine relief and departmental targets did not displace the notified daily minimum wage.",
       "relevance": "Labour welfare: laissez-faire to welfare State",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "Justice Bhagwati relied on forced labour under Article 23. Justice Pathak relied on equality under Article 14.",
+      "verification": "Checked against [1983] 2 SCR 271, pp. 274–286.",
       "sourceQuery": "Sanjit Roy v. State of Rajasthan 1983 judgment",
       "relatedSections": [
         "a23"
       ],
       "foundationSections": [
         "a23"
-      ]
+      ],
+      "caseId": "sanjit-roy-v-state-of-rajasthan"
     },
     {
       "id": "bandhua",
       "title": "Bandhua Mukti Morcha v. Union of India",
-      "year": 1984,
+      "year": 1983,
       "court": "Supreme Court of India",
-      "facts": "PIL alleged bonded labour in stone quarries.",
+      "facts": "An organisation approached the Court concerning bonded labourers unable to vindicate their own rights.",
       "foundation": "Revision foundation: Constitution of India Article 23; Constitution of India Articles 38, 39, 41–43A",
-      "judgment": "The Court directed investigation and enforcement of statutory protections.",
-      "ratio": "State must identify and release bonded labour and enforce welfare laws.",
-      "relevance": "Labour welfare: laissez-faire to welfare State; Unorganised and vulnerable labour",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Bandhua Mukti Morcha v. Union of India 1984 judgment",
+      "judgment": "The Court treated the letter as an Article 32 petition and used commissioners to investigate conditions.",
+      "ratio": "A bona fide representative can invoke Article 32 for people unable to act for themselves. The Court may gather facts and direct public authorities to perform their constitutional and statutory duties.",
+      "relevance": "Identify the steps needed to find, release and rehabilitate bonded workers and enforce protections at the quarries.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Bandhua Mukti Morcha v. Union of India 1983 judgment",
       "relatedSections": [
         "a23",
         "a39"
@@ -717,21 +721,22 @@
       "foundationSections": [
         "a23",
         "a39"
-      ]
+      ],
+      "caseId": "bandhua-mukti-morcha-v-union-of-india"
     },
     {
       "id": "rangaswami",
       "title": "Rangaswami v. Registrar of Trade Unions",
-      "year": 1962,
+      "year": 1960,
       "court": "Madras High Court",
-      "facts": "Employees of the Raj Bhavan sought trade union registration.",
+      "facts": "Rangaswami sought registration of a union of household and other employees of the Governor’s Raj Bhavan in Madras.",
       "foundation": "Revision foundation: Trade Unions Act, 1926 (historical syllabus law) Section 2(h); Trade Unions Act, 1926 (historical syllabus law) Sections 4–9",
-      "judgment": "The Court upheld refusal of registration because the employment did not fall within the relevant historical trade or industry requirement.",
-      "ratio": "Historical registration depends on statutory character of the employment.",
+      "judgment": "The Madras High Court upheld refusal of registration. It examined what the staff served collectively and found household service of the Governor on these facts outside the relevant statutory trade-dispute relationship.",
+      "ratio": "The nature of the establishment and the relationship the proposed union seeks to regulate matter. The workers’ individual crafts alone do not determine statutory registration.",
       "relevance": "Trade union: meaning, movement and objectives; Trade union registration",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Rangaswami v. Registrar of Trade Unions 1962 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Rangaswami v. Registrar of Trade Unions 1960 judgment",
       "relatedSections": [
         "tu2",
         "tu4"
@@ -739,21 +744,22 @@
       "foundationSections": [
         "tu2",
         "tu4"
-      ]
+      ],
+      "caseId": "rangaswami-v-registrar-of-trade-unions"
     },
     {
       "id": "balmer",
       "title": "Balmer Lawrie Workers' Union v. Balmer Lawrie & Co.",
-      "year": 1985,
+      "year": 1984,
       "court": "Supreme Court of India",
-      "facts": "A dispute arose over recognition and representation of unions.",
+      "facts": "A minority union at Balmer Lawrie challenged the statutory bargaining privileges of the recognised union and a settlement providing for a deduction from arrears won for the workforce.",
       "foundation": "Revision foundation: Trade Unions Act, 1926 (historical syllabus law) Sections 4–9; Constitution of India Article 19(1)(c)",
-      "judgment": "The Court examined the validity of recognition arrangements.",
-      "ratio": "Statutory recognition and the right to form a union are distinct.",
+      "judgment": "The Court upheld the statutory scheme and dismissed the appeal.",
+      "ratio": "Exclusive representation by a recognised union can coexist with freedom to belong to a minority union. The deduction in this settlement was tied to benefits obtained for those accepting it.",
       "relevance": "Trade union: meaning, movement and objectives; Trade union registration; Recognition and multiplicity of unions",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Balmer Lawrie Workers' Union v. Balmer Lawrie & Co. 1985 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Balmer Lawrie Workers' Union v. Balmer Lawrie & Co. 1984 judgment",
       "relatedSections": [
         "tu4",
         "a19"
@@ -761,20 +767,21 @@
       "foundationSections": [
         "tu4",
         "a19"
-      ]
+      ],
+      "caseId": "balmer-lawrie-workers-union-v-balmer-lawrie-and-co"
     },
     {
       "id": "food",
       "title": "Food Corporation of India Staff Union v. Food Corporation of India",
       "year": 1995,
       "court": "Supreme Court of India",
-      "facts": "Rival unions sought recognition as representative union.",
+      "facts": "The Food Corporation of India had several registered unions.",
       "foundation": "Revision foundation: Constitution of India Article 19(1)(c); Industrial Relations Code, 2020 (effective 21 November 2025) Section 14",
-      "judgment": "The Court prescribed a secret ballot procedure in that dispute.",
-      "ratio": "Democratic assessment of representative support can resolve recognition disputes.",
+      "judgment": "The Court ordered the Chief Labour Commissioner and FCI to conduct a supervised election.",
+      "ratio": "Where the parties agreed to assess support by secret ballot, a reliable vote required an independently supervised process and clear ground rules.",
       "relevance": "Recognition and multiplicity of unions",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Food Corporation of India Staff Union v. Food Corporation of India 1995 judgment",
       "relatedSections": [
         "a19",
@@ -783,21 +790,22 @@
       "foundationSections": [
         "a19",
         "ir14"
-      ]
+      ],
+      "caseId": "food-corporation-of-india-staff-union-v-food-corporation-of-india"
     },
     {
       "id": "rohtas",
       "title": "Rohtas Industries Ltd. v. Rohtas Industries Staff Union",
-      "year": 1976,
+      "year": 1975,
       "court": "Supreme Court of India",
-      "facts": "An arbitral award imposed damages following a strike.",
+      "facts": "Workers at Rohtas Industries and a related employer went on strike amid union rivalry.",
       "foundation": "Revision foundation: Trade Unions Act, 1926 (historical syllabus law) Sections 17–18; Industrial Disputes Act, 1947 (historical syllabus law) Sections 22–24",
-      "judgment": "The Court scrutinised and set aside the damages award.",
-      "ratio": "Strike illegality alone does not automatically justify an award of tort damages.",
+      "judgment": "The Court left the setting aside of the damages award intact and dismissed the employers’ appeal.",
+      "ratio": "An illegal strike can carry the consequences the labour statute prescribes. An employer seeking additional compensation must establish a legal basis for that claim.",
       "relevance": "Union rights, liabilities, funds and immunity; Strike: kinds, restrictions and wages; Reference and voluntary arbitration",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Rohtas Industries Ltd. v. Rohtas Industries Staff Union 1976 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Rohtas Industries Ltd. v. Rohtas Industries Staff Union 1975 judgment",
       "relatedSections": [
         "tu17",
         "id22"
@@ -805,167 +813,176 @@
       "foundationSections": [
         "tu17",
         "id22"
-      ]
+      ],
+      "caseId": "rohtas-industries-ltd-v-rohtas-industries-staff-union"
     },
     {
       "id": "herbert",
       "title": "Herbertsons Ltd. v. Workmen",
-      "year": 1977,
+      "year": 1976,
       "court": "Supreme Court of India",
-      "facts": "A negotiated settlement was challenged by workers.",
+      "facts": "Herbertsons negotiated revised terms with a union representing its workforce while the company’s challenge to an industrial award was pending.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Sections 18–19",
-      "judgment": "The Court evaluated the settlement as a whole.",
-      "ratio": "A fair collective settlement should not be dissected clause by clause.",
+      "judgment": "The Court accepted the negotiated terms as fair and substituted the settlement for the tribunal’s award.",
+      "ratio": "When reviewing a genuinely negotiated settlement for fairness, examine its overall effect, bargaining circumstances and representation. One concession alone rarely decides the question.",
       "relevance": "Collective bargaining; Awards and settlements: binding effect",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Herbertsons Ltd. v. Workmen 1977 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Herbertsons Ltd. v. Workmen 1976 judgment",
       "relatedSections": [
         "id18"
       ],
       "foundationSections": [
         "id18"
-      ]
+      ],
+      "caseId": "herbertsons-ltd-v-workmen"
     },
     {
       "id": "barauni",
       "title": "Barauni Refinery Pragatisheel Shramik Parishad v. Indian Oil Corporation",
-      "year": 1991,
+      "year": 1990,
       "court": "Supreme Court of India",
-      "facts": "A union disputed terms covered by an existing settlement.",
+      "facts": "Refinery employees at Indian Oil retired at 58 while staff in another division retired at 60. After a conciliation settlement addressed the unions’ charter of demands, refinery unions tried to raise the retirement age through modification of the standing orders.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Sections 18–19",
-      "judgment": "The Court recognised its binding effect.",
-      "ratio": "A conciliation settlement binds the statutory class, including non-signatories.",
+      "judgment": "The Court dismissed the appeals. Increasing the age during the settlement’s operation would conflict with its terms, including the undertaking about further demands.",
+      "ratio": "A conciliation settlement that binds the workforce cannot be bypassed by pursuing substantially the same demand through a different statutory procedure while the agreement operates.",
       "relevance": "Collective bargaining; Awards and settlements: binding effect",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Barauni Refinery Pragatisheel Shramik Parishad v. Indian Oil Corporation 1991 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Barauni Refinery Pragatisheel Shramik Parishad v. Indian Oil Corporation 1990 judgment",
       "relatedSections": [
         "id18"
       ],
       "foundationSections": [
         "id18"
-      ]
+      ],
+      "caseId": "barauni-refinery-pragatisheel-shramik-parishad-v-indian-oil-corporation"
     },
     {
       "id": "bangalore",
       "title": "Bangalore Water Supply & Sewerage Board v. A. Rajappa",
       "year": 1978,
       "court": "Supreme Court of India",
-      "facts": "Employees of statutory and service organisations raised industrial jurisdiction issues.",
+      "facts": "Rajappa and other water-board employees sought recovery of sums deducted as disciplinary fines.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Section 2(j)",
-      "judgment": "The Court adopted the broad triple test under the historical ID Act.",
-      "ratio": "Systematic activity, employer-worker cooperation and production or distribution of goods or services to satisfy human wants ordinarily indicate industry, subject to exceptions.",
+      "judgment": "The seven-judge Bench rejected the jurisdictional objection. Organised cooperation between employer and employees produced a service satisfying human wants.",
+      "ratio": "The historical test looked for systematic activity, employer–employee cooperation and production or distribution of goods or services for human wants. In mixed organisations the dominant activity mattered, with a narrow treatment of sovereign functions.",
       "relevance": "Definition of industry",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Bangalore Water Supply & Sewerage Board v. A. Rajappa 1978 judgment",
       "relatedSections": [
         "idj"
       ],
       "foundationSections": [
         "idj"
-      ]
+      ],
+      "caseId": "bangalore-water-supply-and-sewerage-board-v-a-rajappa"
     },
     {
       "id": "dimakuchi",
       "title": "Workmen of Dimakuchi Tea Estate v. Management of Dimakuchi Tea Estate",
       "year": 1958,
       "court": "Supreme Court of India",
-      "facts": "Workers espoused a dispute about a dismissed medical officer.",
+      "facts": "Workers at Dimakuchi Tea Estate took up the dismissal of Dr K.P. Banerjee, an assistant medical officer who was outside the statutory definition of workman on the facts.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Sections 2(k), 2A",
-      "judgment": "The Court examined the relationship between workers and the person concerned.",
-      "ratio": "An industrial dispute concerning any person requires a direct or substantial interest of workmen.",
+      "judgment": "By majority the Court dismissed the appeal. The workers had shown no direct or substantial interest in this particular doctor’s reinstatement sufficient to bring it within section 2(k).",
+      "ratio": "The words ‘any person’ can extend beyond a workman, but the disputing workers must have a real community of interest in that person’s employment or non-employment.",
       "relevance": "Industrial dispute and individual dispute",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Workmen of Dimakuchi Tea Estate v. Management of Dimakuchi Tea Estate 1958 judgment",
       "relatedSections": [
         "idk"
       ],
       "foundationSections": [
         "idk"
-      ]
+      ],
+      "caseId": "workmen-of-dimakuchi-tea-estate-v-management-of-dimakuchi-tea-estate"
     },
     {
       "id": "bombay",
       "title": "Bombay Union of Journalists v. The Hindu",
       "year": 1961,
       "court": "Supreme Court of India",
-      "facts": "A dismissal dispute was espoused by a union.",
+      "facts": "The Hindu ended Salivateeswaran’s engagement as its Bombay correspondent after he went on a European trip despite the newspaper’s objection.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Sections 2(k), 2A",
-      "judgment": "The Court considered whether sufficient collective support existed.",
-      "ratio": "Under the historical rule, a personal dispute required valid espousal except where statute deems it industrial.",
+      "judgment": "The Court dismissed the appeal. The required support within the establishment was missing at the relevant time, and a later endorsement could not retrospectively turn the reference into an industrial dispute.",
+      "ratio": "Under the historical rule on collective espousal, a union or an appreciable body of the concerned workers had to support the grievance at the material time.",
       "relevance": "Industrial dispute and individual dispute",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Bombay Union of Journalists v. The Hindu 1961 judgment",
       "relatedSections": [
         "idk"
       ],
       "foundationSections": [
         "idk"
-      ]
+      ],
+      "caseId": "bombay-union-of-journalists-v-the-hindu"
     },
     {
       "id": "hr",
       "title": "H.R. Adyanthaya v. Sandoz (India) Ltd.",
       "year": 1994,
       "court": "Supreme Court of India",
-      "facts": "Medical representatives claimed workman status.",
+      "facts": "H.R. Adyanthaya and other medical representatives sought industrial remedies in disputes with pharmaceutical employers, including Sandoz.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Section 2(s)",
-      "judgment": "The Court examined the nature of their actual duties.",
-      "ratio": "A worker must fall within a specified category; absence of managerial duties alone is insufficient.",
+      "judgment": "The Constitution Bench rejected that argument. The employee’s principal duties had to fit a positive occupational category.",
+      "ratio": "To classify a workman under the historical definition, identify the employee’s main work, match it to an included category, then consider exclusions or special statutory coverage.",
       "relevance": "Workman and worker",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "H.R. Adyanthaya v. Sandoz (India) Ltd. 1994 judgment",
       "relatedSections": [
         "ids"
       ],
       "foundationSections": [
         "ids"
-      ]
+      ],
+      "caseId": "h-r-adyanthaya-v-sandoz-india-ltd"
     },
     {
       "id": "burmah",
       "title": "Burmah Shell Oil Storage and Distribution Co. v. Burmah Shell Management Staff Association",
       "year": 1970,
       "court": "Supreme Court of India",
-      "facts": "Management staff disputed classification as workmen.",
+      "facts": "Burmah Shell and its staff association disagreed over which junior management employees could use the industrial disputes process.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Section 2(s)",
-      "judgment": "The Court examined dominant duties rather than job designations.",
-      "ratio": "Actual principal functions determine workman status.",
+      "judgment": "The Court analysed the actual work category by category and partly allowed both appeals.",
+      "ratio": "Classification under the historical section 2(s) depended on the main duties and powers actually exercised. A management-grade label did not determine whether work was technical, supervisory or managerial.",
       "relevance": "Workman and worker",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Burmah Shell Oil Storage and Distribution Co. v. Burmah Shell Management Staff Association 1970 judgment",
       "relatedSections": [
         "ids"
       ],
       "foundationSections": [
         "ids"
-      ]
+      ],
+      "caseId": "burmah-shell-oil-storage-and-distribution-co-v-burmah-shell-management-staff-association"
     },
     {
       "id": "sk",
       "title": "S.K. Verma v. Mahesh Chandra",
       "year": 1983,
       "court": "Supreme Court of India",
-      "facts": "An LIC development officer sought industrial relief.",
+      "facts": "S.K. Verma, a Life Insurance Corporation development officer, challenged his dismissal.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Section 2(s)",
-      "judgment": "The Court treated the duties in that case as covered.",
-      "ratio": "Determine workman status by actual duties; read with later H.R. Adyanthaya qualifications.",
+      "judgment": "The Court set aside the tribunal’s preliminary ruling and sent the dismissal dispute back for a hearing.",
+      "ratio": "The case illustrates looking past an officer’s designation to the employment actually performed. Its broader suggestion that all employees outside the exceptions qualify was rejected by H.R. Adyanthaya.",
       "relevance": "Workman and worker",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "S.K. Verma v. Mahesh Chandra 1983 judgment",
       "relatedSections": [
         "ids"
       ],
       "foundationSections": [
         "ids"
-      ]
+      ],
+      "caseId": "s-k-verma-v-mahesh-chandra"
     },
     {
       "id": "grindlays",
@@ -974,71 +991,74 @@
       "court": "Supreme Court of India",
       "facts": "A tribunal passed an ex parte award and an application sought to set it aside.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Sections 3–10",
-      "judgment": "The Court recognised incidental procedural power.",
-      "ratio": "Tribunal may set aside an ex parte award in proper circumstances.",
+      "judgment": "The Court dismissed the bank’s appeal. The tribunal had incidental procedural power to correct an award made without an effective hearing.",
+      "ratio": "Procedural recall to remedy a missed hearing differs from a review of the merits. A tribunal ordinarily has powers necessary to conduct a fair hearing unless its statute excludes them.",
       "relevance": "Dispute settlement machinery; Awards and settlements: binding effect",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Grindlays Bank Ltd. v. Central Government Industrial Tribunal 1980 judgment",
       "relatedSections": [
         "id3"
       ],
       "foundationSections": [
         "id3"
-      ]
+      ],
+      "caseId": "grindlays-bank-ltd-v-central-government-industrial-tribunal"
     },
     {
       "id": "ram",
       "title": "Ram Avtar Sharma v. State of Haryana",
       "year": 1985,
       "court": "Supreme Court of India",
-      "facts": "Government refused to refer a dispute on merits.",
+      "facts": "Ram Avtar Sharma and other dismissed workers disputed findings of misconduct.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Sections 3–10",
-      "judgment": "The Court restricted the government's role at reference stage.",
-      "ratio": "Reference is administrative; government should not adjudicate disputed merits.",
+      "judgment": "The Court allowed the petitions and directed references. Deciding contested misconduct and punishment would decide the very dispute an industrial adjudicator was meant to hear.",
+      "ratio": "At the reference stage the government performs an administrative screening function. It can consider whether a dispute exists but cannot adjudicate contested merits.",
       "relevance": "Dispute settlement machinery; Reference and voluntary arbitration",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Ram Avtar Sharma v. State of Haryana 1985 judgment",
       "relatedSections": [
         "id3"
       ],
       "foundationSections": [
         "id3"
-      ]
+      ],
+      "caseId": "ram-avtar-sharma-v-state-of-haryana"
     },
     {
       "id": "syndicate",
       "title": "Syndicate Bank v. K. Umesh Nayak",
       "year": 1994,
       "court": "Supreme Court of India",
-      "facts": "Bank workers claimed wages for strike period.",
+      "facts": "Syndicate Bank and other banks disputed employees’ claims for wages during stoppages.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Sections 22–24",
-      "judgment": "The Court held both legality and justification relevant.",
-      "ratio": "Strike wages generally require a strike to be legal and justified.",
+      "judgment": "Wages for the strike depended on both legality and justification. The Court required those questions to be determined.",
+      "ratio": "A claim to strike wages under the historical industrial-law rule required a legal and justified strike. A tribunal normally determines disputed facts bearing on justification.",
       "relevance": "Negotiation and pressure techniques; Strike: kinds, restrictions and wages; Lockout versus strike and lay-off",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Syndicate Bank v. K. Umesh Nayak 1994 judgment",
       "relatedSections": [
         "id22"
       ],
       "foundationSections": [
         "id22"
-      ]
+      ],
+      "caseId": "syndicate-bank-v-k-umesh-nayak"
     },
     {
       "id": "tk",
       "title": "T.K. Rangarajan v. Government of Tamil Nadu",
       "year": 2003,
       "court": "Supreme Court of India",
-      "facts": "Government employees struck work and faced dismissal.",
+      "facts": "Tamil Nadu government employees and teachers faced mass terminations following a strike.",
       "foundation": "Revision foundation: Constitution of India Article 19(1)(c); Industrial Disputes Act, 1947 (historical syllabus law) Sections 22–24",
-      "judgment": "The Court held government servants had no fundamental right to strike.",
-      "ratio": "Freedom of association does not imply an unrestricted right to strike.",
+      "judgment": "The Court held that the employees had no fundamental, statutory or equitable right to strike on these facts.",
+      "ratio": "The freedom of association does not give government servants a constitutional right to strike. Extraordinary judicial relief over the consequences of dismissals is a separate matter.",
       "relevance": "Strike: kinds, restrictions and wages",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "T.K. Rangarajan v. Government of Tamil Nadu 2003 judgment",
       "relatedSections": [
         "a19",
@@ -1047,40 +1067,42 @@
       "foundationSections": [
         "a19",
         "id22"
-      ]
+      ],
+      "caseId": "t-k-rangarajan-v-government-of-tamil-nadu"
     },
     {
       "id": "crompton",
       "title": "Crompton Greaves Ltd. v. Workmen",
       "year": 1978,
       "court": "Supreme Court of India",
-      "facts": "Workers claimed wages for strike days.",
+      "facts": "Crompton Greaves proposed job cuts at its Calcutta branch during a downturn.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Sections 22–24",
-      "judgment": "The Court assessed legal and justified nature of the strike.",
-      "ratio": "Wages for strike period depend on legality and justification.",
+      "judgment": "The Court upheld wages from 11 January to the end of February 1968. It accepted the tribunal’s assessment of the employer’s conduct during talks and the justification for the stoppage during that period.",
+      "ratio": "Strike wages depend on both legality and justification. The circumstances can change over time, so the answer may differ for different portions of the same stoppage.",
       "relevance": "Strike: kinds, restrictions and wages",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Crompton Greaves Ltd. v. Workmen 1978 judgment",
       "relatedSections": [
         "id22"
       ],
       "foundationSections": [
         "id22"
-      ]
+      ],
+      "caseId": "crompton-greaves-ltd-v-workmen"
     },
     {
       "id": "bharat",
       "title": "Bharat Sugar Mills Ltd. v. Jai Singh",
       "year": 1961,
       "court": "Supreme Court of India",
-      "facts": "Workers were proceeded against for deliberately slowing production.",
+      "facts": "Bharat Sugar Mills accused a group of workers, including Jai Singh, of deliberately reducing output.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Sections 2(kkk), 2(l), 2(oo), 2(q), 2(cc); Industrial Disputes Act, 1947 (historical syllabus law) Section 11A",
-      "judgment": "The Court treated deliberate go-slow as serious misconduct.",
-      "ratio": "Go-slow is distinct from ordinary strike and can justify disciplinary action.",
+      "judgment": "The Court distinguished the workers shown to have taken part in the alleged misconduct from those against whom proof was lacking.",
+      "ratio": "A deliberate go-slow can constitute serious misconduct. Falling production alone does not identify which workers intentionally caused it, and the statutory tribunal must examine the evidence.",
       "relevance": "Negotiation and pressure techniques; Go-slow, work-to-rule and gherao; Misconduct and disciplinary action",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Bharat Sugar Mills Ltd. v. Jai Singh 1961 judgment",
       "relatedSections": [
         "iddefs",
@@ -1089,7 +1111,8 @@
       "foundationSections": [
         "iddefs",
         "id11a"
-      ]
+      ],
+      "caseId": "bharat-sugar-mills-ltd-v-jai-singh"
     },
     {
       "id": "kairbetta",
@@ -1098,11 +1121,11 @@
       "court": "Supreme Court of India",
       "facts": "Work ceased amid an industrial dispute and the character of cessation was disputed.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Sections 2(kkk), 2(l), 2(oo), 2(q), 2(cc); Industrial Disputes Act, 1947 (historical syllabus law) Sections 25A–25E",
-      "judgment": "The Court distinguished lockout from lay-off.",
-      "ratio": "Lockout is an employer's industrial weapon; lay-off arises from specified operational inability.",
+      "judgment": "The Court allowed the employer’s appeal and dismissed the claim for lay-off compensation.",
+      "ratio": "A lay-off and a lockout can both leave people temporarily without work. Distinguish a statutory inability to provide work from the employer’s deliberate closure or suspension in an industrial dispute.",
       "relevance": "Lockout versus strike and lay-off; Lay-off and compensation",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Kairbetta Estate v. Rajamanickam 1960 judgment",
       "relatedSections": [
         "iddefs",
@@ -1111,121 +1134,127 @@
       "foundationSections": [
         "iddefs",
         "id25c"
-      ]
+      ],
+      "caseId": "kairbetta-estate-v-rajamanickam"
     },
     {
       "id": "firestone",
       "title": "Workmen of Firestone Tyre & Rubber Co. v. Management",
       "year": 1973,
       "court": "Supreme Court of India",
-      "facts": "Dismissal disputes raised scope of adjudicator's powers under Section 11A.",
+      "facts": "Firestone workers and employees in connected disputes challenged dismissals.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Section 11A",
-      "judgment": "The Court explained review of evidence and punishment.",
-      "ratio": "Adjudicator may reappraise evidence and grant appropriate relief under Section 11A.",
+      "judgment": "The Court held that section 11A gave tribunals power to reassess the finding and substitute a lesser penalty where dismissal was unjustified.",
+      "ratio": "An industrial adjudicator under section 11A can examine proof and proportionality. An absent or defective domestic inquiry does not automatically bar the employer from proving its case in adjudication.",
       "relevance": "Domestic enquiry and natural justice; Review of dismissal and punishment",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Workmen of Firestone Tyre & Rubber Co. v. Management 1973 judgment",
       "relatedSections": [
         "id11a"
       ],
       "foundationSections": [
         "id11a"
-      ]
+      ],
+      "caseId": "workmen-of-firestone-tyre-and-rubber-co-v-management"
     },
     {
       "id": "sur",
       "title": "Sur Enamel and Stamping Works v. Workmen",
       "year": 1963,
       "court": "Supreme Court of India",
-      "facts": "Workers disputed validity of disciplinary inquiry.",
+      "facts": "Sur Enamel dismissed a worker accused of spoiling articles.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Section 11A",
-      "judgment": "The Court identified procedural requirements of a fair domestic inquiry.",
-      "ratio": "Notice, evidence, opportunity to challenge and an impartial decision are essential.",
+      "judgment": "The Court upheld the finding that there had been no proper inquiry into the charge.",
+      "ratio": "A domestic inquiry must communicate the charge, hear supporting evidence in a fair procedure, allow the employee to challenge it and permit a defence before a reasoned conclusion.",
       "relevance": "Domestic enquiry and natural justice; Review of dismissal and punishment",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Sur Enamel and Stamping Works v. Workmen 1963 judgment",
       "relatedSections": [
         "id11a"
       ],
       "foundationSections": [
         "id11a"
-      ]
+      ],
+      "caseId": "sur-enamel-and-stamping-works-v-workmen"
     },
     {
       "id": "cooper",
       "title": "Cooper Engineering Ltd. v. P.P. Mundhe",
       "year": 1975,
       "court": "Supreme Court of India",
-      "facts": "A dismissal dispute raised validity of domestic inquiry.",
+      "facts": "Cooper Engineering dismissed P.P. Mundhe after an internal inquiry.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Section 11A",
-      "judgment": "The Court directed inquiry validity to be determined as a preliminary issue.",
-      "ratio": "Resolve inquiry validity before proceeding to merits when appropriate.",
+      "judgment": "The Court directed that the validity of a disputed inquiry be decided first.",
+      "ratio": "Determine the preliminary inquiry issue early enough for the parties to know whether evidence on the charge must be led. Avoid interrupting the final adjudication through repeated interlocutory challenges.",
       "relevance": "Domestic enquiry and natural justice; Review of dismissal and punishment",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Cooper Engineering Ltd. v. P.P. Mundhe 1975 judgment",
       "relatedSections": [
         "id11a"
       ],
       "foundationSections": [
         "id11a"
-      ]
+      ],
+      "caseId": "cooper-engineering-ltd-v-p-p-mundhe"
     },
     {
       "id": "buckingham",
       "title": "Buckingham and Carnatic Co. Ltd. v. Venkatiah",
-      "year": 1964,
+      "year": 1963,
       "court": "Supreme Court of India",
-      "facts": "A worker's absence was treated under standing orders.",
+      "facts": "Venkatiah overstayed six days’ leave from Buckingham and Carnatic without promptly seeking an extension.",
       "foundation": "Revision foundation: Industrial Employment (Standing Orders) Act, 1946 (historical syllabus law) Sections 3–5",
-      "judgment": "The Court examined the binding effect and interpretation of standing orders.",
-      "ratio": "Certified standing orders regulate service terms subject to their proper construction.",
+      "judgment": "The Court allowed the company’s appeal. On the sequence of dates and the order then in force, the statutory protection against dismissal during sickness benefit did not invalidate the termination.",
+      "ratio": "Identify when the protected benefit period operated and how the particular standing order dealt with absence and explanations. A medical payment alone does not settle every employment consequence.",
       "relevance": "Standing orders and certification",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Buckingham and Carnatic Co. Ltd. v. Venkatiah 1964 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Buckingham and Carnatic Co. Ltd. v. Venkatiah 1963 judgment",
       "relatedSections": [
         "so3"
       ],
       "foundationSections": [
         "so3"
-      ]
+      ],
+      "caseId": "buckingham-and-carnatic-co-ltd-v-venkatiah"
     },
     {
       "id": "western",
       "title": "Western India Match Co. Ltd. v. Workmen",
       "year": 1973,
       "court": "Supreme Court of India",
-      "facts": "A private service agreement conflicted with certified standing orders.",
+      "facts": "Western India Match hired watchman Prem Singh on six months’ probation.",
       "foundation": "Revision foundation: Industrial Employment (Standing Orders) Act, 1946 (historical syllabus law) Sections 3–5",
-      "judgment": "The Court gave precedence to the standing orders.",
-      "ratio": "Inconsistent individual contractual terms cannot override binding standing orders.",
+      "judgment": "The Court dismissed the company’s appeal and upheld reinstatement. Once the prescribed period had passed, the conflicting contractual term could not keep the watchman on probation.",
+      "ratio": "Certified standing orders govern the matters they cover. Employer and employee cannot use an inconsistent individual agreement to replace them.",
       "relevance": "Standing orders and certification",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Western India Match Co. Ltd. v. Workmen 1973 judgment",
       "relatedSections": [
         "so3"
       ],
       "foundationSections": [
         "so3"
-      ]
+      ],
+      "caseId": "western-india-match-co-ltd-v-workmen"
     },
     {
       "id": "glaxo",
       "title": "Glaxo Laboratories (India) Ltd. v. Presiding Officer, Labour Court",
-      "year": 1984,
+      "year": 1983,
       "court": "Supreme Court of India",
-      "facts": "Workers faced disciplinary action for alleged misconduct outside the workplace.",
+      "facts": "Glaxo accused striking employees of assaulting other employees on a bus away from the factory.",
       "foundation": "Revision foundation: Industrial Employment (Standing Orders) Act, 1946 (historical syllabus law) Sections 3–5; Industrial Disputes Act, 1947 (historical syllabus law) Section 11A",
-      "judgment": "The Court construed misconduct provisions strictly.",
-      "ratio": "Disciplinary penalty must be founded on applicable standing orders and their scope.",
+      "judgment": "The Court dismissed Glaxo’s appeal. The location words qualified the listed conduct, and the employer could not enlarge its disciplinary jurisdiction beyond the standing order as drafted.",
+      "ratio": "For misconduct carrying a penalty, identify the conduct and every limit in the applicable standing order. A general connection with employment cannot replace a specified geographical condition.",
       "relevance": "Standing orders and certification; Misconduct and disciplinary action",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Glaxo Laboratories (India) Ltd. v. Presiding Officer, Labour Court 1984 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Glaxo Laboratories (India) Ltd. v. Presiding Officer, Labour Court 1983 judgment",
       "relatedSections": [
         "so3",
         "id11a"
@@ -1233,20 +1262,21 @@
       "foundationSections": [
         "so3",
         "id11a"
-      ]
+      ],
+      "caseId": "glaxo-laboratories-india-ltd-v-presiding-officer-labour-court"
     },
     {
       "id": "dk",
       "title": "D.K. Yadav v. J.M.A. Industries Ltd.",
       "year": 1993,
       "court": "Supreme Court of India",
-      "facts": "Employment was treated as terminated for absence without opportunity of hearing.",
+      "facts": "D.K. Yadav said he had tried to report for work but was denied entry.",
       "foundation": "Revision foundation: Industrial Employment (Standing Orders) Act, 1946 (historical syllabus law) Sections 3–5; Industrial Disputes Act, 1947 (historical syllabus law) Section 11A",
-      "judgment": "The Court required fair procedure.",
-      "ratio": "Termination with civil consequences under standing orders must respect natural justice.",
+      "judgment": "The Court quashed the termination and ordered reinstatement with half back wages.",
+      "ratio": "Before treating disputed absence as abandonment, give the employee a real opportunity to explain. A deeming clause does not by itself establish voluntary departure.",
       "relevance": "Misconduct and disciplinary action; Domestic enquiry and natural justice",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "D.K. Yadav v. J.M.A. Industries Ltd. 1993 judgment",
       "relatedSections": [
         "so3",
@@ -1255,40 +1285,42 @@
       "foundationSections": [
         "so3",
         "id11a"
-      ]
+      ],
+      "caseId": "d-k-yadav-v-j-m-a-industries-ltd"
     },
     {
       "id": "jaipur",
       "title": "Jaipur Zila Sahakari Bhoomi Vikas Bank v. Ram Gopal Sharma",
       "year": 2002,
       "court": "Supreme Court of India",
-      "facts": "Dismissal during pending proceedings lacked effective statutory approval.",
+      "facts": "Jaipur Zila’s cooperative land-development bank dismissed Ram Gopal Sharma during pending industrial proceedings.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Sections 33, 33A",
-      "judgment": "The Court held the dismissal inoperative without required approval.",
-      "ratio": "Section 33(2)(b) approval is mandatory where applicable.",
+      "judgment": "The Constitution Bench dismissed the appeals. Without effective approval the dismissal was inoperative from its original date, and the employee was treated as continuing in service.",
+      "ratio": "Where section 33(2)(b) applies, payment of the prescribed wages and application for approval are substantive protections. Absence of approval cannot be treated as a harmless procedural omission.",
       "relevance": "Protected workmen and pending proceedings; Unfair labour practices",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Jaipur Zila Sahakari Bhoomi Vikas Bank v. Ram Gopal Sharma 2002 judgment",
       "relatedSections": [
         "id33"
       ],
       "foundationSections": [
         "id33"
-      ]
+      ],
+      "caseId": "jaipur-zila-sahakari-bhoomi-vikas-bank-v-ram-gopal-sharma"
     },
     {
       "id": "sundara",
       "title": "State Bank of India v. N. Sundara Money",
       "year": 1976,
       "court": "Supreme Court of India",
-      "facts": "Temporary employment ended and the worker claimed retrenchment protection.",
+      "facts": "The State Bank of India used short appointments for Sundara Money.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Section 25F; Industrial Disputes Act, 1947 (historical syllabus law) Sections 2(kkk), 2(l), 2(oo), 2(q), 2(cc)",
-      "judgment": "The Court broadly interpreted termination by employer under then Section 2(oo).",
-      "ratio": "Retrenchment can cover termination beyond surplus labour, subject to statutory exceptions.",
+      "judgment": "The Court upheld the challenge. Drafting an end date into the appointment did not remove the termination from the broad language then applicable, and the required conditions had not been met.",
+      "ratio": "Apply the definition and exclusions in force on the termination date. Under the language considered here, an employer could terminate employment through the appointment order itself.",
       "relevance": "Retrenchment: meaning and conditions",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "State Bank of India v. N. Sundara Money 1976 judgment",
       "relatedSections": [
         "id25f",
@@ -1297,20 +1329,21 @@
       "foundationSections": [
         "id25f",
         "iddefs"
-      ]
+      ],
+      "caseId": "state-bank-of-india-v-n-sundara-money"
     },
     {
       "id": "punjab",
       "title": "Punjab Land Development and Reclamation Corp. v. Presiding Officer, Labour Court",
       "year": 1990,
       "court": "Supreme Court of India",
-      "facts": "Multiple termination disputes raised meaning of retrenchment.",
+      "facts": "Punjab Land Development and other employers defended terminations on several grounds.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Section 25F; Industrial Disputes Act, 1947 (historical syllabus law) Sections 2(kkk), 2(l), 2(oo), 2(q), 2(cc)",
-      "judgment": "The Constitution Bench affirmed broad statutory meaning.",
-      "ratio": "Termination by employer for any reason is retrenchment unless within statutory exclusions.",
+      "judgment": "The Constitution Bench affirmed the wider construction and dealt with the connected cases according to their facts.",
+      "ratio": "Begin with termination by the employer for any reason within section 2(oo), then test disciplinary punishment and every relevant statutory exclusion. Redundancy is not an additional universal requirement.",
       "relevance": "Retrenchment: meaning and conditions",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Punjab Land Development and Reclamation Corp. v. Presiding Officer, Labour Court 1990 judgment",
       "relatedSections": [
         "id25f",
@@ -1319,87 +1352,92 @@
       "foundationSections": [
         "id25f",
         "iddefs"
-      ]
+      ],
+      "caseId": "punjab-land-development-and-reclamation-corp-v-presiding-officer-labour-court"
     },
     {
       "id": "pramod",
       "title": "Pramod Jha v. State of Bihar",
       "year": 2003,
       "court": "Supreme Court of India",
-      "facts": "Retrenched workers challenged timing of compensation.",
+      "facts": "Pramod Jha and other daily-wage project workers challenged their retrenchment by Bihar authorities.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Section 25F",
-      "judgment": "The Court stressed compliance at retrenchment.",
-      "ratio": "Notice pay and retrenchment compensation must be tendered as required before or at termination.",
+      "judgment": "The Court upheld the retrenchments. The authorities had given the required written notice and made the money available in the prescribed sequence.",
+      "ratio": "Compensation must be available when retrenchment takes effect. Prior notice and timely tender protect the worker during the transition and permit an informed challenge.",
       "relevance": "Retrenchment: meaning and conditions",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Pramod Jha v. State of Bihar 2003 judgment",
       "relatedSections": [
         "id25f"
       ],
       "foundationSections": [
         "id25f"
-      ]
+      ],
+      "caseId": "pramod-jha-v-state-of-bihar"
     },
     {
       "id": "pipraich",
       "title": "Pipraich Sugar Mills Ltd. v. Pipraich Sugar Mills Mazdoor Union",
-      "year": 1957,
+      "year": 1956,
       "court": "Supreme Court of India",
-      "facts": "A sugar mill closed and workers claimed relief.",
+      "facts": "Pipraich Sugar Mills decided to sell machinery because it lacked enough cane.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Section 25FFF",
-      "judgment": "The Court distinguished closure from retrenchment under then law.",
-      "ratio": "Genuine closure differs from termination of surplus labour in a continuing undertaking; later statutory compensation provisions matter.",
+      "judgment": "The Court allowed the mill’s appeal and set aside the award.",
+      "ratio": "A genuine closure and a reduction of staff in a continuing undertaking are different events. For contractual compensation, identify an offer and acceptance on matching terms.",
       "relevance": "Closure and special permission",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
-      "sourceQuery": "Pipraich Sugar Mills Ltd. v. Pipraich Sugar Mills Mazdoor Union 1957 judgment",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
+      "sourceQuery": "Pipraich Sugar Mills Ltd. v. Pipraich Sugar Mills Mazdoor Union 1956 judgment",
       "relatedSections": [
         "id25fff"
       ],
       "foundationSections": [
         "id25fff"
-      ]
+      ],
+      "caseId": "pipraich-sugar-mills-ltd-v-pipraich-sugar-mills-mazdoor-union"
     },
     {
       "id": "excel",
       "title": "Excel Wear v. Union of India",
       "year": 1978,
       "court": "Supreme Court of India",
-      "facts": "Employers challenged the then restrictions on closure.",
+      "facts": "Excel Wear, a garment exporter, sought permission to close its factory.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Sections 25K–25R",
-      "judgment": "The Court invalidated the then Section 25O as unreasonable.",
-      "ratio": "Right to close a business is subject to reasonable regulation; later amended provisions must be separately assessed.",
+      "judgment": "The Court struck down the then provisions and the resulting orders.",
+      "ratio": "The right to carry on business includes a qualified freedom to close it. Restrictions require justification under Article 19(6) and procedural protection against an arbitrary refusal.",
       "relevance": "Closure and special permission",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Excel Wear v. Union of India 1978 judgment",
       "relatedSections": [
         "id25k"
       ],
       "foundationSections": [
         "id25k"
-      ]
+      ],
+      "caseId": "excel-wear-v-union-of-india"
     },
     {
       "id": "orissa",
       "title": "Orissa Textile and Steel Ltd. v. State of Orissa",
       "year": 2002,
       "court": "Supreme Court of India",
-      "facts": "Amended prior-permission provisions for closure were challenged.",
+      "facts": "Orissa Textile and other employers challenged the amended prior-permission regime for closing undertakings.",
       "foundation": "Revision foundation: Industrial Disputes Act, 1947 (historical syllabus law) Sections 25K–25R",
-      "judgment": "The Court upheld amended Section 25O.",
-      "ratio": "Reasonable closure regulation with safeguards may be constitutional.",
+      "judgment": "The Constitution Bench upheld the amended section 25-O under Article 19(6).",
+      "ratio": "A legislature may cure the defects in an invalid law. Assess the new permissions process and its safeguards on their actual terms.",
       "relevance": "Closure and special permission",
-      "otherDescription": "Concise study paraphrase. Historical authorities illustrate the doctrine; linked provisions may be modern analogues rather than provisions construed in the judgment.",
-      "verification": "Supplementary exam note; full judgment not individually verified.",
+      "otherDescription": "See the shared brief for the reasoning and sources.",
+      "verification": "See the judgment references and source notes in the shared case brief.",
       "sourceQuery": "Orissa Textile and Steel Ltd. v. State of Orissa 2002 judgment",
       "relatedSections": [
         "id25k"
       ],
       "foundationSections": [
         "id25k"
-      ]
+      ],
+      "caseId": "orissa-textile-and-steel-ltd-v-state-of-orissa"
     }
   ],
   "sections": [

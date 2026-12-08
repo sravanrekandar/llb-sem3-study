@@ -1,2 +1,6 @@
 /build/android/
 __pycache__/
+/build/case-authoring/
+/build/study-html/
+/build/written-*/
+/build/case-writing/

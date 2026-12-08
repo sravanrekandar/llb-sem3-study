@@ -1,5 +1,8 @@
 import json,re,pathlib
-root=pathlib.Path(__file__).resolve().parents[1]
+import argparse
+parser = argparse.ArgumentParser(description="Validate the generated study data")
+parser.add_argument("--root", type=pathlib.Path, default=pathlib.Path(__file__).resolve().parents[1])
+root = parser.parse_args().root
 cat=json.loads((root/'data/catalog.json').read_text())
 priorities={p['id'] for p in cat['priorities']}; subjects=set()
 for m in cat['subjects']:
@@ -9,7 +12,7 @@ for m in cat['subjects']:
  for t in s.get('topics',[]):
   assert t['priority'] in priorities and set(t['parts'])<=set('ABC'), t['id']; assert set(t['sections'])<=ids['sections'],t['id']; assert set(t['coreCases']+t['additionalCases'])<=ids['cases'],t['id']; assert not set(t['coreCases'])&set(t['additionalCases']),t['id']
  for c in s.get('cases',[]):
-  assert all(c.get(k) for k in ('title','year','court','facts','foundation','judgment','ratio','relevance','otherDescription','verification','sourceQuery')),c['id']; assert set(c['relatedSections'])<=ids['sections'],c['id']
+  assert re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',c['caseId']), c['id']; assert all(c.get(k) for k in ('title','year','court','facts','foundation','judgment','ratio','relevance','otherDescription','verification','sourceQuery')),c['id']; assert set(c['relatedSections'])<=ids['sections'],c['id']
  for p in s.get('problems',[]):
   assert p['topic'] in ids['topics'] and (p['case'] is None or p['case'] in ids['cases']) and (p['section'] in ids['sections'] or (p['section'] is None and p.get('source')=='Previous-year paper')),p['id']
  print(s['id'],{k:len(v) for k,v in ids.items()})

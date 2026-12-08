@@ -18,3 +18,8 @@
 .audio-parts li { display: flex; gap: .6rem; align-items: baseline; border-top: 1px solid var(--line); padding: .3rem 0; }
 .audio-parts button { flex: 1; min-width: 0; text-align: left; }
 .audio-parts button[aria-current="true"] { color: var(--accent); border-color: var(--accent); }
+
+.case-brief .section p { white-space: normal; }
+.case-brief .section p + p, .case-brief li + li { margin-top: .65rem; }
+.case-brief .section ol, .case-brief .section ul { padding-inline-start: 1.5rem; margin-block: .5rem; }
+.case-brief .section a { text-decoration: underline; text-underline-offset: .15em; }

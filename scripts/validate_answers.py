@@ -1,7 +1,10 @@
 """Verify every answer record, ID reference, source question and word budget."""
 import json,pathlib,re
 from model_papers import entries_for
-r=pathlib.Path(__file__).resolve().parents[1]
+import argparse
+parser = argparse.ArgumentParser(description="Validate the generated study data")
+parser.add_argument("--root", type=pathlib.Path, default=pathlib.Path(__file__).resolve().parents[1])
+r = parser.parse_args().root
 catalog=json.loads((r/'data/catalog.json').read_text())
 totals={'topics':0,'A':0,'B':0,'source':0,'C':0,'direct_or_related':0}
 for m in catalog['subjects']:
@@ -10,7 +13,7 @@ for m in catalog['subjects']:
  assert len(b['questions'])==len({q['id'] for q in b['questions']})
  for tid,ans in b['topicAnswers'].items():
   assert set(ans)=={'A','B'} and all(a['topicIds']==[tid] and a['part']==k for k,a in ans.items()),tid
- expected={a['id']:a for a in entries_for(m['id'])}
+ expected={a['id']:a for a in entries_for(m['id'], d)}
  additions=[a for a in b['questions']+list(b['problemAnswers'].values()) if 'paperRefs' in a]
  assert expected=={a['id']:a for a in additions} and len(additions)==len(expected),m['id']
  for q in b['questions']:assert q['topic'] in ids['topics'] and q['topic'] in q['topicIds'] and (q['source'] in ('Assignment I','Assignment II','Mid-sem I','Mid-sem II') or q['id'] in expected),q
